@@ -1,4 +1,5 @@
-# EC2 実践的なサーバ構築を実施する
+# 仮想サーバ 
+  実践的なサーバ構築を実施する
 ## VPCの作成と設定
 1. VPCを作成する。  
   IPv4CIDRブロック : 10.0.0.0/16
@@ -23,7 +24,8 @@
   * デフォルトセキュリティグループのルールを削除する。  
   * テスト用のEC２を作成し設定を確認して削除する。  
 
-## EC2の構築 RHELとWindowsサーバを企業でよく利用される構成で構築する。
+## EC2の構築 
+  RHELとWindowsサーバを企業でよく利用される構成で構築する。
 ### RHEL  
   RHELを以下のパラメーターで作成する。
   * RHEL8.x(8系の最新版)
@@ -44,14 +46,21 @@
   * ホスト名 applicaton02  
   * FQDN application02.[社員番号].example.local
 
-
 ## Systems Manager
-1. session Manager
+Systems Managerを利用して、セッション管理とパッチ管理を行う。
+1. Session Manager
 1. PatchManager
-## EFS 
+## EFS
+EFSを利用してRHELのディスクを拡張する。
+1. 手順１
+2. 手順2 
 ## FSx for Windows
+FSx for Windowsを利用してWindowsのディスクを拡張する。
+1. 手順1
+2. 手順2
 ***
-# 統合バックアップ、リストア
+# AWS Backup
+AWS Backupを利用してバックアップ、リストアを統合管理する。
 ## 項目1
 ## 項目2
 *** 
