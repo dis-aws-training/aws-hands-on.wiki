@@ -66,12 +66,19 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 ### Session Manager
 #### セットアップ
 RHELにログインし、SSMエージェントをインストールする。Windowsはデフォルトでインストール済。
-* Mac
-`  $cd /Users/<UserName>/Download`
-  `$chmod 600 ./<KeyPairName>`
-  `$scp ./<KeyPairName> -i <KeyPairName> ec2-user@<PublicIPaddress>`
-  `$ssh -i <KeyPariName> ec2-user@<PublicIPaddress>`
-* Windows
+* Mac  
+  $cd /Users/<UserName>/Download  
+  $chmod 600 ./<KeyPairName>  
+  $scp ./<KeyPairName> -i <KeyPairName> ec2-user@<PublicIPaddress>  
+  $ssh -i <KeyPariName> ec2-user@<PublicIPaddress>  
+  $chmod 600 ./<KeyPairName>  
+  $ssh -i <KeyPariName> ec2-user@10.0.2.10  
+
+* Windows  
+  TeratermでPublicIPaddressに接続する。
+　メニュー > SCP で キーペアファイルを転送する。
+　sshで接続する。
+　
 
 #### RHEL
 1. 手順1
