@@ -65,9 +65,8 @@ Systems Managerを利用して、セッション管理とパッチ管理を行�
 1. 手順1
 2. 手順2
 
-## EFS、FSx for Windows
+## EFS
 EFSを利用してRHELのディスクを拡張する。
-###
 1. 手順１
 2. 手順2 
 ## FSx for Windows(座学のみ)
@@ -77,13 +76,13 @@ FSx for Windowsを利用してWindowsのディスクを拡張する。
 
 ## AWS Backup
 AWS Backupを利用してバックアップ、リストアを統合管理する。
-## バックアップ
-## リストア
+### バックアップ  
+### リストア  
 
 ## パフォーマンス監視、ログ監視
 ### CloudWatch
 ### マカレル
 
 # Infrastructure as Code
-## 項目1
-## 項目２
+## Cloudformation
+## Teraform
