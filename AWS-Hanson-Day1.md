@@ -91,6 +91,10 @@ AWS Backupを利用してバックアップ、リストアを統合管理する�
 1. 手順1
 2. 手順2
 
-# Infrastructure as Code
-## Cloudformation
-## Teraform
+# IaC
+## CloudFormation
+1. 手順1
+2. 手順2
+## Terraform
+1. 手順1
+2. 手順2
