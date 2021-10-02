@@ -34,8 +34,9 @@
   * CPU 2コア　
   * メモリ 8GB
   * ホスト名 web
-  * FQDN web.[社員番号].example.local
-　
+  * FQDN web.[社員番号].example.local  
+https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/
+https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/　
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。
@@ -46,8 +47,8 @@
   * メモリ 8GB  
   * ホスト名 apl  
   * FQDN apl.[社員番号].example.local  
-https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/
-https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/
+
+https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 
 ## Systems Manager
 Systems Managerを利用して、セッション管理とパッチ管理を行う。
