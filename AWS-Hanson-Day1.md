@@ -59,7 +59,8 @@ https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 ## Systems Manager
 Systems Managerを利用して、セッション管理とパッチ管理を行う。  
 [参考]  
-https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/what-is-systems-manager.html
+https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/what-is-systems-manager.html  
+https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 
 ### Session Manager
 #### RHEL
