@@ -10,12 +10,17 @@
   PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
 * VPCを設定する。  
-  * ルートテーブル  
-    作成  
-     　rtb-Public  
-     　rtb-Private  
-     サブネットの関連付け
-  * PrivateSubnetからインターネットに接続できるように設定する。
+  * ルートテーブル作成  
+    rtb-Public  
+    rtb-Private  
+  * サブネットを関連付け
+  * インターネットゲートウェイ作成とアタッチ
+  * NATゲートウェイの作成    
+    AZ-aとAZ-bのPublicSubbetに作成する。  
+  
+  * VPCフローログの設定  
+　* 
+ PrivateSubnetからインターネットに接続できるように設定する。
 
 2. EC2を作成する
 ## ホスト名の変更と、固定IPアドレス
