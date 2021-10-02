@@ -19,6 +19,9 @@
     AZ-aとAZ-bのPublicSubnetに作成する。  
   
   * VPCフローログの設定  
+    CloudwatchLogsに保存　保存期間２週間  
+    S3に保存　保存期間180日 ライフサイクル設定
+    
 　* 
  PrivateSubnetからインターネットに接続できるように設定する。
 
