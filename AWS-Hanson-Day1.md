@@ -48,21 +48,36 @@
 
 ## Systems Manager
 Systems Managerを利用して、セッション管理とパッチ管理を行う。
-1. Session Manager
-1. PatchManager
+
+### Session Manager
+#### RHEL
+1. 手順1
+2. 手順2
+#### Windows
+1. 手順1
+2. 手順2
+
+### PatchManager
+#### RHEL
+1. 手順1
+2. 手順2
+#### Windows
+1. 手順1
+2. 手順2
+
 ## EFS
 EFSを利用してRHELのディスクを拡張する。
 1. 手順１
 2. 手順2 
-## FSx for Windows
+## FSx for Windows(チームAのみ実施)
 FSx for Windowsを利用してWindowsのディスクを拡張する。
 1. 手順1
 2. 手順2
 ***
 # AWS Backup
 AWS Backupを利用してバックアップ、リストアを統合管理する。
-## 項目1
-## 項目2
+## バックアップ
+## リストア
 *** 
 # Infrastructure as Code
 ## 項目1
