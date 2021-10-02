@@ -38,12 +38,13 @@
   * FQDN web.[社員番号].example.local  
 
 [参考]  
+Linuxの場合、以下の設定を行う。  
 https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
 https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。
-  * Windows2019
+  * Windows Server 2019
   * 固定IPアドレス 10.0.2.20
   * ディスク C:100GB E:10GB
   * CPU 2コア　
@@ -52,10 +53,13 @@ https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/
   * FQDN apl.[社員番号].example.local  
 
 [参考]  
+Windowsの場合、AWS独自の設定は不要のはず。  
 https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 
 ## Systems Manager
-Systems Managerを利用して、セッション管理とパッチ管理を行う。
+Systems Managerを利用して、セッション管理とパッチ管理を行う。  
+[参考]  
+https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/what-is-systems-manager.html
 
 ### Session Manager
 #### RHEL
