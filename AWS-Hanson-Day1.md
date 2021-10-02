@@ -1,20 +1,20 @@
 # EC2
 ## VPC
-* VPCを作成する。  
+1. VPCを作成する。  
   IPv4CIDRブロック : 10.0.0.0/16
 
-* VPCをサブネットに分割する。  
+1. VPCをサブネットに分割する。  
   PublicSubnetA  : 10.0.1.0/24 : AZ-a  
   PrivateSubnetA : 10.0.2.0/24 : AZ-b   
   PublicSubnetB  : 10.0.3.0/24 : AZ-a   
   PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
-* VPCを設定する。  
+1. VPCを設定する。  
   * NATゲートウェイを AZ-a の PublicSubnet に作成する。  
-    このハンズオンでは、NATゲートウェイはシングル構成にする。
+    このハンズオンでは、NATゲートウェイをシングル構成にする。
   * ルートテーブルを作成し、設定する。  
     rtb-Public  
-    rtb-Private     
+    rtb-Private  
   * ルートテーブルをサブネットに関連付ける。  
   * インターネットゲートウェイを作成しVPCにアタッチする。  
   * VPCフローログを設定する。 
