@@ -26,6 +26,8 @@
 
 ## EC2の構築 
   RHELとWindowsサーバを企業でよく利用される構成で構築する。
+ 停止、起動を実行して設定が維持されることを確認する。
+
 ### RHEL  
   RHELを以下のパラメーターで作成する。
   * RHEL8.x(8系の最新版)
@@ -35,8 +37,10 @@
   * メモリ 8GB
   * ホスト名 web
   * FQDN web.[社員番号].example.local  
-https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/
-https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/　
+
+[参考]  
+https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
+https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。
@@ -48,6 +52,7 @@ https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/　
   * ホスト名 apl  
   * FQDN apl.[社員番号].example.local  
 
+[参考]  
 https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 
 ## Systems Manager
