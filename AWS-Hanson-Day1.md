@@ -12,7 +12,7 @@
 
 1. VPCを設定する。  
   * NATゲートウェイを AZ-a の PublicSubnet に作成する。  
-  * このハンズオンでは、NATゲートウェイをシングル構成にする。
+    このハンズオンでは、NATゲートウェイをシングル構成にする。
   * ルートテーブルを作成し、設定する。  
      rtb-Public  
      rtb-Private  
@@ -33,8 +33,8 @@
   * ディスク / 100GB /data 10GB
   * CPU 2コア　
   * メモリ 8GB
-  * ホスト名 applicaton01
-  * FQDN application01.[社員番号].example.local
+  * ホスト名 web
+  * FQDN web.[社員番号].example.local
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。
@@ -43,8 +43,8 @@
   * ディスク C:100GB E:10GB
   * CPU 2コア　
   * メモリ 8GB  
-  * ホスト名 applicaton02  
-  * FQDN application02.[社員番号].example.local
+  * ホスト名 apl  
+  * FQDN apl.[社員番号].example.local
 
 ## Systems Manager
 Systems Managerを利用して、セッション管理とパッチ管理を行う。
@@ -77,11 +77,19 @@ FSx for Windowsを利用してWindowsのディスクを拡張する。
 ## AWS Backup
 AWS Backupを利用してバックアップ、リストアを統合管理する。
 ### バックアップ  
+1. 手順1
+2. 手順2
 ### リストア  
+1. 手順1
+2. 手順2
 
 ## パフォーマンス監視、ログ監視
-### CloudWatch
-### マカレル
+### CloudWatch  
+1. 手順1
+2. 手順2
+### マカレル  
+1. 手順1
+2. 手順2
 
 # Infrastructure as Code
 ## Cloudformation
