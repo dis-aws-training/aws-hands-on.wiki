@@ -1,5 +1,5 @@
 # 仮想サーバ 
-  実践的なサーバ構築を実施する
+  実践的なサーバ構築を実施する。
 ## VPCの作成と設定
 1. VPCを作成する。  
   IPv4CIDRブロック : 10.0.0.0/16
@@ -12,21 +12,42 @@
 
 1. VPCを設定する。  
   * インターネットゲートウェイを作成しVPCにアタッチする。
-  * NATゲートウェイを AZ-a の PublicSubnet に作成する。  
+  * NATゲートウェイを PublicSubnetA に作成する。  
     このハンズオンでは、NATゲートウェイをシングル構成にする。
   * ルートテーブルを作成し、設定する。  
      rtb-Public  
      rtb-Private  
   * ルートテーブルをサブネットに関連付ける。    
   * VPCフローログを設定する。  
-      CloudWatchLogsに２週間保存  
-      S3に180日間保存 ライフサイクル設定
+     * CloudWatchLogs に２週間保存する。  
+     * S3 に 180日間保存する。
+     * S3 ライフサイクルを設定する。
   * デフォルトセキュリティグループのルールを削除する。  
-  * テスト用のEC２を作成し設定を確認して削除する。  
+        せキュリティHUBのチェックでひっかかるため。
+  * 踏台サーバ (EC2) を PublicSubnetA に構築する。
+  * 接続確認サーバ (EC2) を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。
+  
+    * Macから接続する手順  
+      $ cd /Users/[UserName]/Download  
+      $ chmod 600 ./[KeyPairName]  
+      $ scp ./[KeyPairName] -i [KeyPairName] ec2-user@[踏台サーバのPublicIPaddress]  
+      $ ssh -i [KeyPariName] ec2-user@[踏台サーバのPublicIPaddress]  
+      $ chmod 600 ./[KeyPairName]  
+      $ ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
+      $ curl https://google.co.jp
+
+    * WindowsPCから接続する手順  
+      テラターム で [踏台サーバのPublicIPaddress]に接続する。  
+      テラタームのメニュー > SCP で キーペアファイルを転送する。  
+      テラタームで [踏台サーバのPublicIPaddress]に ssh 接続する。    
+      $ chmod 600 ./[KeyPairName]  
+      $ ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
+      $ curl https://google.co.jp
+
+   * 接続確認用 EC2 を削除する。
 
 ## EC2の構築 
-  RHELサーバとWindowsサーバを構築する。  
-  インスタンスを停止、起動しても設定が維持されることを確認する。  
+  RHELサーバとWindowsサーバを構築し、インスタンスを停止・起動しても、設定が維持することを確認する。  
 
 ### RHEL  
   RHELサーバを以下のパラメーターで作成する。
@@ -39,8 +60,8 @@
   * FQDN web.[社員番号].example.local  
 
 Linuxは以下の設定を行う。  
-https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
-https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
+ https://aws.amazon.com/jp/premiumsupport/knowledge-centerlinux-static-hostname-rhel7-centos7/  
+ https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。
@@ -54,38 +75,24 @@ https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/
   * Workグループ  
 
 Windowsは、AWS独自の設定は不要のはず。  
-https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
+  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 
 ### RHEL、Windows共通の設定
 * インスタンスに終了保護を設定する。
 
 ## Systems Manager
-Systems Managerを利用して、セッション管理とパッチ管理を行う。
-[参考]  
+Systems Managerを利用して、セッション管理とパッチ管理を行う。  
 https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/what-is-systems-manager.html  
 https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 
 ### Session Manager
 #### セットアップ
-1. RHELにログインしてSSMエージェントをインストールする。WindowsServer2019はデフォルトでインストール済。
-* Macから接続する  
-  $ cd /Users/[UserName]/Download  
-  $ chmod 600 ./[KeyPairName]  
-  $ scp ./[KeyPairName] -i [KeyPairName] ec2-user@[PublicIPaddress]  
-  $ ssh -i [KeyPariName] ec2-user@[PublicIPaddress]  
-  $ chmod 600 ./[KeyPairName]  
-  $ ssh -i [KeyPariName] ec2-user@10.0.2.10  
+1. RHELにログインして SSMエージェントをインストールする。WindowsServer2019はデフォルトでインストール済。
   $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
   $ sudo systemctl status amazon-ssm-agent  
 
-* WindowsClidtenから接続する  
-  Teraterm で PublicIPaddress に接続する。  
-　メニュー > SCP で キーペアファイルを転送する。  
-　sshで接続する。  
-  $ chmod 600 ./[KeyPairName]  
-  $ ssh -i [KeyPariName] ec2-user@10.0.2.10  
-  $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
-  $ sudo systemctl status amazon-ssm-agent  
+1.  AWSコンソール > SSM Mansger > 高速セットアップ を開く
+2.  やったぜ高速セットアップ、しばらくまつ。
 
 #### RHEL
 1. 手順1
@@ -103,7 +110,7 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 2. 手順2
 
 ## EFS
-EFSを利用してRHELのディスクを拡張する。
+EFSを利用してRHELのディスクを8pbに拡張する。
 1. 手順１
 2. 手順2 
 ## FSx for Windows(座学のみ)
