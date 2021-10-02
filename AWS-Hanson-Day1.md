@@ -70,7 +70,7 @@ EFSを利用してRHELのディスクを拡張する。
 ###
 1. 手順１
 2. 手順2 
-## FSx for Windows(チームAのみ実施)
+## FSx for Windows(座学のみ)
 FSx for Windowsを利用してWindowsのディスクを拡張する。
 1. 手順1
 2. 手順2
@@ -81,8 +81,8 @@ AWS Backupを利用してバックアップ、リストアを統合管理する�
 ## リストア
 
 ## パフォーマンス監視、ログ監視
-###CloudWatch
-###マカレル
+### CloudWatch
+### マカレル
 
 # Infrastructure as Code
 ## 項目1
