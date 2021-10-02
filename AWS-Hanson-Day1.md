@@ -1,5 +1,5 @@
 # EC2
-1. 1. VPCを作成する  
+1. VPCを作成する  
 https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/what-is-amazon-vpc.html  
 AAA  
 BBB  
