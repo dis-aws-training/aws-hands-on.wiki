@@ -25,7 +25,8 @@
   * テスト用のEC２を作成し設定を確認して削除する。  
 
 ## EC2の構築 
-  RHELサーバとWindowsサーバを構築する。停止、起動を実行して設定が維持されることを確認する。
+  RHELサーバとWindowsサーバを構築する。  
+  インスタンスを停止、起動しても設定が維持されることを確認する。  
 
 ### RHEL  
   RHELサーバを以下のパラメーターで作成する。
@@ -49,7 +50,8 @@ https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/
   * CPU 2コア　
   * メモリ 8GB  
   * ホスト名 apl  
-  * FQDN apl.[社員番号].example.local  
+  * FQDN apl.[社員番号].example.local
+  * Workグループ  
 
 Windowsは、AWS独自の設定は不要のはず。  
 https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
@@ -65,20 +67,25 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 
 ### Session Manager
 #### セットアップ
-RHELにログインし、SSMエージェントをインストールする。Windowsはデフォルトでインストール済。
-* Mac  
-  $cd /Users/<UserName>/Download  
-  $chmod 600 ./<KeyPairName>  
-  $scp ./<KeyPairName> -i <KeyPairName> ec2-user@<PublicIPaddress>  
-  $ssh -i <KeyPariName> ec2-user@<PublicIPaddress>  
-  $chmod 600 ./<KeyPairName>  
-  $ssh -i <KeyPariName> ec2-user@10.0.2.10  
+1. RHELにログインしてSSMエージェントをインストールする。WindowsServer2019はデフォルトでインストール済。
+* Macから接続する  
+  $ cd /Users/[UserName]/Download  
+  $ chmod 600 ./[KeyPairName]  
+  $ scp ./[KeyPairName] -i [KeyPairName] ec2-user@[PublicIPaddress]  
+  $ ssh -i [KeyPariName] ec2-user@[PublicIPaddress]  
+  $ chmod 600 ./[KeyPairName]  
+  $ ssh -i [KeyPariName] ec2-user@10.0.2.10  
+  $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
+  $ sudo systemctl status amazon-ssm-agent  
 
-* Windows  
-  TeratermでPublicIPaddressに接続する。
-　メニュー > SCP で キーペアファイルを転送する。
-　sshで接続する。
-　
+* WindowsClidtenから接続する  
+  Teraterm で PublicIPaddress に接続する。  
+　メニュー > SCP で キーペアファイルを転送する。  
+　sshで接続する。  
+  $ chmod 600 ./[KeyPairName]  
+  $ ssh -i [KeyPariName] ec2-user@10.0.2.10  
+  $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
+  $ sudo systemctl status amazon-ssm-agent  
 
 #### RHEL
 1. 手順1
