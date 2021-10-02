@@ -11,7 +11,7 @@
 
 * VPCを設定する。  
   * ルートテーブル作成  
-    rtb-Public 
+    rtb-Public  
     rtb-Private  
   * サブネットを関連付け
   * インターネットゲートウェイ作成とアタッチ
