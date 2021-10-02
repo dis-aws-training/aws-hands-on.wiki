@@ -11,9 +11,9 @@
 
 * VPCを設定する。  
   * NATゲートウェイを AZ-a と AZ-b の PublicSubnet に作成する。  
-  * ルートテーブルを作成し、設定する。   
-    rtb-Public  
-    rtb-Private  
+  * ルートテーブル rtb-Public,rtb-PrivateA,rtb-PrivateB を作成し、設定する。   
+     
+      
   * ルートテーブルをサブネットに関連付ける。  
   * インターネットゲートウェイを作成しVPCにアタッチする。  
   * VPCフローログの設定  
