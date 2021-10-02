@@ -10,14 +10,13 @@
   PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
 * VPCを設定する。  
-  * ルートテーブル作成  
+  * NATゲートウェイを AZ-a と AZ-b の PublicSubnet に作成する。  
+  * ルートテーブルを作成し、設定する。   
     rtb-Public  
     rtb-Private  
-  * サブネットを関連付け
-  * インターネットゲートウェイ作成とアタッチ
-  * NATゲートウェイの作成    
-    AZ-aとAZ-bのPublicSubnetに作成する。  
-  
+  * ルートテーブルにサブネットを関連付ける。  
+  * インターネットゲートウェイを作成しVPCにアタッチする。  
+  *
   * VPCフローログの設定  
     CloudwatchLogsに保存　保存期間２週間  
     S3に保存　保存期間180日 ライフサイクル設定
