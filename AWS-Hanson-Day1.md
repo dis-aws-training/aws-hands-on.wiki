@@ -14,9 +14,7 @@
   * ルートテーブルを作成し、設定する。  
     rtb-Public  
     rtb-PrivateA  
-    rtb-PrivateB  
-     
-      
+    rtb-PrivateB    
   * ルートテーブルをサブネットに関連付ける。  
   * インターネットゲートウェイを作成しVPCにアタッチする。  
   * VPCフローログの設定  
