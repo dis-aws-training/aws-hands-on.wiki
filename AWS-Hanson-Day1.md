@@ -11,13 +11,13 @@
   PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
 1. VPCを設定する。  
+  * インターネットゲートウェイを作成しVPCにアタッチする。
   * NATゲートウェイを AZ-a の PublicSubnet に作成する。  
     このハンズオンでは、NATゲートウェイをシングル構成にする。
   * ルートテーブルを作成し、設定する。  
      rtb-Public  
      rtb-Private  
-  * ルートテーブルをサブネットに関連付ける。  
-  * インターネットゲートウェイを作成しVPCにアタッチする。  
+  * ルートテーブルをサブネットに関連付ける。    
   * VPCフローログを設定する。  
       CloudWatchLogsに２週間保存  
       S3に180日間保存 ライフサイクル設定
@@ -37,8 +37,7 @@
   * ホスト名 web
   * FQDN web.[社員番号].example.local  
 
-[参考]  
-Linuxの場合、以下の設定を行う。  
+Linuxは以下の設定を行う。  
 https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
 https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
 
@@ -52,17 +51,28 @@ https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/
   * ホスト名 apl  
   * FQDN apl.[社員番号].example.local  
 
-[参考]  
-Windowsの場合、AWS独自の設定は不要のはず。  
+Windowsは、AWS独自の設定は不要のはず。  
 https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 
+### RHEL、Windows共通の設定
+* インスタンスに終了保護を設定する。
+
 ## Systems Manager
-Systems Managerを利用して、セッション管理とパッチ管理を行う。  
+Systems Managerを利用して、セッション管理とパッチ管理を行う。
 [参考]  
 https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/what-is-systems-manager.html  
 https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 
 ### Session Manager
+#### セットアップ
+RHELにログインし、SSMエージェントをインストールする。Windowsはデフォルトでインストール済。
+* Mac
+`  $cd /Users/<UserName>/Download`
+  `$chmod 600 ./<KeyPairName>`
+  `$scp ./<KeyPairName> -i <KeyPairName> ec2-user@<PublicIPaddress>`
+  `$ssh -i <KeyPariName> ec2-user@<PublicIPaddress>`
+* Windows
+
 #### RHEL
 1. 手順1
 2. 手順2
