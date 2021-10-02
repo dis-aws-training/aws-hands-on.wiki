@@ -35,6 +35,7 @@
   * メモリ 8GB
   * ホスト名 web
   * FQDN web.[社員番号].example.local
+　
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。
@@ -44,7 +45,9 @@
   * CPU 2コア　
   * メモリ 8GB  
   * ホスト名 apl  
-  * FQDN apl.[社員番号].example.local
+  * FQDN apl.[社員番号].example.local  
+https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/
+https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/
 
 ## Systems Manager
 Systems Managerを利用して、セッション管理とパッチ管理を行う。
