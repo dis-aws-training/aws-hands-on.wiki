@@ -16,7 +16,7 @@
   * サブネットを関連付け
   * インターネットゲートウェイ作成とアタッチ
   * NATゲートウェイの作成    
-    AZ-aとAZ-bのPublicSubbetに作成する。  
+    AZ-aとAZ-bのPublicSubnetに作成する。  
   
   * VPCフローログの設定  
 　* 
