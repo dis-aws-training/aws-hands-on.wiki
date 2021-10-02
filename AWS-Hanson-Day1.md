@@ -10,11 +10,11 @@
   PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
 * VPCを設定する。  
-  * NATゲートウェイを AZ-a と AZ-b の PublicSubnet に作成する。  
+  * NATゲートウェイを AZ-a の PublicSubnet に作成する。  
+   このハンズオンでは、シングル構成にする。
   * ルートテーブルを作成し、設定する。  
     rtb-Public  
-    rtb-PrivateA  
-    rtb-PrivateB    
+    rtb-Private     
   * ルートテーブルをサブネットに関連付ける。  
   * インターネットゲートウェイを作成しVPCにアタッチする。  
   * VPCフローログの設定  
