@@ -1,12 +1,11 @@
 # EC2
-## ホスト名の変更と、固定IPアドレス
-1. VPCを作成する  
-https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/what-is-amazon-vpc.html
-
+1. 1. VPCを作成する  
+https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/what-is-amazon-vpc.html  
 AAA  
 BBB  
-1. EC2を作成する
 
+2. EC2を作成する
+## ホスト名の変更と、固定IPアドレス
 ## パッチ適用
 ## ネットワークストレージ
 ***
