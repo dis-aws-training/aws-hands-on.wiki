@@ -24,8 +24,8 @@
      * S3 ライフサイクルを設定する。
   * デフォルトセキュリティグループのルールを削除する。  
         せキュリティHUBのチェックでひっかかるため。
-  * 踏台サーバ (EC2) を PublicSubnetA に構築する。
-  * 接続確認サーバ (EC2) を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。
+  * 踏台サーバ(EC2)を PublicSubnetA に構築する。
+  * 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。
   
     * Macから接続する手順  
       $ cd /Users/[UserName]/Download  
@@ -83,7 +83,7 @@ Windowsは、AWS独自の設定は不要のはず。
 ## Systems Manager
 Systems Managerを利用して、セッション管理とパッチ管理を行う。  
 https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/what-is-systems-manager.html  
-https://dev.classmethod.jp/articles/systems-manager-quick-setup/
+https://dev.classmethod.jp/articles/systems-manager-quick-setup/  
 
 ### Session Manager
 #### セットアップ
@@ -92,7 +92,7 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
   $ sudo systemctl status amazon-ssm-agent  
 
 1.  AWSコンソール > SSM Mansger > 高速セットアップ を開く
-2.  やったぜ高速セットアップ、しばらくまつ。
+1. 
 
 #### RHEL
 1. 手順1
