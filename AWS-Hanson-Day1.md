@@ -92,7 +92,7 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
   $ sudo systemctl status amazon-ssm-agent  
 
 1.  AWSコンソール > SSM Mansger > 高速セットアップ を開く
-1. 
+1. ![2021-10-07 071311](https://user-images.githubusercontent.com/14766563/136291080-f90c5351-b132-4681-bcea-0a244e46f2ef.png)
 
 #### RHEL
 1. 手順1
