@@ -109,14 +109,14 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 1. フリートマネージャーを開き、インスタンスが表示されていることを確認する。
 ![ssm06](https://user-images.githubusercontent.com/14766563/136692569-cc9f0aa1-31cf-49c9-b8ba-70bdfb59b3dc.png)
 
-#### RHEL
-1. 手順1
-2. 手順2
-#### Windows
-1. 手順1
-2. 手順2
+### セッションマネージャー
+　　セッションマネージャーを開き、EC2インスタンスに接続できることを確認する。
+　　https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/session-manager.html
 
-### PatchManager
+### パッチマネージャー
+　　パッチマネージャーを開き、今すぐパッチ適用を選択して、スキャンする。
+　　https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/systems-manager-patch.html
+
 #### RHEL
 1. 手順1
 2. 手順2
