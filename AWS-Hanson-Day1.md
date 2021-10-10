@@ -2,6 +2,7 @@
   * 実践的なサーバ構築を実施する。  
   * RHELとWindowsサーバをパラメーターのとおり構築する。  
   * パッチ適用の自動化、EFSの利用、バックアップの統合管理、外部サービス(マカレル)による監視、構築の自動化を行う。  
+
 ## VPCの作成と設定
 1. VPCを作成する。  
   IPv4CIDRブロック : 10.0.0.0/16
@@ -62,7 +63,7 @@
   * ホスト名 web
   * FQDN web.[社員番号].example.local  
 
-Linuxは以下の設定を行う。  
+ Linuxは以下の設定を行う。  
  https://aws.amazon.com/jp/premiumsupport/knowledge-centerlinux-static-hostname-rhel7-centos7/  
  https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
 
@@ -77,7 +78,7 @@ Linuxは以下の設定を行う。
   * FQDN db.[社員番号].example.local
   * Workグループ  
 
-Windowsは、AWS独自の設定は不要(?)だが念のため確認する。  
+  Windowsは、AWS独自の設定は不要(?)だが念のため確認する。  
   https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 
 ### RHEL、Windows共通の設定
@@ -95,8 +96,12 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
   $ sudo systemctl status amazon-ssm-agent 　
   $ sudo yum install @python36 
 
-1.  AWSコンソール > SSM Mansger > 高速セットアップ を開く
-1. ![2021-10-07 071311](https://user-images.githubusercontent.com/14766563/136291080-f90c5351-b132-4681-bcea-0a244e46f2ef.png)
+1. AWSコンソール > SSM Mansger > 高速セットアップ > Create
+    [ssm01](https://user-images.githubusercontent.com/14766563/136692246-fe231cba-61c5-4440-8560-c56da262c7d8.png)
+    [ssm02](https://user-images.githubusercontent.com/14766563/136692250-cf15937f-aee2-4c4c-a188-52e562444823.png)
+    [ssm03](https://user-images.githubusercontent.com/14766563/136692253-d2196ed4-8ebc-46f5-8fd9-2bcb017d2806.png)
+    [ssm04](https://user-images.githubusercontent.com/14766563/136692256-71c32c59-3600-4b3d-af5b-9fb7457949d9.png)
+    [ssm05](https://user-images.githubusercontent.com/14766563/136692259-93990aca-8568-4d8d-bab3-0f9173f7f274.png
 
 #### RHEL
 1. 手順1
