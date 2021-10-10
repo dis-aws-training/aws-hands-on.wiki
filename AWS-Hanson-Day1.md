@@ -94,14 +94,14 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 1. RHELにログインして SSMエージェントと　python をインストールする。WindowsServer2019はデフォルトで SSMエージェントがインストールされている。  
   $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
   $ sudo systemctl status amazon-ssm-agent 　
-  $ sudo yum install @python36 
+  $ sudo yum install @python36  
 
 1. AWSコンソール > SSM Mansger > 高速セットアップ > Create
-    [ssm01](https://user-images.githubusercontent.com/14766563/136692246-fe231cba-61c5-4440-8560-c56da262c7d8.png)
-    [ssm02](https://user-images.githubusercontent.com/14766563/136692250-cf15937f-aee2-4c4c-a188-52e562444823.png)
-    [ssm03](https://user-images.githubusercontent.com/14766563/136692253-d2196ed4-8ebc-46f5-8fd9-2bcb017d2806.png)
-    [ssm04](https://user-images.githubusercontent.com/14766563/136692256-71c32c59-3600-4b3d-af5b-9fb7457949d9.png)
-    [ssm05](https://user-images.githubusercontent.com/14766563/136692259-93990aca-8568-4d8d-bab3-0f9173f7f274.png
+![ssm01](https://user-images.githubusercontent.com/14766563/136692246-fe231cba-61c5-4440-8560-c56da262c7d8.png)
+![ssm02](https://user-images.githubusercontent.com/14766563/136692250-cf15937f-aee2-4c4c-a188-52e562444823.png)
+![ssm03](https://user-images.githubusercontent.com/14766563/136692253-d2196ed4-8ebc-46f5-8fd9-2bcb017d2806.png)
+![ssm04](https://user-images.githubusercontent.com/14766563/136692256-71c32c59-3600-4b3d-af5b-9fb7457949d9.png)
+![ssm05](https://user-images.githubusercontent.com/14766563/136692259-93990aca-8568-4d8d-bab3-0f9173f7f274.png)
 
 #### RHEL
 1. 手順1
