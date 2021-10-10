@@ -1,4 +1,4 @@
-# 仮想サーバ  
+# 仮想サーバ
   * 実践的なサーバ構築を実施する。  
   * RHELとWindowsサーバをパラメーターのとおり構築する。  
   * パッチ適用の自動化、EFSの利用、バックアップの統合管理、外部サービス(マカレル)による監視、構築の自動化を行う。  
@@ -53,7 +53,7 @@
 ## EC2の構築
   RHELサーバとWindowsサーバを構築し、インスタンスを停止・起動しても、設定が維持されることを確認する。  
 
-### RHEL  
+### RHEL
   RHELサーバを以下のパラメーターで作成する。  
   * RHEL8.x(8系の最新版)  
   * 固定IPアドレス 10.0.2.10  
@@ -84,7 +84,7 @@
 ### RHEL、Windows共通の設定
   * インスタンスに終了保護を設定する。
 
-## Systems Manager
+## SystemsManager
   Systems Managerを利用して、セッション管理とパッチ管理を行う。  
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/what-is-systems-manager.html  
   https://dev.classmethod.jp/articles/systems-manager-quick-setup/  
@@ -110,7 +110,7 @@
 1. フリートマネージャーを開き、インスタンスが表示されていることを確認する。  
 ![ssm06](https://user-images.githubusercontent.com/14766563/136692569-cc9f0aa1-31cf-49c9-b8ba-70bdfb59b3dc.png)
 
-### セッションマネージャー  
+### セッションマネージャー
   セッションマネージャーを開き、EC2インスタンスに接続できることを確認する。  
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/session-manager.html  
 
@@ -136,20 +136,21 @@
 
 ## AWS Backup
 AWS Backupを利用してバックアップ、リストアを統合管理する。
-### バックアップ  
+
+### バックアップ
   AWS Backupを利用して、以下のオンプレミスでのバックアップ要件を満たす設定をする。
   + 毎週日曜日の 2:00 に週次でフルバックアップを取得し、5週間保存する。
   + 毎日 2:00 に差分バックアップを取得し、7日間保存する。
 
-### リストア  
+### リストア
 + IPアドレスを変更して、リストアを実行する。
 + IPアドレスを変更せずに、リストアを実行する。
 
 ## パフォーマンス・ログ監視
-### CloudWatch  
+### CloudWatch
 1. 手順1
 1. 手順2
-### マカレル  
+### マカレル
   マカレルで監視を実装する。  
 1. マカレルにログインし、ホストを登録する。  
 　 https://ja.mackerel.io/
@@ -158,10 +159,10 @@ AWS Backupを利用してバックアップ、リストアを統合管理する�
 + メモリ  
 + プロセス監視　httpd  
 
-## IaC  
-### CloudFormation  
+## IaC
+### CloudFormation
   ここまでの構築手順をコード化する。  
 1. CloudFormationをエクスポートしてカスタマイズする。  
-### Terraform  
+### Terraform
 1. 手順1  
 2. 手順2  
