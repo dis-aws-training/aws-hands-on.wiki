@@ -1,6 +1,6 @@
 # 仮想サーバ  
   * 実践的なサーバ構築を実施する。  
-  * RHELとWindowsサーバをパラメーターシートのとおり構築する。  
+  * RHELとWindowsサーバをパラメーターのとおり構築する。  
   * パッチ適用の自動化、EFSの利用、バックアップの統合管理、外部サービス(マカレル)による監視、構築の自動化を行う。  
 ## VPCの作成と設定
 1. VPCを作成する。  
@@ -92,7 +92,7 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 #### セットアップ
 1. RHELにログインして SSMエージェントと　python をインストールする。WindowsServer2019はデフォルトで SSMエージェントがインストールされている。  
   $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
-  $ sudo systemctl status amazon-ssm-agent 
+  $ sudo systemctl status amazon-ssm-agent 　
   $ sudo yum install @python36 
 
 1.  AWSコンソール > SSM Mansger > 高速セットアップ を開く
