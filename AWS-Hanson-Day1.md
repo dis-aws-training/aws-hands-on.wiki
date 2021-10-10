@@ -110,28 +110,21 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 ![ssm06](https://user-images.githubusercontent.com/14766563/136692569-cc9f0aa1-31cf-49c9-b8ba-70bdfb59b3dc.png)
 
 ### セッションマネージャー
-　　セッションマネージャーを開き、EC2インスタンスに接続できることを確認する。
-　　https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/session-manager.html
+　　セッションマネージャーを開き、EC2インスタンスに接続できることを確認する。  
+    https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/session-manager.html
 
 ### パッチマネージャー
-　　パッチマネージャーを開き、今すぐパッチ適用を選択して、スキャンする。
-　　https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/systems-manager-patch.html
-
-#### RHEL
-1. 手順1
-2. 手順2
-#### Windows
-1. 手順1
-2. 手順2
+　　パッチマネージャーを開き、今すぐパッチ適用を選択して、スキャンする。   
+    https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/systems-manager-patch.html
 
 ## EFS
-EFSを利用してRHELのディスクを8pbに拡張する。
-1. 手順１
-2. 手順2 
-## FSx for Windows(座学のみ)
-FSx for Windowsを利用してWindowsのディスクを拡張する。
+   EFSを利用してRHELの/data を置き換える。
 1. 手順1
-2. 手順2
+2. 手順2 
+
+## Amazon FSx for Windows File Server(座学のみ)
+FSx for Windowsを利用してWindows /data を置き換える。
+https://aws.amazon.com/jp/blogs/news/webinar-fsx-title-2019/
 
 ## AWS Backup
 AWS Backupを利用してバックアップ、リストアを統合管理する。
