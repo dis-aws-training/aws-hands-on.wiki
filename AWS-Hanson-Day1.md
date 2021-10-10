@@ -13,18 +13,18 @@
   PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
 1. VPCを設定する。  
-  * インターネットゲートウェイを作成しVPCにアタッチする。
+  * インターネットゲートウェイを作成しVPCにアタッチする。  
   * NATゲートウェイを PublicSubnetA に作成する。  
-    このハンズオンでは、NATゲートウェイをシングル構成にする。
+    このハンズオンでは、NATゲートウェイをシングル構成にする。  
   * ルートテーブルを作成し、設定する。  
      rtb-Public  
      rtb-Private  
-  * ルートテーブルをサブネットに関連付ける。    
+  * ルートテーブルをサブネットに関連付ける。  
   * VPCフローログを設定する。  
      * CloudWatchLogs に２週間保存する。  
-     * S3 に 180日間保存する。
-     * S3 ライフサイクルを設定する。
-  * デフォルトセキュリティグループのルールを削除する。  
+     * S3 に 180日間保存する。  
+     * S3 ライフサイクルを設定する。  
+  * デフォルトセキュリティグループのルールを変更する。  
      https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html  
      4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。
   * 踏台サーバ(EC2)を PublicSubnetA に構築する。
@@ -73,11 +73,11 @@ Linuxは以下の設定を行う。
   * ディスク C:100GB E:10GB
   * CPU 2コア　
   * メモリ 8GB  
-  * ホスト名 apl  
-  * FQDN apl.[社員番号].example.local
+  * ホスト名 db  
+  * FQDN db.[社員番号].example.local
   * Workグループ  
 
-Windowsは、AWS独自の設定は不要のはず。  
+Windowsは、AWS独自の設定は不要(?)だが念のため確認する。  
   https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 
 ### RHEL、Windows共通の設定
@@ -90,9 +90,10 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 
 ### Session Manager
 #### セットアップ
-1. RHELにログインして SSMエージェントをインストールする。WindowsServer2019はデフォルトでインストール済。  
+1. RHELにログインして SSMエージェントと　python をインストールする。WindowsServer2019はデフォルトで SSMエージェントがインストールされている。  
   $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
-  $ sudo systemctl status amazon-ssm-agent  
+  $ sudo systemctl status amazon-ssm-agent 
+  $ sudo yum install @python36 
 
 1.  AWSコンソール > SSM Mansger > 高速セットアップ を開く
 1. ![2021-10-07 071311](https://user-images.githubusercontent.com/14766563/136291080-f90c5351-b132-4681-bcea-0a244e46f2ef.png)
