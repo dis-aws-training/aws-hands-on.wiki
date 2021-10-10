@@ -9,8 +9,8 @@
 
 1. VPCをサブネットに分割する。  
   PublicSubnetA  : 10.0.1.0/24 : AZ-a  
-  PrivateSubnetA : 10.0.2.0/24 : AZ-b   
-  PublicSubnetB  : 10.0.3.0/24 : AZ-a   
+  PrivateSubnetA : 10.0.2.0/24 : AZ-b  
+  PublicSubnetB  : 10.0.3.0/24 : AZ-a  
   PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
 1. VPCを設定する。  
@@ -27,9 +27,9 @@
      * S3 ライフサイクルを設定する。  
   * デフォルトセキュリティグループのルールを変更する。  
      https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html  
-     4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。
-  * 踏台サーバ(EC2)を PublicSubnetA に構築する。
-  * 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。
+     4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  
+  * 踏台サーバ(EC2)を PublicSubnetA に構築する。  
+  * 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。  
   
     * Macから接続する手順  
       $ cd /Users/[UserName]/Download  
@@ -38,29 +38,29 @@
       $ ssh -i [KeyPariName] ec2-user@[踏台サーバのPublicIPaddress]  
       $ chmod 600 ./[KeyPairName]  
       $ ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-      $ curl https://google.co.jp
+      $ curl https://google.co.jp  
 
     * WindowsPCから接続する手順  
       テラターム で [踏台サーバのPublicIPaddress]に接続する。  
       テラタームのメニュー > SCP で キーペアファイルを転送する。  
-      テラタームで [踏台サーバのPublicIPaddress]に ssh 接続する。    
+      テラタームで [踏台サーバのPublicIPaddress]に ssh 接続する。  
       $ chmod 600 ./[KeyPairName]  
       $ ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-      $ curl https://google.co.jp
+      $ curl https://google.co.jp  
 
-   * 接続確認用 EC2 を削除する。
+   * 接続確認用 EC2 を削除する。  
 
-## EC2の構築 
+## EC2の構築
   RHELサーバとWindowsサーバを構築し、インスタンスを停止・起動しても、設定が維持されることを確認する。  
 
 ### RHEL  
-  RHELサーバを以下のパラメーターで作成する。
-  * RHEL8.x(8系の最新版)
-  * 固定IPアドレス 10.0.2.10
-  * ディスク / 100GB /data 10GB
-  * CPU 2コア　
-  * メモリ 8GB
-  * ホスト名 web
+  RHELサーバを以下のパラメーターで作成する。  
+  * RHEL8.x(8系の最新版)  
+  * 固定IPアドレス 10.0.2.10  
+  * ディスク / 100GB /data 10GB  
+  * CPU 2コア  
+  * メモリ 8GB  
+  * ホスト名 web  
   * FQDN web.[社員番号].example.local  
 
  Linuxは以下の設定を行う。  
@@ -68,17 +68,17 @@
  https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
 
 ### Windows
-  Windowsサーバを以下のパラメーターで作成する。
-  * Windows Server 2019
-  * 固定IPアドレス 10.0.2.20
-  * ディスク C:100GB E:10GB
-  * CPU 2コア　
+  Windowsサーバを以下のパラメーターで作成する。  
+  * Windows Server 2019  
+  * 固定IPアドレス 10.0.2.20  
+  * ディスク C:100GB E:10GB  
+  * CPU 2コア  
   * メモリ 8GB  
   * ホスト名 db  
-  * FQDN db.[社員番号].example.local
+  * FQDN db.[社員番号].example.local  
   * Workグループ  
 
-  Windowsは、AWS独自の設定は不要(?)だが念のため確認する。  
+  Windowsは、AWS独自の設定は不要。  
   https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 
 ### RHEL、Windows共通の設定
@@ -93,60 +93,75 @@ https://dev.classmethod.jp/articles/systems-manager-quick-setup/
 #### セットアップ
 1. RHELにログインして SSMエージェントと　python をインストールする。WindowsServer2019はデフォルトで SSMエージェントがインストールされている。  
   $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
-  $ sudo systemctl status amazon-ssm-agent 　
+  $ sudo systemctl status amazon-ssm-agent  
   $ sudo yum install @python36  
 
-1. AWSコンソール > SSM Mansger > 高速セットアップ > Create
+1. AWSコンソール > SSM Mansger > 高速セットアップ > Create  
 ![ssm01](https://user-images.githubusercontent.com/14766563/136692246-fe231cba-61c5-4440-8560-c56da262c7d8.png)
-1. Host Management を選択する。
+1. Host Management を選択する。  
 ![ssm02](https://user-images.githubusercontent.com/14766563/136692250-cf15937f-aee2-4c4c-a188-52e562444823.png)
-1. Amazon CloudWatchにチェックを入れる。
+1. Amazon CloudWatchにチェックを入れる。  
 ![ssm03](https://user-images.githubusercontent.com/14766563/136692253-d2196ed4-8ebc-46f5-8fd9-2bcb017d2806.png)
-1. 下図のとおり選択する。
+1. 下図のとおり選択する。  
 ![ssm04](https://user-images.githubusercontent.com/14766563/136692256-71c32c59-3600-4b3d-af5b-9fb7457949d9.png)
-1. しばらく待つ
+1. しばらく待つ  
 ![ssm05](https://user-images.githubusercontent.com/14766563/136692259-93990aca-8568-4d8d-bab3-0f9173f7f274.png)
-1. フリートマネージャーを開き、インスタンスが表示されていることを確認する。
+1. フリートマネージャーを開き、インスタンスが表示されていることを確認する。  
 ![ssm06](https://user-images.githubusercontent.com/14766563/136692569-cc9f0aa1-31cf-49c9-b8ba-70bdfb59b3dc.png)
 
-### セッションマネージャー
+### セッションマネージャー  
 　　セッションマネージャーを開き、EC2インスタンスに接続できることを確認する。  
-    https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/session-manager.html
+　　
+    https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/session-manager.html  
 
 ### パッチマネージャー
-　　パッチマネージャーを開き、今すぐパッチ適用を選択して、スキャンする。   
-    https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/systems-manager-patch.html
+　　パッチマネージャーを開き、「今すぐパッチ適用」を選択してスキャンする。  
+    https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/systems-manager-patch.html  
 
 ## EFS
-   EFSを利用してRHELの/data を置き換える。
-1. 手順1
-2. 手順2 
+   EFSを利用してRHELの/data を置き換える。  
+1. EFSを開き、ファイルシステムの作成を選択する。  
+1. 名前：data　可用性と耐久性：リージョンを選択して作成する。  
+1. アクセスポイントを作成する。オプションは指定しない。  
+1. ユーザーガイドを参照して、 /data にマウントする。  
+    https://docs.aws.amazon.com/ja_jp/efs/latest/ug/mounting-fs.html  
+    https://docs.aws.amazon.com/ja_jp/efs/latest/ug/installing-amazon-efs-utils.html#installing-other-distro  
 
-## Amazon FSx for Windows File Server(座学のみ)
-FSx for Windowsを利用してWindows /data を置き換える。
-https://aws.amazon.com/jp/blogs/news/webinar-fsx-title-2019/
+ + EFSのセキュリティグループを変更する。
+ + VPCの名前解決を有効化する。
+
+## FSx for Windows File Server(座学のみ)
+　　FSx for Windowsを利用してWindows /data を置き換える。  
+　　https://aws.amazon.com/jp/blogs/news/webinar-fsx-title-2019/  
 
 ## AWS Backup
 AWS Backupを利用してバックアップ、リストアを統合管理する。
 ### バックアップ  
-1. 手順1
-2. 手順2
+  AWS Backupを利用して、以下のオンプレミスでのバックアップ要件を満たす設定をする。
+  + 毎週日曜日の 2:00 に週次でフルバックアップを取得し、5週間保存する。
+  + 毎日 2:00 に差分バックアップを取得し、7日間保存する。
+
 ### リストア  
-1. 手順1
-2. 手順2
++ IPアドレスを変更して、リストアを実行する。
++ IPアドレスを変更せずに、リストアを実行する。
 
 ## パフォーマンス・ログ監視
 ### CloudWatch  
 1. 手順1
 2. 手順2
 ### マカレル  
-1. 手順1
-2. 手順2
+マカレルで監視を実装する。
+1.マカレルにログインし、ホストを登録する。
+　 https://ja.mackerel.io/
+2. 以下の監視項目を登録する。
++ CPU
++ メモリ
++ プロセス監視　httpd
 
 # IaC
 ## CloudFormation
-1. 手順1
-2. 手順2
+ ここまでの構築手順をコード化する。
+1. CloudFormationをエクスポートしてカスタマイズする。
 ## Terraform
 1. 手順1
 2. 手順2
