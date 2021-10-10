@@ -89,8 +89,7 @@
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/what-is-systems-manager.html  
   https://dev.classmethod.jp/articles/systems-manager-quick-setup/  
 
-### Session Manager
-#### セットアップ
+### セットアップ
   1. RHELにログインして SSMエージェントと　python をインストールする。
     $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
     $ sudo systemctl status amazon-ssm-agent  
@@ -149,20 +148,20 @@ AWS Backupを利用してバックアップ、リストアを統合管理する�
 ## パフォーマンス・ログ監視
 ### CloudWatch  
 1. 手順1
-2. 手順2
+1. 手順2
 ### マカレル  
-  マカレルで監視を実装する。
-1.マカレルにログインし、ホストを登録する。
+  マカレルで監視を実装する。  
+1. マカレルにログインし、ホストを登録する。  
 　 https://ja.mackerel.io/
-2. 以下の監視項目を登録する。
-+ CPU
-+ メモリ
-+ プロセス監視　httpd
+2. 以下の監視項目を登録する。  
++ CPU  
++ メモリ  
++ プロセス監視　httpd  
 
-# IaC
-## CloudFormation
-  ここまでの構築手順をコード化する。
-1. CloudFormationをエクスポートしてカスタマイズする。
-## Terraform
-1. 手順1
-2. 手順2
+## IaC  
+### CloudFormation  
+  ここまでの構築手順をコード化する。  
+1. CloudFormationをエクスポートしてカスタマイズする。  
+### Terraform  
+1. 手順1  
+2. 手順2  
