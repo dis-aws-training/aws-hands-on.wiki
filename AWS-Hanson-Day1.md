@@ -162,20 +162,20 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
 
 ## IaC
   former2を利用して、CloudFormation と Terraform のコードを Generate する。  
-  VPCとEC2の構築をコード化する。EFSのコード化は[オプション]。
-    +  https://former2.com/ 
-    + 読み取り専用のIAMユーザーを作成し、former2にアクセスキーを登録する。
-    + Setings > Related Resources を有効にするとよい。
+  VPCとEC2の構築をコード化する。EFSのコード化は[オプション]。  
+  + https://former2.com/  
+  + 読み取り専用のIAMユーザーを作成し、former2にアクセスキーを登録する。  
+  + Setings > Related Resources を有効にするとよい。  
 
 ### CloudFormation
   構築手順をCloudFormation用のコードに変換する。  
-1. Generate したコードとCloudFormation入門を参考に、構築手順をコード化する。
+1. Generate したコードと CloudFormation入門 を参考にする。  
     https://dev.classmethod.jp/articles/cloudformation-beginner01/
 
 
 ### Terraform[オプション]
-  同様に Terraform でもコード化する。
-1. Generate したコードと 完全初心者向けTerraform入門 を参考にする。 Cloud9の構築は不要。
-  https://blog.dcs.co.jp/aws/20210401-terraformaws.html
-1. WindowsPCの場合は以下を参照する。
-1. https://qiita.com/miwato/items/b7e66cb087666c3f9583
+  構築手順を Terraform用のコードに変換する。  
+1. Generate したコードと 完全初心者向けTerraform入門 を参考にする。Cloud9の構築は不要。  
+  https://blog.dcs.co.jp/aws/20210401-terraformaws.html  
+1. WindowsPCの場合は以下を参照する。  
+   https://qiita.com/miwato/items/b7e66cb087666c3f9583  
