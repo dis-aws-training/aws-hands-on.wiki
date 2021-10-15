@@ -32,26 +32,26 @@
   + 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。  
   
     + Macから接続確認サーバへ接続する手順  
-      $ cd /Users/[UserName]/Download  
-      $ chmod 600 ./[KeyPairName]  
-      $ scp ./[KeyPairName] -i [KeyPairName] ec2-user@[踏台サーバのPublicIPaddress]  
-      $ ssh -i [KeyPariName] ec2-user@[踏台サーバのPublicIPaddress]  
-      $ chmod 600 ./[KeyPairName]  
-      $ ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-      $ curl https://google.co.jp  
+      $cd /Users/[UserName]/Download  
+      $chmod 600 ./[KeyPairName]  
+      $scp ./[KeyPairName] -i [KeyPairName] ec2-user@[踏台サーバのPublicIPaddress]  
+      $ssh -i [KeyPariName] ec2-user@[踏台サーバのPublicIPaddress]  
+      $chmod 600 ./[KeyPairName]  
+      $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
+      $curl https://google.co.jp  
 
     + WindowsPCから接続確認サーバへ接続する手順  
       テラターム で [踏台サーバのPublicIPaddress]に接続する。  
       テラタームのメニュー > SCP で キーペアファイルを転送する。  
       テラタームで [踏台サーバのPublicIPaddress]に ssh 接続する。  
-      $ chmod 600 ./[KeyPairName]  
-      $ ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-      $ curl https://google.co.jp  
+      $chmod 600 ./[KeyPairName]  
+      $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
+      $curl https://google.co.jp  
 
   + 接続確認用 EC2 を削除する。  
 
 ## EC2の構築
-  RHELサーバとWindowsサーバを構築し、インスタンスを停止・起動しても、設定が維持されることを確認する。  
+  RHELサーバとWindowsサーバを構築しする。インスタンスを停止・起動しても設定が維持されることを確認する。  
 
 ### RHEL
   RHELサーバを以下のパラメーターで作成する。  
@@ -92,9 +92,9 @@
 
 ### セットアップ
   1. RHELにログインして SSMエージェントと　python をインストールする。  
-    $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
-    $ sudo systemctl status amazon-ssm-agent  
-    $ sudo yum install @python36  
+    $sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/$SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
+    $sudo systemctl status amazon-ssm-agent  
+    $sudo yum install @python36  
 
   1. WindowsServer2019はデフォルトで SSMエージェントがインストールされている。  
 
@@ -122,7 +122,7 @@
   [オプション]開発機と本番機をグループ分けして適用する方法を確認する。
 
 ## EFS
-   EFSを利用してRHELの/data を置き換える。  
+   EFSを利用してRHELの /data を置き換える。  
 1. EFSを開き、ファイルシステムの作成を選択する。  
 1. 名前：data　可用性と耐久性：リージョンを選択して作成する。  
 1. アクセスポイントを作成する。オプションは指定しない。  
