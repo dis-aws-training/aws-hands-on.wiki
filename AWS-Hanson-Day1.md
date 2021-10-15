@@ -1,7 +1,7 @@
 # 仮想サーバ
-  * 実践的なサーバ構築を実施する。  
-  * RHELとWindowsサーバをパラメーターのとおり構築する。  
-  * パッチ適用の自動化、EFSの利用、バックアップの統合管理、外部サービス(マカレル)による監視、構築の自動化を行う。  
+  + 実践的なサーバ構築を実施する。  
+  + RHELとWindowsサーバをパラメーターのとおり構築する。  
+  + パッチ適用の自動化、EFSの利用、バックアップの統合管理、外部サービス(マカレル)による監視、構築の自動化を行う。  
 
 ## VPCの作成と設定
 1. VPCを作成する。  
@@ -14,24 +14,24 @@
   PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
 1. VPCを設定する。  
-  * インターネットゲートウェイを作成しVPCにアタッチする。  
-  * NATゲートウェイを PublicSubnetA に作成する。  
+  + インターネットゲートウェイを作成しVPCにアタッチする。  
+  + NATゲートウェイを PublicSubnetA に作成する。  
     このハンズオンでは、NATゲートウェイをシングル構成にする。  
-  * ルートテーブルを作成し、設定する。  
+  + ルートテーブルを作成し、設定する。  
     rtb-Public  
     rtb-Private  
-  * ルートテーブルをサブネットに関連付ける。  
-  * VPCフローログを設定する。  
-    * CloudWatchLogs に２週間保存する。  
-    * S3 に 180日間保存する。  
-    * S3 ライフサイクルを設定する。  
-  * デフォルトセキュリティグループのルールを変更する。  
+  + ルートテーブルをサブネットに関連付ける。  
+  + VPCフローログを設定する。  
+    + CloudWatchLogs に２週間保存する。  
+    + S3 に 180日間保存する。  
+    + S3 ライフサイクルを設定する。  
+  + デフォルトセキュリティグループのルールを変更する。  
     https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html  
     4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  
-  * 踏台サーバ(EC2)を PublicSubnetA に構築する。  
-  * 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。  
+  + 踏台サーバ(EC2)を PublicSubnetA に構築する。  
+  + 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。  
   
-    * Macから接続する手順  
+    + Macから接続確認サーバへ接続する手順  
       $ cd /Users/[UserName]/Download  
       $ chmod 600 ./[KeyPairName]  
       $ scp ./[KeyPairName] -i [KeyPairName] ec2-user@[踏台サーバのPublicIPaddress]  
@@ -40,7 +40,7 @@
       $ ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
       $ curl https://google.co.jp  
 
-    * WindowsPCから接続する手順  
+    + WindowsPCから接続確認サーバへ接続する手順  
       テラターム で [踏台サーバのPublicIPaddress]に接続する。  
       テラタームのメニュー > SCP で キーペアファイルを転送する。  
       テラタームで [踏台サーバのPublicIPaddress]に ssh 接続する。  
@@ -48,75 +48,78 @@
       $ ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
       $ curl https://google.co.jp  
 
-  * 接続確認用 EC2 を削除する。  
+  + 接続確認用 EC2 を削除する。  
 
 ## EC2の構築
   RHELサーバとWindowsサーバを構築し、インスタンスを停止・起動しても、設定が維持されることを確認する。  
 
 ### RHEL
   RHELサーバを以下のパラメーターで作成する。  
-  * RHEL8.x(8系の最新版)  
-  * 固定IPアドレス 10.0.2.10  
-  * ディスク / 100GB /data 10GB  
-  * CPU 2コア  
-  * メモリ 8GB  
-  * ホスト名 web  
-  * FQDN web.[社員番号].example.local  
+  + RHEL8.x(8系の最新版)  
+  + 固定IPアドレス 10.0.2.10  
+  + ディスク / 100GB /data 10GB  
+  + CPU 2コア  
+  + メモリ 8GB  
+  + ホスト名 web  
+  + FQDN web.[社員番号].example.local  
 
   Linuxは以下の設定を行う。  
-  https://aws.amazon.com/jp/premiumsupport/knowledge-centerlinux-static-hostname-rhel7-centos7/  
+  https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
   https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。  
-  * Windows Server 2019  
-  * 固定IPアドレス 10.0.2.20  
-  * ディスク C:100GB E:10GB  
-  * CPU 2コア  
-  * メモリ 8GB  
-  * ホスト名 db  
-  * FQDN db.[社員番号].example.local  
-  * Workグループ  
+  + Windows Server 2019  
+  + 固定IPアドレス 10.0.2.20  
+  + ディスク C:100GB E:10GB  
+  + CPU 2コア  
+  + メモリ 8GB  
+  + ホスト名 db  
+  + FQDN db.[社員番号].example.local  
+  + Workグループ  
+  + [オプション] 日本語化、タイムゾーン設定
 
   Windowsは、AWS独自の設定は不要。  
   https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
 
 ### RHEL、Windows共通の設定
-  * インスタンスに終了保護を設定する。
+  + インスタンスに終了保護を設定する。
 
-## SystemsManager
+## Systems Manager
   Systems Managerを利用して、セッション管理とパッチ管理を行う。  
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/what-is-systems-manager.html  
   https://dev.classmethod.jp/articles/systems-manager-quick-setup/  
 
 ### セットアップ
-  1. RHELにログインして SSMエージェントと　python をインストールする。
+  1. RHELにログインして SSMエージェントと　python をインストールする。  
     $ sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
     $ sudo systemctl status amazon-ssm-agent  
     $ sudo yum install @python36  
 
   1. WindowsServer2019はデフォルトで SSMエージェントがインストールされている。  
 
-1. AWSコンソール > SSM Mansger > 高速セットアップ > Create  
+1. AWSコンソールから高速セットアップを実行する。  
+    1. AWSコンソール > AWS Systems Mansger > 高速セットアップ > Create  
 ![ssm01](https://user-images.githubusercontent.com/14766563/136692246-fe231cba-61c5-4440-8560-c56da262c7d8.png)
-1. Host Management を選択する。  
+    1. Host Management を選択する。  
 ![ssm02](https://user-images.githubusercontent.com/14766563/136692250-cf15937f-aee2-4c4c-a188-52e562444823.png)
-1. Amazon CloudWatchにチェックを入れる。  
+    1. Amazon CloudWatchにチェックを入れる。  
 ![ssm03](https://user-images.githubusercontent.com/14766563/136692253-d2196ed4-8ebc-46f5-8fd9-2bcb017d2806.png)
-1. 下図のとおり選択する。  
+    1. 下図のとおり選択する。  
 ![ssm04](https://user-images.githubusercontent.com/14766563/136692256-71c32c59-3600-4b3d-af5b-9fb7457949d9.png)
-1. しばらく待つ  
+    1. しばらく待つ  
 ![ssm05](https://user-images.githubusercontent.com/14766563/136692259-93990aca-8568-4d8d-bab3-0f9173f7f274.png)
-1. フリートマネージャーを開き、インスタンスが表示されていることを確認する。  
+    1. フリートマネージャーを開き、インスタンスが表示されていることを確認する。  
 ![ssm06](https://user-images.githubusercontent.com/14766563/136692569-cc9f0aa1-31cf-49c9-b8ba-70bdfb59b3dc.png)
 
-### セッションマネージャー
+### Systems Manager セッションマネージャー
   セッションマネージャーを開き、EC2インスタンスに接続できることを確認する。  
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/session-manager.html  
 
-### パッチマネージャー
+### Systems Manager パッチマネージャー
   パッチマネージャーを開き、「今すぐパッチ適用」を選択してスキャンする。  
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/systems-manager-patch.html  
+  [オプション]開発機と本番機をグループ分けして適用する方法を確認する。
 
 ## EFS
    EFSを利用してRHELの/data を置き換える。  
@@ -135,16 +138,18 @@
   https://aws.amazon.com/jp/blogs/news/webinar-fsx-title-2019/  
 
 ## AWS Backup
-AWS Backupを利用してバックアップ、リストアを統合管理する。
+AWS Backupを利用してバックアップ、リストアを統合管理する。  
+https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.html
 
 ### バックアップ
-  AWS Backupを利用して、以下のオンプレミスでのバックアップ要件を満たす設定をする。
+  AWS Backupを利用して、次のオンプレミスでのバックアップ要件を満たすように設定をする。AWSに適したバックアップ方式に変更してよい。
   + 毎週日曜日の 2:00 に週次でフルバックアップを取得し、5週間保存する。
   + 毎日 2:00 に差分バックアップを取得し、7日間保存する。
+  + オンデマンド実行でバックアップを取得する。
 
 ### リストア
-+ IPアドレスを変更して、リストアを実行する。
-+ IPアドレスを変更せずに、リストアを実行する。
++ 別サーバとしてリストアを実行する。別のIPアドレスを割り当てる。
++ IPアドレスを変更せずに、同じサーバとしてリストアを実行する。
 
 ## パフォーマンス・ログ監視
 ### CloudWatch
