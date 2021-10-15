@@ -1,35 +1,35 @@
 # 仮想サーバ
   + 実践的なサーバ構築を実施する。  
   + RHELとWindowsサーバをパラメーターのとおり構築する。  
-  + パッチ適用の自動化、EFSの利用、バックアップの統合管理、外部サービス(マカレル)による監視、構築の自動化を行う。  
+  + パッチ適用の自動化、EFS利用、バックアップの統合管理、外部サービスによる監視、構築の自動化を行う。  
 
 ## VPCの作成と設定
 1. VPCを作成する。  
   IPv4CIDRブロック : 10.0.0.0/16
 
 1. VPCをサブネットに分割する。  
-  PublicSubnetA  : 10.0.1.0/24 : AZ-a  
-  PrivateSubnetA : 10.0.2.0/24 : AZ-b  
-  PublicSubnetB  : 10.0.3.0/24 : AZ-a  
-  PrivateSubnetB : 10.0.4.0/24 : AZ-b  
+    + PublicSubnetA  : 10.0.1.0/24 : AZ-a  
+    + PrivateSubnetA : 10.0.2.0/24 : AZ-b  
+    + PublicSubnetB  : 10.0.3.0/24 : AZ-a  
+    + PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
 1. VPCを設定する。  
-  + インターネットゲートウェイを作成しVPCにアタッチする。  
-  + NATゲートウェイを PublicSubnetA に作成する。  
-    このハンズオンでは、NATゲートウェイをシングル構成にする。  
-  + ルートテーブルを作成し、設定する。  
-    rtb-Public  
-    rtb-Private  
-  + ルートテーブルをサブネットに関連付ける。  
-  + VPCフローログを設定する。  
-    + CloudWatchLogs に２週間保存する。  
-    + S3 に 180日間保存する。  
-    + S3 ライフサイクルを設定する。  
-  + デフォルトセキュリティグループのルールを変更する。  
-    https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html  
-    4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  
-  + 踏台サーバ(EC2)を PublicSubnetA に構築する。  
-  + 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。  
+    + インターネットゲートウェイを作成しVPCにアタッチする。  
+    + NATゲートウェイを PublicSubnetA に作成する。  
+      このハンズオンでは、NATゲートウェイをシングル構成にする。  
+    + ルートテーブルを作成し、設定する。  
+      rtb-Public  
+      rtb-Private  
+    + ルートテーブルをサブネットに関連付ける。  
+    + VPCフローログを設定する。  
+      + CloudWatchLogs に２週間保存する。  
+      + S3 に 180日間保存する。  
+      + S3 ライフサイクルを設定する。  
+    + デフォルトセキュリティグループのルールを変更する。  
+      https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html  
+      4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  
+    + 踏台サーバ(EC2)を PublicSubnetA に構築する。  
+    + 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。  
   
     + Macから接続確認サーバへ接続する手順  
       $cd /Users/[UserName]/Download  
@@ -48,10 +48,10 @@
       $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
       $curl https://google.co.jp  
 
-  + 接続確認用 EC2 を削除する。  
+    + 接続確認用 EC2 を削除する。  
 
 ## EC2の構築
-  RHELサーバとWindowsサーバを構築しする。インスタンスを停止・起動しても設定が維持されることを確認する。  
+  RHELサーバとWindowsサーバを構築する。インスタンスを停止・起動しても設定が維持されることを確認する。  
 
 ### RHEL
   RHELサーバを以下のパラメーターで作成する。  
@@ -79,8 +79,8 @@
   + Workグループ  
   + [オプション] 日本語化、タイムゾーン設定
 
-  Windowsは、AWS独自の設定は不要。  
-  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html
+  Windowsは、追加設定不要。  
+  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html  
 
 ### RHEL、Windows共通の設定
   + インスタンスに終了保護を設定する。
@@ -91,7 +91,7 @@
   https://dev.classmethod.jp/articles/systems-manager-quick-setup/  
 
 ### セットアップ
-  1. RHELにログインして SSMエージェントと　python をインストールする。  
+  1. RHELにログインして SSMエージェントと python をインストールする。  
     $sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/$SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
     $sudo systemctl status amazon-ssm-agent  
     $sudo yum install @python36  
@@ -125,13 +125,10 @@
    EFSを利用してRHELの /data を置き換える。  
 1. EFSを開き、ファイルシステムの作成を選択する。  
 1. 名前：data　可用性と耐久性：リージョンを選択して作成する。  
-1. アクセスポイントを作成する。オプションは指定しない。  
+1. EFSのセキュリティグループを変更する。
 1. ユーザーガイドを参照して、 /data にマウントする。  
     https://docs.aws.amazon.com/ja_jp/efs/latest/ug/mounting-fs.html  
     https://docs.aws.amazon.com/ja_jp/efs/latest/ug/installing-amazon-efs-utils.html#installing-other-distro  
-
- + EFSのセキュリティグループを変更する。
- + VPCの名前解決を有効化する。
 
 ## FSx for Windows File Server(座学のみ)
   FSx for Windowsを利用してWindows /data を置き換える。  
@@ -142,32 +139,43 @@ AWS Backupを利用してバックアップ、リストアを統合管理する�
 https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.html
 
 ### バックアップ
-  AWS Backupを利用して、次のオンプレミスでのバックアップ要件を満たすように設定をする。AWSに適したバックアップ方式に変更してよい。
+  以下のオンプレミスでのバックアップ要件を満たすように設定をする。AWSに適したバックアップ要件に調整してよい。
   + 毎週日曜日の 2:00 に週次でフルバックアップを取得し、5週間保存する。
   + 毎日 2:00 に差分バックアップを取得し、7日間保存する。
-  + オンデマンド実行でバックアップを取得する。
 
 ### リストア
 + 別サーバとしてリストアを実行する。別のIPアドレスを割り当てる。
 + IPアドレスを変更せずに、同じサーバとしてリストアを実行する。
 
 ## パフォーマンス・ログ監視
-### CloudWatch
-1. 手順1
-1. 手順2
 ### マカレル
-  マカレルで監視を実装する。  
+  マカレルで監視を設定する。  
 1. マカレルにログインし、ホストを登録する。  
-　 https://ja.mackerel.io/
-2. 以下の監視項目を登録する。  
-+ CPU  
-+ メモリ  
-+ プロセス監視　httpd  
+    https://ja.mackerel.io/  
+    ID:  
+    PW:  
+1. 監視項目を登録する。  
+    + CPU  
+    + メモリ  
+    + [オプション] プロセス監視　httpd  
+    + [オプション] ログ監視
 
 ## IaC
+  former2を利用して、CloudFormation と Terraform のコードを Generate する。  
+  VPCとEC2の構築をコード化する。EFSのコード化は[オプション]。
+    +  https://former2.com/ 
+    + 読み取り専用のIAMユーザーを作成し、former2にアクセスキーを登録する。
+    + Setings > Related Resources を有効にするとよい。
+
 ### CloudFormation
-  ここまでの構築手順をコード化する。  
-1. CloudFormationをエクスポートしてカスタマイズする。  
-### Terraform
-1. 手順1  
-2. 手順2  
+  構築手順をCloudFormation用のコードに変換する。  
+1. Generate したコードとCloudFormation入門を参考に、構築手順をコード化する。
+    https://dev.classmethod.jp/articles/cloudformation-beginner01/
+
+
+### Terraform[オプション]
+  同様に Terraform でもコード化する。
+1. Generate したコードと 完全初心者向けTerraform入門 を参考にする。 Cloud9の構築は不要。
+  https://blog.dcs.co.jp/aws/20210401-terraformaws.html
+1. WindowsPCの場合は以下を参照する。
+1. https://qiita.com/miwato/items/b7e66cb087666c3f9583
