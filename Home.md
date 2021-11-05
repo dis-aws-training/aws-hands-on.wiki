@@ -1,1 +1,1 @@
-Welcome to the awsHanson wiki!
+Welcome to the AWS Hands-on wiki!
