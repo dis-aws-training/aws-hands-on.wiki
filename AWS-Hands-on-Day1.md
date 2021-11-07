@@ -1,10 +1,11 @@
 # 仮想サーバ
   + 実践的なサーバ構築を実施する。  
-  + RHELとWindowsサーバをパラメーターのとおり構築する。  
+  + RHELとWindowsサーバを詳細設定書のとおり構築する。  
   + パッチ適用の自動化、EFS利用、バックアップの統合管理、外部サービスによる監視、構築の自動化を行う。  
 
 ## VPCの作成と設定
 1. VPCを作成する。  
+  Name : VPC01
   IPv4CIDRブロック : 10.0.0.0/16
 
 1. VPCをサブネットに分割する。  
@@ -24,29 +25,28 @@
     + VPCフローログを設定する。  
       + CloudWatchLogs に２週間保存する。  
       + S3 に 180日間保存する。  
-      + S3 ライフサイクルを設定する。  
     + デフォルトセキュリティグループのルールを変更する。  
       https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html  
       4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  
     + 踏台サーバ(EC2)を PublicSubnetA に構築する。  
     + 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。  
   
-    + Macから接続確認サーバへ接続する手順  
-      $cd /Users/[UserName]/Download  
-      $chmod 600 ./[KeyPairName]  
-      $scp ./[KeyPairName] -i [KeyPairName] ec2-user@[踏台サーバのPublicIPaddress]  
-      $ssh -i [KeyPariName] ec2-user@[踏台サーバのPublicIPaddress]  
-      $chmod 600 ./[KeyPairName]  
-      $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-      $curl https://google.co.jp  
+      + Macから接続確認サーバへ接続する手順  
+        $cd /Users/[UserName]/Download  
+        $chmod 600 ./[KeyPairName]  
+        $scp ./[KeyPairName] -i [KeyPairName] ec2-user@[踏台サーバのPublicIPaddress]  
+        $ssh -i [KeyPariName] ec2-user@[踏台サーバのPublicIPaddress]  
+        $chmod 600 ./[KeyPairName]  
+        $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
+        $curl https://google.co.jp  
 
-    + WindowsPCから接続確認サーバへ接続する手順  
-      テラターム で [踏台サーバのPublicIPaddress]に接続する。  
-      テラタームのメニュー > SCP で キーペアファイルを転送する。  
-      テラタームで [踏台サーバのPublicIPaddress]に ssh 接続する。  
-      $chmod 600 ./[KeyPairName]  
-      $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-      $curl https://google.co.jp  
+      + WindowsPCから接続確認サーバへ接続する手順  
+        テラターム で [踏台サーバのPublicIPaddress]に接続する。  
+        テラタームのメニュー > SCP で キーペアファイルを転送する。  
+        テラタームで [踏台サーバのPublicIPaddress]に ssh 接続する。  
+        $chmod 600 ./[KeyPairName]  
+        $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
+        $curl https://google.co.jp  
 
     + 接続確認用 EC2 を削除する。  
 
