@@ -77,7 +77,7 @@
   + ホスト名 db  
   + FQDN db.[社員番号].example.local  
   + Workグループ  
-  + [オプション] 日本語化、タイムゾーン設定
+  +  日本語化、タイムゾーン設定
 
   Windowsは、追加設定不要。  
   https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html  
@@ -119,7 +119,7 @@
 ### Systems Manager パッチマネージャー
   パッチマネージャーを開き、「今すぐパッチ適用」を選択してスキャンする。  
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/systems-manager-patch.html  
-  [オプション]開発機と本番機をグループ分けして適用する方法を確認する。
+  開発機と本番機をグループ分けして適用する方法を確認する。
 
 ## EFS
    EFSを利用してRHELの /data を置き換える。  
@@ -152,17 +152,17 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
   マカレルで監視を設定する。  
 1. マカレルにログインし、ホストを登録する。  
     https://ja.mackerel.io/  
-    ID:  
-    PW:  
+    ID:別途連絡  
+    PW:別途連絡  
 1. 監視項目を登録する。  
     + CPU  
     + メモリ  
-    + [オプション] プロセス監視　httpd  
-    + [オプション] ログ監視
+    + プロセス監視　httpd  
+    + ログ監視  
 
 ## IaC
-  former2を利用して、CloudFormation と Terraform のコードを Generate する。  
-  VPCとEC2の構築をコード化する。EFSのコード化は[オプション]。  
+  former2を利用して、既存の環境から CloudFormation と Terraform のコードを Generate する。  
+  VPCとEC2の構築をコード化する。EFSのコード化は。  
   + https://former2.com/  
   + 読み取り専用のIAMユーザーを作成し、former2にアクセスキーを登録する。  
   + Setings > Related Resources を有効にするとよい。  
@@ -172,10 +172,7 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
 1. Generate したコードと CloudFormation入門 を参考にする。  
     https://dev.classmethod.jp/articles/cloudformation-beginner01/
 
-
-### Terraform[オプション]
+### Terraform
   構築手順を Terraform用のコードに変換する。  
 1. Generate したコードと 完全初心者向けTerraform入門 を参考にする。Cloud9の構築は不要。  
   https://blog.dcs.co.jp/aws/20210401-terraformaws.html  
-1. WindowsPCの場合は以下を参照する。  
-   https://qiita.com/miwato/items/b7e66cb087666c3f9583  
