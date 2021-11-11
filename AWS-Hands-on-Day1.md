@@ -5,7 +5,7 @@
 
 ## VPCの作成と設定
 1. VPCを作成する。  
-  Name : VPC01
+  Name : VPC01  
   IPv4CIDRブロック : 10.0.0.0/16
 
 1. VPCをサブネットに分割する。  
