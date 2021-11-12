@@ -1,15 +1,54 @@
 # データベース
 
 ## Aurora  
-Amazon Aurora ユーザーガイドを参照して、次の項目を実施する。
+Amazon Aurora ユーザーガイドを参照して、以下の項目を実施する。  
 https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html
 
 1. Aurora DB クラスターの設定  
+   + Amazon Aurora DB クラスターの作成  
+   + Aurora グローバルデータベースの使用  
 1. Aurora DB クラスターの管理  
+   + クラスターの停止と開始  
+   + Aurora DB クラスターの変更
+   + Aurora レプリカの追加  
+   + パフォーマンスとスケーリングの管理
 1. Aurora DB クラスターのバックアップと復元  
+バックアップと復元の概要
+   + バックアップストレージ  
+   + DB クラスタースナップショットの作成  
+   + DB クラスターのスナップショットからの復元  
+   + スナップショットのコピー  
+   + スナップショットの共有  
+   + Amazon S3 へのスナップショットデータのエクスポート  
+   + ポイントインタイムリカバリ  
+   + スナップショットの削除  
 1. Aurora DB クラスターのモニタリング  
+   + モニタリングの概要  
+   + 主要なモニタリング情報の表示  
 
 ## DynamoDB  
+  チュートリアルを実施する。  
+  https://aws.amazon.com/jp/getting-started/hands-on/create-manage-nonrelational-database-dynamodb/  
+
+  > このチュートリアルでは、DynamoDB テーブルを作成し、そのテーブルを使用してデータの保存と取り出しを行います。Python と AWS SDK for Python (Boto 3) を使用して DynamoDB API とやりとりします。
 
 ## Redshift  
+  AWS Hands-on for Beginnersを実施する。  
+  https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Analytics-2021-confirmation-555.html  
+  1. Amazon Redshift の概要
+  1. Amazon Redshift クラスターのセットアップ
+  1. Amazon Redshift クラスターへのデータロード
+  1. Amazon Redshift に対してクエリ実行
+  1. Amazon QuickSight の概要
+  1. Amazon QuickSight のセットアップ
+  1. Amazon QuickSight を用いた可視化
+  1. 本シリーズのまとめと次のステップ
+  1. ハンズオン環境削除方法
+
 ## OpenSearch Service  
+  amazon-elasticsearch-intro-workshop を実施する。  
+  https://github.com/aws-samples/amazon-elasticsearch-intro-workshop/tree/master/jp  
+  Lab 1: 環境のセットアップ  
+  Lab 2: Kibana での可視化と分析  
+  Lab 3: Amazon ES の運用管理  
+  Lab 4: 日本語文書の全文検索  
