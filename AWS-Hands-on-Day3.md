@@ -1,6 +1,6 @@
 # データベース
 
-## Auroraハンズオン  
+## Aurora  
 Amazon Aurora ユーザーガイドを参照して、次の項目を実施する。
 https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html
 
@@ -9,7 +9,7 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
 1. Aurora DB クラスターのバックアップと復元  
 1. Aurora DB クラスターのモニタリング  
 
-## DynamoDBハンズオン  
+## DynamoDB  
 
-## Redshiftハンズオン  
-## OpenSearch Serviceハンズオン  
+## Redshift  
+## OpenSearch Service  
