@@ -1,6 +1,6 @@
 # データベース
 
-##Auroraハンズオン
-##DynamoDBハンズオン
-##Redshiftハンズオン
-##OpenSearch Serviceハンズオン
+## Auroraハンズオン  
+## DynamoDBハンズオン  
+## Redshiftハンズオン  
+## OpenSearch Serviceハンズオン  
