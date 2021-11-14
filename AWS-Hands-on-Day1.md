@@ -62,6 +62,7 @@
   + メモリ 8GB  
   + ホスト名 web  
   + FQDN web.[社員番号].example.local  
+　+ Apatchをインスール  
 
   Linuxは以下の設定を行う。  
   https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
@@ -77,7 +78,7 @@
   + ホスト名 db  
   + FQDN db.[社員番号].example.local  
   + Workグループ  
-  +  日本語化、タイムゾーン設定
+  + 日本語化、タイムゾーン設定
 
   Windowsは、追加設定不要。  
   https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html  
