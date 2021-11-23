@@ -5,6 +5,8 @@
   https://blog.serverworks.co.jp/iam/architecture/points  
 + インスタンスプロファイルを理解するついでにポリシーとロールを整理する  
   https://qiita.com/sakai00kou/items/a4b96dcfa6bb3e656cd9
++ スイッチロールを実施する。 
+  https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/ 
 
 ## SecurityHub  
   SecurityHubを有効化して、CISAWS、AWS基礎セキュリティのベストプラクティスを確認する  
