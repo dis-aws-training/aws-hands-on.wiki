@@ -12,7 +12,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
 1. Amazon VPC間を接続する背景/目的及び接続方法の紹介、VPCピアリング接続ハンズオンの概要 10分   
    https://youtu.be/z1-eiVn8yyE
 1. Amazon VPCとVPCピアリング接続の作成 15分  
-      https://youtu.be/DEW23AbcGaU
+   https://youtu.be/DEW23AbcGaU
 1. VPCピアリング接続の疎通確認 15分  
    https://youtu.be/D2yfHVYarkg
 1. Amazon VPCとオンプレミスを接続する背景/目的及び接続方法の紹介、AWS Site-to-Site VPNハンズオンの概要 10分  
@@ -29,7 +29,6 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
    ※研修の最後に実施する。  
    https://youtu.be/tG2_XtcZ3fo
 
-
 ### VPCピアリングとVPN接続をAWS Transit Gateway 経由の接続に変更する.  
   1. Transit Gatewayドキュメント  
   https://docs.aws.amazon.com/ja_jp/vpc/latest/tgw/what-is-transit-gateway.html  
@@ -37,8 +36,16 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
   https://dev.classmethod.jp/articles/transit-gateway-vpc/  
 
 ### ネットワークログの分析を行う。　  
-1. VPC内にEC2を作成する。  
-1. VPCFlowLogsを設定する。  
-1. CloudWatch Logs Insightsを使ってVPCFlowLogsを確認する。  
-  https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
-  https://blog.serverworks.co.jp/extract-vpc-flow-logs  
+  「EC2に接続できない」という問い合わせがあったと想定してネットワークログの調査を行う。  
+1. 準備  
+    1. VPC内にEC2を作成する。  
+    1. VPCFlowLogsを設定する。  
+1. 調査  
+  1. CloudWatch Logs Insightsを使ってネットワークログ(VPCFlowLogs)を確認する。  
+    https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
+    https://blog.serverworks.co.jp/extract-vpc-flow-logs  
+    https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/flow-logs.html
+  1. VPC Reachability Analyzerの利用方法を確認する。  
+    https://dev.classmethod.jp/articles/breaking-vpc-reachability-analyzer/  
+
+### 
