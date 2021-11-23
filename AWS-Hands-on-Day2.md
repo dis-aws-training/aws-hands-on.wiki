@@ -41,11 +41,10 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
    1. VPC内にEC2を作成する。  
    1. VPCFlowLogsを設定する。  
 1. 調査  
+   1. セキュリティグループ、ACL、ルートテーブルを確認する。  
    1. CloudWatch Logs Insightsを使ってネットワークログ(VPCFlowLogs)を確認する。  
      https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
      https://blog.serverworks.co.jp/extract-vpc-flow-logs  
      https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/flow-logs.html
    1. VPC Reachability Analyzerの利用方法を確認する。  
     https://dev.classmethod.jp/articles/breaking-vpc-reachability-analyzer/  
-
-### 
