@@ -53,11 +53,11 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
   Lab 3: Amazon ES の運用管理  
   Lab 4: 日本語文書の全文検索  
 
-## Amazon Athena (座学) 
-ブラックベルトセミナー資料
+## Amazon Athena (座学)  
+ブラックベルトセミナー資料  
 https://d1.awsstatic.com/webinars/jp/pdf/services/20200617_BlackBelt_Amazon_Athena.pdf  
   
 ## Amazon ElastiCache (座学)  
-ブラックベルトセミナー資料
+ブラックベルトセミナー資料  
 https://d1.awsstatic.com/webinars/jp/pdf/services/20171214_AWS-Blackbelt-ElastiCache.pdf  
 
