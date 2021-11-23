@@ -6,7 +6,7 @@
 ## VPCの作成と設定
 1. VPCを作成する。  
   Name : VPC01  
-  IPv4CIDRブロック : 10.0.0.0/16
+  IPv4CIDRブロック : 10.0.0.0/16  
 
 1. VPCをサブネットに分割する。  
     + PublicSubnetA  : 10.0.1.0/24 : AZ-a  
@@ -62,7 +62,7 @@
   + メモリ 8GB  
   + ホスト名 web  
   + FQDN web.[社員番号].example.local  
-　+ Apatchをインスール  
+  + Apatchをインストールする。  
 
   Linuxは以下の設定を行う。  
   https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
@@ -85,6 +85,12 @@
 
 ### RHEL、Windows共通の設定
   + インスタンスに終了保護を設定する。
+
+### ディスクサイズを拡張する
+  + ディスクサイズ(EBSのボリュームサイズ）を10GBから20GBに変更し、OSに認識させる。  
+    +  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/UserGuide/modify-volume-requirements.html
+    +  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html
+    +  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/recognize-expanded-volume-windows.html
 
 ## Systems Manager
   Systems Managerを利用して、セッション管理とパッチ管理を行う。  
@@ -140,13 +146,13 @@ AWS Backupを利用してバックアップ、リストアを統合管理する�
 https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.html
 
 ### バックアップ
-  以下のオンプレミスでのバックアップ要件を満たすように設定をする。AWSに適したバックアップ要件に調整してよい。
-  + 毎週日曜日の 2:00 に週次でフルバックアップを取得し、5週間保存する。
-  + 毎日 2:00 に差分バックアップを取得し、7日間保存する。
+  オンプレミスでのバックアップ要件を満たすように設定をする。AWSに適したバックアップ要件に調整してよい。  
+  + 毎週日曜日の 2:00 に週次でフルバックアップを取得し、5週間保存する。  
+  + 毎日 2:00 に差分バックアップを取得し、7日間保存する。  
 
 ### リストア
-+ 別サーバとしてリストアを実行する。別のIPアドレスを割り当てる。
-+ IPアドレスを変更せずに、同じサーバとしてリストアを実行する。
++ 別サーバとしてリストアを実行する。別のIPアドレスを割り当てる。  
++ IPアドレスを変更せずに、同じサーバとしてリストアを実行する。  
 
 ## パフォーマンス・ログ監視
 ### マカレル
@@ -171,7 +177,7 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
 ### CloudFormation
   構築手順をCloudFormation用のコードに変換する。  
 1. Generate したコードと CloudFormation入門 を参考にする。  
-    https://dev.classmethod.jp/articles/cloudformation-beginner01/
+  https://dev.classmethod.jp/articles/cloudformation-beginner01/  
 
 ### Terraform
   構築手順を Terraform用のコードに変換する。  
