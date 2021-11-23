@@ -38,7 +38,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
 
 ### ネットワークログの分析を行う。　  
 1. VPC内にEC2を作成する。  
-1. VPCFlowlogsを設定する。  
-1. CloudWatch Logs Insightsを使ってネットワークログを確認する。  
+1. VPCFlowLogsを設定する。  
+1. CloudWatch Logs Insightsを使ってVPCFlowLogsを確認する。  
   https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
   https://blog.serverworks.co.jp/extract-vpc-flow-logs  
