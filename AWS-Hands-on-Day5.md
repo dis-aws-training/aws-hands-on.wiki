@@ -4,14 +4,14 @@
 + API Gateway  
 + DynamoDB  
 + Cognito  
-+ ServerlessFramework
++ ServerlessFramework  
 
 ## Serverlessハンズオン  
-  図解で、ハンズオン（AWS API gateway, Lambda, dynamoDB）
+  図解で、ハンズオン（AWS API gateway, Lambda, dynamoDB）  
   https://qiita.com/1Kano/items/15daf61e9e65bc6c76e9  
 
 ## ServerlessFrameworkハンズオン  
-  ServerlessFrameworkで作る初めてのサーバーレスアプリケーション
+  ServerlessFrameworkで作る初めてのサーバーレスアプリケーション  
   https://qiita.com/shiei_kawa/items/2fd8d2215a8328745dda  
 
 ## Cognito(座学)  
