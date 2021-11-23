@@ -15,10 +15,10 @@
   https://qiita.com/shiei_kawa/items/2fd8d2215a8328745dda  
 
 ## Cognito(座学)  
-  Cognitoブラックベルトセミナー資料
+  Cognitoブラックベルトセミナー資料  
   https://d1.awsstatic.com/webinars/jp/pdf/services/20200630_AWS_BlackBelt_Amazon%20Cognito.pdf  
 
 ## GitHub基礎  
- GitHub の基礎 - 管理の基本と製品の機能
+ GitHub の基礎 - 管理の基本と製品の機能  
  https://docs.microsoft.com/ja-jp/learn/paths/github-administration-products/  
 
