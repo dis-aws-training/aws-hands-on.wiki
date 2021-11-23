@@ -163,7 +163,7 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
 
 ## IaC
   former2を利用して、既存の環境から CloudFormation と Terraform のコードを Generate する。  
-  VPCとEC2の構築をコード化する。EFSのコード化は。  
+  VPCとEC2の構築をコード化する。  
   + https://former2.com/  
   + 読み取り専用のIAMユーザーを作成し、former2にアクセスキーを登録する。  
   + Setings > Related Resources を有効にするとよい。  
