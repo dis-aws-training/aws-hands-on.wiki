@@ -5,7 +5,7 @@
   https://blog.serverworks.co.jp/iam/architecture/points  
 + インスタンスプロファイルを理解するついでにポリシーとロールを整理する  
   https://qiita.com/sakai00kou/items/a4b96dcfa6bb3e656cd9
-+ スイッチロールを実施する。 
++ スイッチロールを実施する。  
   https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/ 
 
 ## SecurityHub  
@@ -19,4 +19,8 @@
 
 ## AWS料金の見積  
   AWS見積ツールを利用して、見積を作成する。  
-  https://calculator.aws/#/
+  https://calculator.aws/#/  
+  　EC2 2インスタンス  
+　  RDB HA構成  
+　  CloudWatch  
+　  VPN接続  
