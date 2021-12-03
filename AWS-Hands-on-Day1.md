@@ -10,8 +10,8 @@
 
 1. VPCをサブネットに分割する。  
     + PublicSubnetA  : 10.0.1.0/24 : AZ-a  
-    + PrivateSubnetA : 10.0.2.0/24 : AZ-b  
-    + PublicSubnetB  : 10.0.3.0/24 : AZ-a  
+    + PrivateSubnetA : 10.0.2.0/24 : AZ-a  
+    + PublicSubnetB  : 10.0.3.0/24 : AZ-b  
     + PrivateSubnetB : 10.0.4.0/24 : AZ-b  
 
 1. VPCを設定する。  
