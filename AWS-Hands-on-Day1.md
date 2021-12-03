@@ -70,6 +70,14 @@
   https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
   https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
 
+　確認する
+　　CPUコア数  
+    $grep cpu.cores /proc/cpuinfo | sort -u
+   メモリ
+    $free -h
+   バージョン
+　　$cat /etc/redhat-release 
+
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。  
   + Windows Server 2019  
