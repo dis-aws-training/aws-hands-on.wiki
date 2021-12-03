@@ -40,7 +40,7 @@
         $ssh -i [KeyPariName] ec2-user@[踏台サーバのPublicIPaddress]  
         $chmod 600 ./[KeyPairName]  
         $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-        $curl https://google.co.jp  
+        $curl https://www.google.co.jp  
 
       + WindowsPCから接続確認サーバへ接続する手順  
         テラターム で [踏台サーバのPublicIPaddress]に接続する。  
@@ -48,7 +48,7 @@
         テラタームで [踏台サーバのPublicIPaddress]に ssh 接続する。  
         $chmod 600 ./[KeyPairName]  
         $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-        $curl https://google.co.jp  
+        $curl https://www.google.co.jp  
 
     + 接続確認用 EC2 を削除する。  
 
