@@ -67,13 +67,13 @@
   + Apatchをインストールする。  
 
   Linuxは以下の設定を行う。 
-　 + ホスト名固定 
+　 + ホスト名固定  
      https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
-   + ネットワーク設定
+   + ネットワーク設定  
    　/etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS を no に設定する。  
      https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
    + ディスクをマウントする。  
-     https://dev.classmethod.jp/articles/amazon-linux-2-ebs-mount/
+     https://dev.classmethod.jp/articles/amazon-linux-2-ebs-mount/  
 
 * 確認する  
 　+ CPUコア数    $grep cpu.cores /proc/cpuinfo | sort -u  
