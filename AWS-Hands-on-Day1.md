@@ -66,7 +66,7 @@
   + FQDN web.[社員番号].example.local  
   + Apatchをインストールする。  
 
-  Linuxは以下の設定を行う。 
+  Linuxは以下の設定を行う。  
 　 + ホスト名固定  
      https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
    + ネットワーク設定  
