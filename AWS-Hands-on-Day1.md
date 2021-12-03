@@ -69,11 +69,13 @@
   Linuxは以下の設定を行う。  
   https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
   https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
+  /etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS=no　に設定する。
 
 * 確認する  
 　CPUコア数    $grep cpu.cores /proc/cpuinfo | sort -u  
   メモリ       $free -h  
-  バージョン    $cat /etc/redhat-release   
+  バージョン    $cat /etc/redhat-release  
+  ディスク　　$df -h   
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。  
