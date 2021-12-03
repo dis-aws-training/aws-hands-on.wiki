@@ -69,7 +69,9 @@
   Linuxは以下の設定を行う。  
   https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
   https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
-  /etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS=no　に設定する。
+  　/etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS=no　に設定する。  
+  ディスクをマウントする。  
+    https://dev.classmethod.jp/articles/amazon-linux-2-ebs-mount/
 
 * 確認する  
 　CPUコア数    $grep cpu.cores /proc/cpuinfo | sort -u  
