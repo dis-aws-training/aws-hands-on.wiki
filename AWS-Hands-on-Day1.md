@@ -66,8 +66,8 @@
   + FQDN web.[社員番号].example.local  
   + Apatchをインストールする。  
 
-  Linuxは以下の設定を行う。  
-　 + ホスト名固定  
+  Linuxは以下の設定を行う  
+   + ホスト名固定  
      https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
    + ネットワーク設定  
    　/etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS を no に設定する。  
