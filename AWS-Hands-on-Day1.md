@@ -18,6 +18,8 @@
     + インターネットゲートウェイを作成しVPCにアタッチする。  
     + NATゲートウェイを PublicSubnetA に作成する。  
       このハンズオンでは、NATゲートウェイをシングル構成にする。  
+      冗長化する場合は以下を参考にする。
+      https://dev.classmethod.jp/articles/tsnote-nat-gateway-notification-redundancy/  
     + ルートテーブルを作成し、設定する。  
       rtb-Public  
       rtb-Private  
