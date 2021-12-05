@@ -160,10 +160,13 @@
 
 ## EFS
    EFSを利用してRHELの /data を置き換える。  
-1. EFSを開き、ファイルシステムの作成を選択する。  
+   https://dev.classmethod.jp/articles/lim-efs-hands-on/
+
+1. EFS用のセキュリティグループを作成する。
+1. EFSを開き、カスタマイズを選択してファイルシステムの作成を選択する。  
 1. 名前：data　可用性と耐久性：リージョンを選択して作成する。  
-1. EFSのセキュリティグループを変更する。
-1. ユーザーガイドを参照して、 /data にマウントする。  
+1. EC2のセキュリティグループを変更する。
+1. ユーザーガイドを参照して、Amazon EFS クライアントをインストールし、 /data にマウントする。  
     https://docs.aws.amazon.com/ja_jp/efs/latest/ug/mounting-fs.html  
     https://docs.aws.amazon.com/ja_jp/efs/latest/ug/installing-amazon-efs-utils.html#installing-other-distro  
 
