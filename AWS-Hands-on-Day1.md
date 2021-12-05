@@ -31,7 +31,7 @@
     + デフォルトセキュリティグループのルールを変更する。  
       https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html  
         `4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  `  
-        `+ デフォルトのセキュリティグループごとに、[インバウンド] タブを選択し、すべてのインバウンドルールを削除します。  `  
+        `デフォルトのセキュリティグループごとに、[インバウンド] タブを選択し、すべてのインバウンドルールを削除します。  `  
         `+ デフォルトのセキュリティグループごとに、[アウトバウンド] タブを選択し、すべてのアウトバウンドルールを削除します。  `  
 
     + 踏台サーバ(EC2)を PublicSubnetA に構築する。  
@@ -61,7 +61,7 @@
 
 ### RHEL
   RHELサーバを以下のパラメーターで作成する。  
-  + RHEL8.x(8系の最新版)  
+  + OS: RHEL8.x(8系の最新版)  
   + 固定IPアドレス: 10.0.2.10  
   + ディスク1: / 100GB  
   + ディスク2: /data 10GB  
@@ -75,7 +75,7 @@
    + ホスト名設定  
      https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
    + ネットワーク設定  
-   　/etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS=no の設設定を追加する。  
+     /etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS=no の設設定を追加する。  
      https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
    + ディスクをマウントする。  
      https://dev.classmethod.jp/articles/amazon-linux-2-ebs-mount/  
@@ -89,6 +89,10 @@
     $cat /etc/redhat-release  
   + ディスク  
     $df -h   
+
+` Red Hat Enterprise Linux 8 基本的なシステム設定の構成  `  
+` ホスト名は、hostname.domainname という形式の完全修飾ドメイン名(FQDN) か、ドメイン名のない短縮ホスト名のいずれかとなります。多くのネットワークには、自動的に接続したシステムにドメイン名を提供するDHCP (Dynamic Host Configuration Protocol) サービスがあります。DHCPサービスが、このマシンにドメイン名を割り当てるようにするには、短縮ホ
+スト名のみを指定してください。localhost.localdomain の値は、ターゲットシステムの静的ホスト名が指定されておらず、(たとえば、DHCP またはDNS を使用する NetworkManager による) ネットワーク設定時に、インストールされるシステムの実際のホスト名が設定されることを示しています。 `
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。  
