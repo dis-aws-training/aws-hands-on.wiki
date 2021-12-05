@@ -18,25 +18,29 @@
     + インターネットゲートウェイを作成しVPCにアタッチする。  
     + NATゲートウェイを PublicSubnetA に作成する。  
       このハンズオンでは、NATゲートウェイをシングル構成にする。  
-      冗長化する場合は以下を参考にする。
+      冗長化する場合は以下を参考にする。  
       https://dev.classmethod.jp/articles/tsnote-nat-gateway-notification-redundancy/  
     + ルートテーブルを作成し、設定する。  
-      rtb-Public  
-      rtb-Private  
+      rtb-Public : 0.0.0.0/0 をインターネットゲートウェイに設定する。  
+      rtb-Private : 0.0.0.0/0 をNATゲートウェイに設定する。
     + ルートテーブルをサブネットに関連付ける。  
     + VPCフローログを設定する。  
       + CloudWatchLogs に２週間保存する。  
       + S3 に 180日間保存する。  
+        + ライフサイクルルール で、「オブジェクトの現行バージョンを有効期限切れにする」を設定する。  
     + デフォルトセキュリティグループのルールを変更する。  
       https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html  
       4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  
+        + デフォルトのセキュリティグループごとに、[インバウンド] タブを選択し、すべてのインバウンドルールを削除します。  
+        + デフォルトのセキュリティグループごとに、[アウトバウンド] タブを選択し、すべてのアウトバウンドルールを削除します。  
+
     + 踏台サーバ(EC2)を PublicSubnetA に構築する。  
-    + 接続確認サーバ(EC2)を PrivateSubnetB に作成し、インターネットへ接続できることを確認する。  
+    + 接続確認サーバ(EC2)を PrivateSubnetA に作成し、インターネットへ接続できることを確認する。  
   
       + Macから接続確認サーバへ接続する手順  
         $cd /Users/[UserName]/Download  
         $chmod 600 ./[KeyPairName]  
-        $scp ./[KeyPairName] -i [KeyPairName] ec2-user@[踏台サーバのPublicIPaddress]  
+        $scp ./[KeyPairName] -i [KeyPairName] ec2-user@[踏台サーバのPublicIPaddress]:/home/ec2-user/  
         $ssh -i [KeyPariName] ec2-user@[踏台サーバのPublicIPaddress]  
         $chmod 600 ./[KeyPairName]  
         $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
@@ -58,35 +62,41 @@
 ### RHEL
   RHELサーバを以下のパラメーターで作成する。  
   + RHEL8.x(8系の最新版)  
-  + 固定IPアドレス 10.0.2.10  
-  + ディスク / 100GB /data 10GB  
-  + CPU 2コア  
-  + メモリ 8GB  
-  + ホスト名 web  
-  + FQDN web.[社員番号].example.local  
+  + 固定IPアドレス: 10.0.2.10  
+  + ディスク1: / 100GB  
+  + ディスク2: /data 10GB  
+  + CPU: 2コア  
+  + メモリ: 8GB  
+  + ホスト名: web  
+  + FQDN: web.[社員番号].example.local  
   + Apatchをインストールする。  
 
   Linuxは以下の設定を行う  
-   + ホスト名固定  
+   + ホスト名設定  
      https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
    + ネットワーク設定  
-   　/etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS を no に設定する。  
+   　/etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS=no の設設定を追加する。  
      https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
    + ディスクをマウントする。  
      https://dev.classmethod.jp/articles/amazon-linux-2-ebs-mount/  
 
-* 確認する  
-　+ CPUコア数    $grep cpu.cores /proc/cpuinfo | sort -u  
-  + メモリ       $free -h  
-  + バージョン   $cat /etc/redhat-release  
-  + ディスク　　 $df -h   
++ 確認コマンド  
+  + CPUコア数  
+    $grep cpu.cores /proc/cpuinfo | sort -u  
+  + メモリ  
+    $free -h  
+  + OSバージョン  
+    $cat /etc/redhat-release  
+  + ディスク  
+    $df -h   
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。  
 　今回のハンズオンでは、パブリックネットワークに作成する。  
-  + Windows Server 2019  
+  + OS:Windows Server 2019  
   + 固定IPアドレス 10.0.1.20  
-  + ディスク C:100GB E:10GB  
+  + ディスク1: C:100GB  
+  + ディスク2: E:10GB  
   + CPU 2コア  
   + メモリ 8GB  
   + ホスト名 db  
@@ -94,8 +104,10 @@
   + Workグループ  
   + 日本語化、タイムゾーン設定
 
-  Windowsは、追加設定不要。  
+  Windowsは、ホスト名とネットワーク設定の追加設定は不要。  
   https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html  
+  Windows日本語化  
+  https://zenn.dev/supersatton/articles/807635bdb0a85b  
 
 ### RHEL、Windows共通の設定
   + インスタンスに終了保護を設定する。
@@ -113,7 +125,8 @@
 
 ### セットアップ
   1. RHELにログインして SSMエージェントと python をインストールする。  
-    $sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/$SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
+    /etc/yum/pluginconf.d/subscription-manager.conf 内の enabled=1 を enabled=0 に設定する。  
+    $sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
     $sudo systemctl status amazon-ssm-agent  
     $sudo yum install @python36  
 
@@ -128,7 +141,7 @@
 ![ssm03](https://user-images.githubusercontent.com/14766563/136692253-d2196ed4-8ebc-46f5-8fd9-2bcb017d2806.png)
     1. 下図のとおり選択する。  
 ![ssm04](https://user-images.githubusercontent.com/14766563/136692256-71c32c59-3600-4b3d-af5b-9fb7457949d9.png)
-    1. しばらく待つ  
+    1. しばらく待つ(15分程度かかる)  
 ![ssm05](https://user-images.githubusercontent.com/14766563/136692259-93990aca-8568-4d8d-bab3-0f9173f7f274.png)
     1. フリートマネージャーを開き、インスタンスが表示されていることを確認する。  
 ![ssm06](https://user-images.githubusercontent.com/14766563/136692569-cc9f0aa1-31cf-49c9-b8ba-70bdfb59b3dc.png)
