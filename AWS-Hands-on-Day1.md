@@ -91,8 +91,7 @@
     $df -h   
 
 ` Red Hat Enterprise Linux 8 基本的なシステム設定の構成  `  
-` ホスト名は、hostname.domainname という形式の完全修飾ドメイン名(FQDN) か、ドメイン名のない短縮ホスト名のいずれかとなります。多くのネットワークには、自動的に接続したシステムにドメイン名を提供するDHCP (Dynamic Host Configuration Protocol) サービスがあります。DHCPサービスが、このマシンにドメイン名を割り当てるようにするには、短縮ホ
-スト名のみを指定してください。localhost.localdomain の値は、ターゲットシステムの静的ホスト名が指定されておらず、(たとえば、DHCP またはDNS を使用する NetworkManager による) ネットワーク設定時に、インストールされるシステムの実際のホスト名が設定されることを示しています。 `
+` ホスト名は、hostname.domainname という形式の完全修飾ドメイン名(FQDN) か、ドメイン名のない短縮ホスト名のいずれかとなります。多くのネットワークには、自動的に接続したシステムにドメイン名を提供するDHCP (Dynamic Host Configuration Protocol) サービスがあります。DHCPサービスが、このマシンにドメイン名を割り当てるようにするには、短縮ホスト名のみを指定してください。localhost.localdomain の値は、ターゲットシステムの静的ホスト名が指定されておらず、(たとえば、DHCP またはDNS を使用する NetworkManager による) ネットワーク設定時に、インストールされるシステムの実際のホスト名が設定されることを示しています。 `
 
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。  
