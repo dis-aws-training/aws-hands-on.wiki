@@ -29,7 +29,7 @@
       + S3 に 180日間保存する。  
         + ライフサイクルルール で、「オブジェクトの現行バージョンを有効期限切れにする」を設定する。  
     + デフォルトセキュリティグループのルールを変更する。  
-      https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html  
+      https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html#securityhub-cis-controls-4.3  
         `4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  `  
         `デフォルトのセキュリティグループごとに、[インバウンド] タブを選択し、すべてのインバウンドルールを削除します。  `  
         `+ デフォルトのセキュリティグループごとに、[アウトバウンド] タブを選択し、すべてのアウトバウンドルールを削除します。  `  
