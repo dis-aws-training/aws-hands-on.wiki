@@ -173,7 +173,9 @@
 1. EFSをマウントする。  
 1. EC2のセキュリティグループで　インバウンド　10.0.0.0/0  TCP 2049　の許可を追加する。  
 1. ユーザーガイドを参照して、Amazon EFS クライアントをインストールし、 /data にマウントする。  
+    EFS ファイルシステムをマウントする  
     https://docs.aws.amazon.com/ja_jp/efs/latest/ug/mounting-fs.html  
+    Linux ディストリビューションへの Amazon EFS クライアントのインストール  
     https://docs.aws.amazon.com/ja_jp/efs/latest/ug/installing-amazon-efs-utils.html#installing-other-distro  
 
 ## FSx for Windows File Server(座学のみ)
