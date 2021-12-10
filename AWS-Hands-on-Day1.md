@@ -212,10 +212,12 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
   former2を利用して、既存の環境から CloudFormation と Terraform のコードを Generate する。  
   VPCとEC2の構築をコード化する。  
   + https://former2.com/  
-  + 読み取り専用のIAMユーザーを作成し、former2にアクセスキーを登録する。  
-　　Setup > Credentials  
+  + EC2とVPCに読み取り権限をもつIAMユーザーを作成し、アクセスキーを取得する。  
+　+ former2にアクセスキーを登録する。    
+    Setup > Credentials  
   + 関連リソースのスキャンを有効にする。  
     Setup > Setings > Related Resources > Enable Related Resources  
+  + EC2とVPCのリソースを追加して、Generateを選択する。
 
 ### CloudFormation
   構築手順をCloudFormation用のコードに変換する。  
