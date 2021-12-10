@@ -213,7 +213,9 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
   VPCとEC2の構築をコード化する。  
   + https://former2.com/  
   + 読み取り専用のIAMユーザーを作成し、former2にアクセスキーを登録する。  
-  + Setings > Related Resources を有効にするとよい。  
+　　Setup > Credentials  
+  + 関連リソースのスキャンを有効にする。  
+    Setup > Setings > Related Resources > Enable Related Resources  
 
 ### CloudFormation
   構築手順をCloudFormation用のコードに変換する。  
