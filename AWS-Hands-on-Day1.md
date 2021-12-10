@@ -211,9 +211,9 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
 ## IaC
   former2を利用して、既存の環境から CloudFormation と Terraform のコードを Generate する。  
   VPCとEC2の構築をコード化する。  
-  + https://former2.com/  
   + EC2とVPCに読み取り権限をもつIAMユーザーを作成し、アクセスキーを取得する。  
-　+ former2にアクセスキーを登録する。    
+  + former2にアクセスキーを登録する。  
+    https://former2.com/  
     Setup > Credentials  
   + 関連リソースのスキャンを有効にする。  
     Setup > Setings > Related Resources > Enable Related Resources  
