@@ -127,7 +127,8 @@
   https://dev.classmethod.jp/articles/systems-manager-quick-setup/  
 
 ### セットアップ
-  1. RHELにログインして SSMエージェントと python をインストールする。  
+  1. RHELにログインして SSMエージェントと python をインストールする。
+    https://dev.classmethod.jp/articles/tsnote-ec2-dnf-upgrade-error-001/    
     /etc/yum/pluginconf.d/subscription-manager.conf 内の enabled=1 を enabled=0 に設定する。  
     $sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
     $sudo systemctl status amazon-ssm-agent  
