@@ -8,26 +8,23 @@
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-updated-202009-reg-event-CP_873.html  
 
 1. 前提知識の確認、前回のハンズオンの振り返り、本ハンズオンで構築する構成の紹介 10分  
-   https://youtu.be/EoYKb8TUdY4
-1. Amazon VPC間を接続する背景/目的及び接続方法の紹介、VPCピアリング接続ハンズオンの概要 10分   
-   https://youtu.be/z1-eiVn8yyE
-1. Amazon VPCとVPCピアリング接続の作成 15分  
-   https://youtu.be/DEW23AbcGaU
-1. VPCピアリング接続の疎通確認 15分  
-   https://youtu.be/D2yfHVYarkg
-1. Amazon VPCとオンプレミスを接続する背景/目的及び接続方法の紹介、AWS Site-to-Site VPNハンズオンの概要 10分  
-   https://youtu.be/Hep1hWo1kFU
-1. Amazon VPCと仮想ルータの作成 15分  
-   https://youtu.be/75spib9M2XE
-1. AWS Site-to-Site VPNの作成と仮想ルータの設定 15分   
-   https://youtu.be/fcjGVluoU40
-1. ルートテーブルの設定変更と仮想ルータの設定変更 15分  
-   https://youtu.be/NykTKeMSn4M
-1. AWS Site-to-Site VPNの疎通確認 15分  
-   https://youtu.be/sk_fPGK9PLo
-1. 本コースのまとめ、リソース削除 10分  
-   ※研修の最後に実施する。  
-   https://youtu.be/tG2_XtcZ3fo
+   https://youtu.be/gUKJ54KIAlQ
+2. Amazon VPC間を接続する背景/目的及び接続方法の紹介、VPCピアリング接続ハンズオンの概要 10分   
+   https://youtu.be/HIwYvTmqyYU
+3. Amazon VPCとVPCピアリング接続の作成 15分  
+   https://youtu.be/sZPTOj3avqY
+4. VPCピアリング接続の疎通確認 15分  
+   https://youtu.be/zK9zBpuyutk
+5. Amazon VPCとオンプレミスを接続する背景/目的及び接続方法の紹介、AWS Site-to-Site VPNハンズオンの概要 10分  
+   https://youtu.be/OiBh_6IzGSo
+6. Amazon VPCと仮想ルータの作成 15分  
+   https://youtu.be/6IvK-xblWxA
+7. AWS Site-to-Site VPNの作成と仮想ルータの設定 20分   
+   https://youtu.be/e_UF-gI3TXQ
+8. ルート伝搬の設定とAWS Site-to-Site VPNの疎通確認 15分  
+   https://youtu.be/J4ta74g9ZHc
+9. 本コースのまとめ、リソースの削除 10分  
+   https://youtu.be/4APmDwss_Os  
 
 ### VPCピアリングとVPN接続をAWS Transit Gateway 経由の接続に変更する.  
   1. Transit Gatewayドキュメント  
