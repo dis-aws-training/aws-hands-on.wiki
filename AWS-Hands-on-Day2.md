@@ -50,9 +50,9 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
   [参考資料]
   + CloudWatch Logs Insights を使用したログデータの分析  
     https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
-  +【CloudWatch Insight】VPCフローログ用のクエリテンプレートを書いてみた  
+  + 【CloudWatch Insight】VPCフローログ用のクエリテンプレートを書いてみた  
     https://blog.serverworks.co.jp/extract-vpc-flow-logs  
   + VPC フローログ ユーザーガイド  
-      https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/flow-logs.html
+    https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/flow-logs.html
   + DevelopersIO  
-     https://dev.classmethod.jp/articles/breaking-vpc-reachability-analyzer/  
+    https://dev.classmethod.jp/articles/breaking-vpc-reachability-analyzer/  
