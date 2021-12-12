@@ -39,17 +39,20 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
   https://dev.classmethod.jp/articles/transit-gateway-vpc/  
 
 ### ネットワークログの分析を行う。　  
-  「EC2に接続できない」という問い合わせがあったと想定してネットワークログの調査を行う。  
+  「オンプレミスから、ピアリングVPCのEC2に接続できない」という問い合わせがあったと想定してネットワークログの調査を行う。  
 1. 準備  
-   + VPCFlowLogsを設定し、CloudWatchLogsに保存する。
+   + VPCFlowLogsを設定し、CloudWatchLogsに保存する。  
 1. 調査  
    1. セキュリティグループ、ACL、ルートテーブルを確認する。  
    1. CloudWatch Logs Insights を使ってネットワークログ(VPCFlowLogs)を確認する。  
-     1. CloudWatch Logs Insights を使用したログデータの分析  
-      https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
-     1. 【CloudWatch Insight】VPCフローログ用のクエリテンプレートを書いてみた  
-      https://blog.serverworks.co.jp/extract-vpc-flow-logs  
-     1. ユーザーガイド  
+   1. VPC Reachability Analyzerを使って通信を確認する。  
+
+  [参考資料]
+  + CloudWatch Logs Insights を使用したログデータの分析  
+    https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
+  +【CloudWatch Insight】VPCフローログ用のクエリテンプレートを書いてみた  
+    https://blog.serverworks.co.jp/extract-vpc-flow-logs  
+  + VPC フローログ ユーザーガイド  
       https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/flow-logs.html
-   1. VPC Reachability Analyzerを使って通信を角煮する。
+  + DevelopersIO  
      https://dev.classmethod.jp/articles/breaking-vpc-reachability-analyzer/  
