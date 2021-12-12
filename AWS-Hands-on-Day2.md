@@ -41,12 +41,16 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
 ### ネットワークログの分析を行う。　  
   「EC2に接続できない」という問い合わせがあったと想定してネットワークログの調査を行う。  
 1. 準備  
-   1. VPCFlowLogsを設定する。  
+   1. VPCFlowLogsを設定し、CloudWatchLogsに保存する。
+　 1.   
 1. 調査  
    1. セキュリティグループ、ACL、ルートテーブルを確認する。  
    1. CloudWatch Logs Insights を使ってネットワークログ(VPCFlowLogs)を確認する。  
+    + CloudWatch Logs Insights を使用したログデータの分析  
      https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
+    + 【CloudWatch Insight】VPCフローログ用のクエリテンプレートを書いてみた  
      https://blog.serverworks.co.jp/extract-vpc-flow-logs  
+    +  ユーザーガイド  
      https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/flow-logs.html
    1. VPC Reachability Analyzerの利用方法を確認する。  
      https://dev.classmethod.jp/articles/breaking-vpc-reachability-analyzer/  
