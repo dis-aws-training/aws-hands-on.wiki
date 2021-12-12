@@ -47,7 +47,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
    1. CloudWatch Logs Insights を使ってネットワークログ(VPCFlowLogs)を確認する。  
    1. VPC Reachability Analyzerを使って通信を確認する。  
 
-以下の資料を参考にして変更する
+以下の資料を参考にして調査する
   + CloudWatch Logs Insights を使用したログデータの分析  
     https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
   + VPCフローログ用のクエリテンプレートを書いてみた  
