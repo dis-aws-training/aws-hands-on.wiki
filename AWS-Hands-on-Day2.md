@@ -31,11 +31,11 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
 
 ### VPCピアリングとVPN接続をAWS Transit Gateway 経由の接続に変更する。  
 　以下の資料を参照して変更する。  
-  1. Transit Gatewayドキュメント  
+  + Transit Gatewayドキュメント  
   https://docs.aws.amazon.com/ja_jp/vpc/latest/tgw/what-is-transit-gateway.html  
-  1. ブラックベルト  
+  + Transit Gatewayブラックベルト  
   https://d1.awsstatic.com/webinars/jp/pdf/services/20191113_AWS-BlackBelt_Transit_Gateway.pdf
-  1. 参考  
+  + DevelopersIO  
   https://dev.classmethod.jp/articles/transit-gateway-vpc/  
 
 ### ネットワークログの分析を行う。　  
