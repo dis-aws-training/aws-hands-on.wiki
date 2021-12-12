@@ -74,7 +74,7 @@
   Linuxは以下の設定を行う  
    + ホスト名設定  
      https://aws.amazon.com/jp/premiumsupport/knowledge-center/linux-static-hostname-rhel7-centos7/  
-   + ネットワーク設定  
+   + ネットワーク設定(RHEL7のみ実施する。RHEL8は不要)  
      /etc/sysconfig/network-scripts/ifcfg-eth0 の PEERDNS=no の設設定を追加する。  
      https://dev.classmethod.jp/articles/ec2-linux-network-conf-tips/  
    + ディスクをマウントする。  
