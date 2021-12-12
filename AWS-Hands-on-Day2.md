@@ -26,7 +26,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
 8. ルート伝搬の設定とAWS Site-to-Site VPNの疎通確認 15分  
    https://youtu.be/J4ta74g9ZHc
 9. 本コースのまとめ、リソースの削除 10分  
-   リソース削除は研修の最後に実施する。  
+   リソース削除は本日の研修の最後に実施する。  
    https://youtu.be/4APmDwss_Os  
 
 ### VPCピアリングとVPN接続をAWS Transit Gateway 経由の接続に変更する。  
