@@ -20,13 +20,17 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
 6. Amazon VPCと仮想ルータの作成 15分  
    https://youtu.be/6IvK-xblWxA
 7. AWS Site-to-Site VPNの作成と仮想ルータの設定 20分   
-   https://youtu.be/e_UF-gI3TXQ
+   https://youtu.be/e_UF-gI3TXQ  
+   仮想ルータの設定修正箇所
+   https://pages.awscloud.com/rs/112-TZM-766/images/h4b-network2-part07_command.txt
 8. ルート伝搬の設定とAWS Site-to-Site VPNの疎通確認 15分  
    https://youtu.be/J4ta74g9ZHc
 9. 本コースのまとめ、リソースの削除 10分  
+   リソース削除は研修の最後に実施する。  
    https://youtu.be/4APmDwss_Os  
 
-### VPCピアリングとVPN接続をAWS Transit Gateway 経由の接続に変更する.  
+### VPCピアリングとVPN接続をAWS Transit Gateway 経由の接続に変更する。  
+　以下の資料を参照して変更する。  
   1. Transit Gatewayドキュメント  
   https://docs.aws.amazon.com/ja_jp/vpc/latest/tgw/what-is-transit-gateway.html  
   1. ブラックベルト  
@@ -37,13 +41,12 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
 ### ネットワークログの分析を行う。　  
   「EC2に接続できない」という問い合わせがあったと想定してネットワークログの調査を行う。  
 1. 準備  
-   1. VPC内にEC2を作成する。  
    1. VPCFlowLogsを設定する。  
 1. 調査  
    1. セキュリティグループ、ACL、ルートテーブルを確認する。  
-   1. CloudWatch Logs Insightsを使ってネットワークログ(VPCFlowLogs)を確認する。  
+   1. CloudWatch Logs Insights を使ってネットワークログ(VPCFlowLogs)を確認する。  
      https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/logs/AnalyzingLogData.html  
      https://blog.serverworks.co.jp/extract-vpc-flow-logs  
      https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/flow-logs.html
    1. VPC Reachability Analyzerの利用方法を確認する。  
-    https://dev.classmethod.jp/articles/breaking-vpc-reachability-analyzer/  
+     https://dev.classmethod.jp/articles/breaking-vpc-reachability-analyzer/  
