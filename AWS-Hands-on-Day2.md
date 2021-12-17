@@ -3,9 +3,12 @@
 + セキュリティグループとNACLを設定する  
 + ネットワークログの分析を行う  
 
+## VPNの説明資料  
+https://d1.awsstatic.com/webinars/jp/pdf/services/202110_AWS_Black_Belt_Site-to-Site_VPN.pdf  
+
 ## AWS Hands-on for Beginners   
 ### VPC間およびAmazon VPCとオンプレミスのプライベートネットワーク接続 を実施する。  
-https://d1.awsstatic.com/webinars/jp/pdf/services/202110_AWS_Black_Belt_Site-to-Site_VPN.pdf  
+※本ハンズオンで3つのVPCを作成するため、作成済みのVPCが2つ以内であることを確認する。  
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-updated-202009-reg-event-CP_873.html  
 
 1. 前提知識の確認、前回のハンズオンの振り返り、本ハンズオンで構築する構成の紹介 10分  
