@@ -28,7 +28,8 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
 7. AWS Site-to-Site VPNの作成と仮想ルータの設定 20分   
    https://youtu.be/e_UF-gI3TXQ  
    仮想ルータの設定修正箇所  
-   https://pages.awscloud.com/rs/112-TZM-766/images/h4b-network2-part07_command.txt
+   https://pages.awscloud.com/rs/112-TZM-766/images/h4b-network2-part07_command.txt  
+　 仮想ルーターのライセンス同意は表示されない場合があります。  
 8. ルート伝搬の設定とAWS Site-to-Site VPNの疎通確認 15分  
    https://youtu.be/J4ta74g9ZHc
 9. 本コースのまとめ、リソースの削除 10分  
