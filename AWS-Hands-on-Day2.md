@@ -12,6 +12,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-update
 2. Amazon VPC間を接続する背景/目的及び接続方法の紹介、VPCピアリング接続ハンズオンの概要 10分   
    https://youtu.be/HIwYvTmqyYU
 3. Amazon VPCとVPCピアリング接続の作成 15分  
+   ※研修で割り当てられたリージョンを利用する。  
    https://youtu.be/sZPTOj3avqY
 4. VPCピアリング接続の疎通確認 15分  
    https://youtu.be/zK9zBpuyutk
