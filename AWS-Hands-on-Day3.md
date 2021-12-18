@@ -35,25 +35,25 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
 ## Redshift  
   AWS Hands-on for Beginnersを実施する。  
   https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Analytics-2021-confirmation-555.html  
-  1. 今回のハンズオンで構成する構成等の紹介  
+  1. 今回のハンズオンで構成する構成等の紹介 (15分)  
      https://youtu.be/wIFPQAKSNLU  
-  2. Amazon Redshift の概要  
+  2. Amazon Redshift の概要 (5分)  
      https://youtu.be/dRDD30TIsSU  
-  3. Amazon Redshift クラスターのセットアップ   
+  3. Amazon Redshift クラスターのセットアップ (10分)   
      https://youtu.be/Yq_w_Fw4qeU      
-  4. Amazon Redshift クラスターへのデータロード  
+  4. Amazon Redshift クラスターへのデータロード　(20分)  
      https://youtu.be/dU5XupNZFMY  
-  5. Amazon Redshift に対してクエリ実行  
+  5. Amazon Redshift に対してクエリ実行 (5分)  
      https://youtu.be/QFiANvXuuSY  
-  6. Amazon QuickSight の概要
+  6. Amazon QuickSight の概要 (5分)
      https://youtu.be/4UqZatR6Zo0  
-  7. Amazon QuickSight のセットアップ  
+  7. Amazon QuickSight のセットアップ (20分)  
      https://youtu.be/tsDPfvmSI-8  
-  8. Amazon QuickSight を用いた可視化  
+  8. Amazon QuickSight を用いた可視化 (15分)  
      https://youtu.be/F-arfpVNXhU  
-  9. 本シリーズのまとめと次のステップ  
+  9. 本シリーズのまとめと次のステップ (10分)   
      https://youtu.be/qLqDMAzX-XM  
-  10. ハンズオン環境削除方法
+  10. ハンズオン環境削除方法 (10分)
      https://youtu.be/MVccwYeeo5o  
 
 ## OpenSearch Service  
