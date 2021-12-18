@@ -10,7 +10,7 @@
       https://pages.awscloud.com/rs/112-TZM-766/images/JAPAN_FIELD_WEBINAR_Hands-on-for-Beginners-Analytics_2021.zip  
      + 研修で指定されたリージョンを利用する。  
      + ロール名は社員番号を含める。  
-     + 無料トライアルではなく、本番稼働を選択する。  
+     + 「無料トライアル」ではなく、「本番稼働」を選択する。  
 
   1. 今回のハンズオンで構成する構成等の紹介 (15分)  
      https://youtu.be/wIFPQAKSNLU  
