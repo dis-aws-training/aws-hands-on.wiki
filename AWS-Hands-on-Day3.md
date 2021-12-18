@@ -42,7 +42,9 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
   3. Amazon Redshift クラスターのセットアップ (10分)   
      https://youtu.be/Yq_w_Fw4qeU    
      ※デフォルトVPCを作成する。  
-     ※研修で指定されたリージョンを利用する。
+     ※必要なファイルをダウンロードする。
+　　　https://pages.awscloud.com/rs/112-TZM-766/images/JAPAN_FIELD_WEBINAR_Hands-on-for-Beginners-Analytics_2021.zip
+     ※研修で指定されたリージョンを利用する。  
 　　　※ロール名は社員番号を含める。  
      ※無料トライアルではなく、本番稼働を選択する。  
   4. Amazon Redshift クラスターへのデータロード　(20分)  
