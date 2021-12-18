@@ -7,10 +7,11 @@
   0. 準備
      + デフォルトVPCを作成する。  
      + 必要なファイルをダウンロードする。  
-      https://pages.awscloud.com/rs/112-TZM-766/images/JAPAN_FIELD_WEBINAR_Hands-on-for-Beginners-Analytics_2021.zip  
+       https://pages.awscloud.com/rs/112-TZM-766/images/JAPAN_FIELD_WEBINAR_Hands-on-for-Beginners-Analytics_2021.zip  
      + 研修で指定されたリージョンを利用する。  
      + ロール名は社員番号を含める。  
      + 「無料トライアル」ではなく、「本番稼働」を選択する。  
+     + 今回は削除を行う。
 
   1. 今回のハンズオンで構成する構成等の紹介 (15分)  
      https://youtu.be/wIFPQAKSNLU  
@@ -30,7 +31,7 @@
      https://youtu.be/F-arfpVNXhU  
   9. 本シリーズのまとめと次のステップ (10分)   
      https://youtu.be/qLqDMAzX-XM  
-  10. ハンズオン環境削除方法 (10分)
+  10. ハンズオン環境削除方法 (10分)  
      https://youtu.be/MVccwYeeo5o  
 
 ## Aurora  
