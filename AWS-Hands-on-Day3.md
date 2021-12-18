@@ -40,7 +40,9 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
   2. Amazon Redshift の概要 (5分)  
      https://youtu.be/dRDD30TIsSU  
   3. Amazon Redshift クラスターのセットアップ (10分)   
-     https://youtu.be/Yq_w_Fw4qeU      
+     https://youtu.be/Yq_w_Fw4qeU    
+     ※研修で指定されたリージョンを利用してください。
+　　　※ロール名は社員番号を含めてください。  
   4. Amazon Redshift クラスターへのデータロード　(20分)  
      https://youtu.be/dU5XupNZFMY  
   5. Amazon Redshift に対してクエリ実行 (5分)  
