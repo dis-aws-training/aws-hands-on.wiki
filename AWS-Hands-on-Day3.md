@@ -23,7 +23,7 @@
      https://youtu.be/dU5XupNZFMY  
   5. Amazon Redshift に対してクエリ実行 (5分)  
      https://youtu.be/QFiANvXuuSY  
-  6. Amazon QuickSight の概要 (5分)
+  6. Amazon QuickSight の概要 (5分)  
      https://youtu.be/4UqZatR6Zo0  
   7. Amazon QuickSight のセットアップ (20分)  
      https://youtu.be/tsDPfvmSI-8  
