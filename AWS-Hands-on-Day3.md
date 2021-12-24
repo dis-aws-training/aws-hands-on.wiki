@@ -38,14 +38,15 @@
 Amazon Aurora ユーザーガイドを参照して、以下の項目を実施する。  
 https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html
 
-1. Aurora DB クラスターの設定  
-   + Amazon Aurora DB クラスターの作成  
-    + 本番環境を選択する。  
-　　 + 最小のインスタンスタイプを選択する。  
-    https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/Aurora.CreateInstance.html  
-   + Aurora グローバルデータベースの使用  
+0. 準備  
+  + 本番環境を選択する。  
+  + 最小のインスタンスタイプを選択する。 
+  + Aurora グローバルデータベースの使用  
      東京リージョンに作成する。
-  
+
+1. Aurora DB クラスターの設定  
+   + Amazon Aurora DB クラスターの作成   
+    https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/Aurora.CreateInstance.html  
 1. Aurora DB クラスターの管理  
    + クラスターの停止と開始  
    + Aurora DB クラスターの変更
