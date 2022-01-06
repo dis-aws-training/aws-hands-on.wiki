@@ -1,12 +1,18 @@
 # セキュリティ・サポート・料金
 
 ## セキュリティ・ユーザー管理の応用
++　AWS Identity and Access Management #1
+    https://www.youtube.com/watch?v=K7F5yTThynw&feature=youtu.be
+　　https://d1.awsstatic.com/webinars/jp/pdf/services/20190129_AWS-BlackBelt_IAM_Part1.pdf　　
++ AWS Identity and Access Management #2
+   https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be
+   https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
 + 【入門編】IAMポリシー設計のポイントを整理してみる。  
   https://blog.serverworks.co.jp/iam/architecture/points  
 + インスタンスプロファイルを理解するついでにポリシーとロールを整理する。  
   https://qiita.com/sakai00kou/items/a4b96dcfa6bb3e656cd9  
 + スイッチロールを実施する。  
-https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/  
+  https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/  
 
 ## SecurityHub  
   SecurityHubを有効化して、CISAWS、AWS基礎セキュリティのベストプラクティスを確認する。  
