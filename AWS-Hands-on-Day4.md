@@ -5,8 +5,8 @@
   PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190129_AWS-BlackBelt_IAM_Part1.pdf  
   Youtube https://www.youtube.com/watch?v=K7F5yTThynw&feature=youtu.be  
 + AWS Identity and Access Management #2  
-  PDF資料 https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be  
   Youtube https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
+  PDF資料 https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be  
 
 + 【入門編】IAMポリシー設計のポイントを整理してみる。  
   https://blog.serverworks.co.jp/iam/architecture/points  
