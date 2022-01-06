@@ -4,6 +4,15 @@
 + AWS Identity and Access Management #1  
   PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190129_AWS-BlackBelt_IAM_Part1.pdf  
   Youtube https://www.youtube.com/watch?v=K7F5yTThynw&feature=youtu.be  
+    + Authy2Factorを利用して、MFAを設定する。 
+　　　Authy2Factorをインストールし、登録する。　https://authy.com/  
+     AWSコンソールから　IAM > ユーザー > 自分のユーザー名　> 認証情報 > MFA デバイスの割り当て　>　管理 を開く 
+     仮想 MFA デバイス を選択して次へ  シークレットキーの表示 して、コピーする。
+　　 Authy の Tokens　＋ を選択し、Enter Code given by the website　に入力する。
+　　　
+     
+     
+
 + AWS Identity and Access Management #2  
   PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
   Youtube https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be  
