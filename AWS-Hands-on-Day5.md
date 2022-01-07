@@ -8,7 +8,7 @@
   図解で、ハンズオン（AWS API gateway, Lambda, dynamoDB）  
   https://qiita.com/1Kano/items/15daf61e9e65bc6c76e9  
 
-## Serverless Hands-on  
+## AWS公式 Serverless Hands-on  
 https://pages.awscloud.com/event_JAPAN_Hands-on-for-Beginners-Serverless-2019_Contents.html  
 
 ## Cognito(座学)  
