@@ -11,8 +11,8 @@
   + 仮想MFAデバイス を選択して次へ  シークレットキーの表示 して、コピーする。  
   + Authy の Tokens　＋ を選択し、Enter Code given by the website　に入力する。  
 　　　
-     
-     
++ アイデンティティベースとリソースベースポリシーの違い  
+  https://qiita.com/Shoma0210/items/17193f254180396fb8e1     
 
 + AWS Identity and Access Management #2  
   PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
