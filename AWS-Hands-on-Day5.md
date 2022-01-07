@@ -7,6 +7,7 @@
 ## Serverlessハンズオン  
   図解で、ハンズオン（AWS API gateway, Lambda, dynamoDB）  
   https://qiita.com/1Kano/items/15daf61e9e65bc6c76e9  
+  （1-2）データを書く。 で項目の作成は、項目の表示> 項目の作成  
 
 ## AWS公式 Serverless Hands-on  
 https://pages.awscloud.com/event_JAPAN_Hands-on-for-Beginners-Serverless-2019_Contents.html  
