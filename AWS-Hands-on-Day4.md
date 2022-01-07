@@ -18,13 +18,15 @@
   PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
   Youtube https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be  
 
++ スイッチロールを実施する。  
+  https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/  
+  スイッチ先を個人のAWSアカウント、スイッチ元を会社のAWSアカウントにする。  
+
 補足資料
 + 【入門編】IAMポリシー設計のポイントを整理してみる。  
   https://blog.serverworks.co.jp/iam/architecture/points  
 + インスタンスプロファイルを理解するついでにポリシーとロールを整理する。  
   https://qiita.com/sakai00kou/items/a4b96dcfa6bb3e656cd9  
-+ スイッチロールを実施する。  
-  https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/  
 
 ## SecurityHub  
   SecurityHubを有効化して、CISAWS、AWS基礎セキュリティのベストプラクティスを確認する。  
