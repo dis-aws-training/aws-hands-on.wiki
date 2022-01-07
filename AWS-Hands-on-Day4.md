@@ -35,7 +35,8 @@
 
 ## AWSサポート  
   AWSサポートのチケット起票方法を確認する。  
-  https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf
+  https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf  
+  https://console.aws.amazon.com/support/plans/home#/  
 
 ## AWS料金の見積  
   AWS見積ツールを利用して、見積を作成する。  
