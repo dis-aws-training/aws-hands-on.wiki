@@ -1,5 +1,9 @@
 # Serverless,DevOps
 
+## Lambda
+ Lambdaを利用して、EC2の起動、停止を実行する。  
+ https://aws.amazon.com/jp/premiumsupport/knowledge-center/start-stop-lambda-cloudwatch/  
+
 ## Serverless  
 + API Gateway  
 + DynamoDB  
