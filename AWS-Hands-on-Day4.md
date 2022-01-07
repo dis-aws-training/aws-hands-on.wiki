@@ -34,13 +34,13 @@
   https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/what-is-securityhub.html
 
 ## AWSサポート  
-  AWSサポートについて確認し、チケットを起票する。  
+  AWSサポートのチケット起票方法を確認する。  
   https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf
 
 ## AWS料金の見積  
   AWS見積ツールを利用して、見積を作成する。  
   https://calculator.aws/#/
-   + EC2×2インスタンス
+   + EC2 ×2インスタンス
    + RDS マルチAZ構成
    + CloudWatch
    + VPN接続
