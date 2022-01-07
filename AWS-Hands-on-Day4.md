@@ -41,7 +41,5 @@
 ## AWS料金の見積  
   AWS見積ツールを利用して、見積を作成する。  
   https://calculator.aws/#/
-   + EC2 ×2インスタンス 4CPU 8GBメモリ 500GBディスク 以上  
-   + RDS マルチAZ構成　8CPU 16GBメモリ 以上  
-   + CloudWatch
-   + VPN接続  
+   + Day1の構成で見積りを作成する。　　
+　 + 東京リージョンで見積る 
