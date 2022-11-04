@@ -54,7 +54,7 @@
         $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
         $curl https://www.google.co.jp  
 
-    + 接続確認用 EC2 を削除する。  
+    + 接続確認用 EC2 を削除する。  踏み台サーバは残す。
 
 ## EC2の構築
   RHELサーバとWindowsサーバを構築する。インスタンスを停止・起動しても設定が維持されることを確認する。  
