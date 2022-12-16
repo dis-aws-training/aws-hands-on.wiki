@@ -103,7 +103,6 @@
   + CPU 2コア  
   + メモリ 8GB  
   + ホスト名 db  
-  + FQDN db.[社員番号].example.local  
   + Workグループ  
   + 日本語化、タイムゾーン設定
 
