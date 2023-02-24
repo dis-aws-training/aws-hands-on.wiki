@@ -103,10 +103,8 @@
   + ホスト名 db  
   + Workグループ  
   + 日本語化、タイムゾーン設定
-
-  Windowsは、ホスト名とネットワーク設定の追加設定は不要。  
-  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/ec2launch-v2.html  
-  Windows日本語化  
+ 
+  Windows日本語化(ダウンロードに時間がかかるので次の作業に進む)
   https://zenn.dev/supersatton/articles/807635bdb0a85b  
 
 ### RHEL、Windows共通の設定
