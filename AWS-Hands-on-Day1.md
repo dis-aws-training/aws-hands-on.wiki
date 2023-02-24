@@ -63,7 +63,7 @@
 
 ### RHEL
   RHELサーバをPrivateSubnetに以下のパラメーターで作成する。  
-  + OS: RHEL8.x(8系の最新版)  
+  + OS: RHEL9.x(9系の最新版)  
   + 固定IPアドレス: 10.0.2.10  
   + ディスク1: / 100GB  
   + ディスク2: /data 10GB  
