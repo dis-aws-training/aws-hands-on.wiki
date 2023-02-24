@@ -127,7 +127,7 @@
     https://dev.classmethod.jp/articles/tsnote-ec2-dnf-upgrade-error-001/   
     $sudo yum install -y https://s3.amazonaws.com/ec2-downloads-windows/SSMAgent/latest/linux_amd64/amazon-ssm-agent.rpm  
     $sudo systemctl status amazon-ssm-agent  
-    $sudo yum install @python36  
+    $sudo yum install @python3  
 
   1. WindowsServer2019はデフォルトで SSMエージェントがインストールされている。  
 
