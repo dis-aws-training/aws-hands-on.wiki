@@ -27,7 +27,9 @@
     + VPCフローログを設定する。保存先のCloudWatchLogsとS3は新規作成する。
       + CloudWatchLogs に２週間保存する。  
       + S3 に 180日間保存する。  
-        + ライフサイクルルール で、「オブジェクトの現行バージョンを有効期限切れにする」を設定する。  
+        + ライフサイクルルール で、「オブジェクトの現行バージョンを有効期限切れにする」を設定する。 
+      + ロールは以下を参考にする。 
+        https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/flow-logs-cwl.html 
     + デフォルトセキュリティグループのルールを変更する。  
       https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html#securityhub-cis-controls-4.3  
         `4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  `  
