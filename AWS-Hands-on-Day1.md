@@ -69,8 +69,7 @@
   + ディスク2: /data 10GB  
   + CPU: 2コア  
   + メモリ: 8GB  
-  + ホスト名: web  
-  + FQDN: web.[社員番号].example.local  
+  + ホスト名: web   
   + Apatchをインストールする。  
 
   Linuxは以下の設定を行う  
