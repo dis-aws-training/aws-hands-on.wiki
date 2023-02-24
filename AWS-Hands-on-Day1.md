@@ -94,7 +94,7 @@
 ### Windows
   Windowsサーバを以下のパラメーターで作成する。  
 　今回のハンズオンでは、パブリックネットワークに作成する。  
-  + OS:Windows Server 2019  
+  + OS:Windows Server 2022 
   + 固定IPアドレス 10.0.1.20  
   + ディスク1: C:100GB  
   + ディスク2: E:10GB  
