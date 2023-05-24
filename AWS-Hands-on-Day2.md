@@ -8,7 +8,7 @@ https://d1.awsstatic.com/webinars/jp/pdf/services/202110_AWS_Black_Belt_Site-to-
 
 ## AWS Hands-on for Beginners   
 ### VPC間およびAmazon VPCとオンプレミスのプライベートネットワーク接続 を実施する。   
-https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-updated-202009-reg-event-CP_873.html  
+https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-confirmation_426.html  
 
 ※開始前に、作成済みのVPCが2つ以内であることを確認する。本ハンズオンで3つのVPCを作成するため。 
 
