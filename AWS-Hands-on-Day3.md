@@ -2,7 +2,7 @@
 
 ## Redshift  
   AWS Hands-on for Beginners を実施する。  
-  https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Analytics-2021-confirmation-555.html  
+  https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Analytics-2022-confirmation_790.html  
 
   0. 準備
      + デフォルトVPCを作成する。  
