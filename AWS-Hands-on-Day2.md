@@ -10,8 +10,8 @@ https://d1.awsstatic.com/webinars/jp/pdf/services/202110_AWS_Black_Belt_Site-to-
 ### VPC間およびAmazon VPCとオンプレミスのプライベートネットワーク接続 を実施する。   
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-confirmation_426.html  
 
-※開始前に、作成済みのVPCが2つ以内であることを確認する。本ハンズオンで3つのVPCを作成するため。 
-※ハンズオン内のリージョンは研修で割り当てられたリージョンに読み替えて実施する。 
+※開始前に、作成済みのVPCが2つ以内であることを確認する。本ハンズオンで3つのVPCを作成するため。  
+※ハンズオン内のリージョンは研修で割り当てられたリージョンに読み替えて実施する。  
 
 1. 前提知識の確認、前回のハンズオンの振り返り、本ハンズオンで構築する構成の紹介 10分  
 2. Amazon VPC間を接続する背景/目的及び接続方法の紹介、VPCピアリング接続ハンズオンの概要 10分   
