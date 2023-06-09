@@ -136,13 +136,13 @@
     1. AWSコンソール > AWS Systems Mansger > 高速セットアップ > Create  
 ![1](https://github.com/jyun768/aws-hands-on/assets/14766563/a03eb158-cc1f-4a92-b36d-478cd7be3c7d)
     1. Host Management を選択する。  
-![ssm02](https://user-images.githubusercontent.com/14766563/136692250-cf15937f-aee2-4c4c-a188-52e562444823.png)
+![2](https://github.com/jyun768/aws-hands-on/assets/14766563/2fa2fa6b-8366-42a9-ae20-305ca0d5ea12)
     1. Amazon CloudWatchにチェックを入れる。  
-![ssm03](https://user-images.githubusercontent.com/14766563/136692253-d2196ed4-8ebc-46f5-8fd9-2bcb017d2806.png)
+![3](https://github.com/jyun768/aws-hands-on/assets/14766563/64c94a00-74b3-4b0c-879c-23f742127518)
     1. 下図のとおり選択する。  
-![ssm04](https://user-images.githubusercontent.com/14766563/136692256-71c32c59-3600-4b3d-af5b-9fb7457949d9.png)
+![4](https://github.com/jyun768/aws-hands-on/assets/14766563/dc82c641-d73e-411c-a6ed-610cfb80662b)
     1. しばらく待つ(30分程度かかるので、次の作業に進む)  
-![ssm05](https://user-images.githubusercontent.com/14766563/136692259-93990aca-8568-4d8d-bab3-0f9173f7f274.png)
+![5](https://github.com/jyun768/aws-hands-on/assets/14766563/9ec0072d-534e-4992-8028-8417adaa7385)
     1. フリートマネージャーを開き、インスタンスが表示されていることを確認する。  
 ![ssm06](https://user-images.githubusercontent.com/14766563/136692569-cc9f0aa1-31cf-49c9-b8ba-70bdfb59b3dc.png)
 
