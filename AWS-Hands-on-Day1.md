@@ -134,7 +134,7 @@
 
 1. AWSコンソールから高速セットアップを実行する。  
     1. AWSコンソール > AWS Systems Mansger > 高速セットアップ > Create  
-![ssm01](https://user-images.githubusercontent.com/14766563/136692246-fe231cba-61c5-4440-8560-c56da262c7d8.png)
+![1](https://github.com/jyun768/aws-hands-on/assets/14766563/a03eb158-cc1f-4a92-b36d-478cd7be3c7d)
     1. Host Management を選択する。  
 ![ssm02](https://user-images.githubusercontent.com/14766563/136692250-cf15937f-aee2-4c4c-a188-52e562444823.png)
     1. Amazon CloudWatchにチェックを入れる。  
