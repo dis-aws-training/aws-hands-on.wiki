@@ -110,7 +110,7 @@
   + インスタンスに終了保護を設定する。
 
 ### ディスクサイズを拡張する
-  + ディスクサイズ(EBSのボリュームサイズ）を10GBから20GBに変更し、OSに認識させる。  
+  + ディスク２のサイズ(EBSのボリュームサイズ）を10GBから20GBに変更し、OSに認識させる。  
     +  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/UserGuide/modify-volume-requirements.html
     +  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html
     +  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/recognize-expanded-volume-windows.html
