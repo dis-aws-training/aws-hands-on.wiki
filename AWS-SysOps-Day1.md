@@ -26,7 +26,7 @@ AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用
 1. VPC01に Elastic IPアドレスを追加する。関連付けはしない。  
 
 
-## Config
+## AWS Config
 
 1. ConfigでVPCフローログが有効になっていることを評価するルールを追加する。  
 
@@ -43,12 +43,12 @@ AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用
 1. Configで修復アクションを実行し、VPC01の Elastic IPアドレス が削除されることを確認する。  
 
 
-## CloudWatch
+## Amazon CloudWatch
 
 CloudWatchハンズオンを実施する  
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022-confirmation_223.html
 
-## CloudTrail
+## AWS CloudTrail
 1. 証跡を有効化する  
 
 1. イベント履歴からユーザー名をフィルタし、自分の操作履歴を確認する。  
