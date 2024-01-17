@@ -1,5 +1,5 @@
 # モニタリング、ロギング、および修復
-## AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用する。
+AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用する。
 
 ## VPC
 
