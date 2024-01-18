@@ -38,7 +38,7 @@ AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用
 
 1. AWS マネージド型ルール eip-attached を追加する。  
 
-1. eip-attached に関連付けされていない eip を削除する修復アクションを追加する。  
+1. eip-attached に、関連付けされていない Elastic IPアドレス を削除する修復アクションを追加する。  
 
 1. Configで修復アクションを実行し、VPC01の Elastic IPアドレス が削除されることを確認する。  
 
