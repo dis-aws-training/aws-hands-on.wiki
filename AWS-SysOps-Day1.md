@@ -23,7 +23,7 @@ AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用
 
 1. プライベートサブネット用のルートテーブルを作成し、プライベートネットにアタッチする。  
 
-1. VPC01に Elastic IPアドレスを追加する。関連付けはしない。  
+1. Elastic IPアドレスを割り当てる。関連付けはしない。  
 
 
 ## AWS Config
@@ -40,7 +40,7 @@ AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用
 
 1. eip-attached に、関連付けされていない Elastic IPアドレス を削除する修復アクションを追加する。  
 
-1. Configで修復アクションを実行し、VPC01の Elastic IPアドレス が削除されることを確認する。  
+1. Configで修復アクションを実行し、VPCの Elastic IPアドレス が削除されることを確認する。  
 
 
 ## Amazon CloudWatch
