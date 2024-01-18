@@ -28,7 +28,7 @@ AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用
 
 ## AWS Config
 
-1. ConfigでVPCフローログが有効になっていることを評価するルールを追加する。  
+1. Configの AWSマネージド型ルール で、VPCフローログが有効になっていることを評価するルールを追加する。  
 
 1. ConfigでVPC01が 非準拠リソース として評価されることを確認する。  
 
