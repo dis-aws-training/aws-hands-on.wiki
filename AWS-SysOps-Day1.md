@@ -11,9 +11,9 @@ AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用
   Name : VPC01  
   IPv4CIDRブロック : 10.0.0.0/16  
 
-1. VPCを高可用性を維持するよう3つのパブリックサブネットに分割する。  
+1. VPCを高可用性を維持するよう3つのパブリック用サブネットに分割する。  
 
-1. VPCを高可用性を維持するよう3つのプライベートサブネットに分割する。  
+1. VPCを高可用性を維持するよう3つのプライベート用サブネットに分割する。  
 
 1. インターネットゲートウェイを作成し、アタッチする。  
 
@@ -63,3 +63,13 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022
 
 1. 以下のサイトを参考に通知を作成する。  
 https://dev.classmethod.jp/articles/notification-from-health/
+
+
+## 参考
+Amazon CloudWatch  
+https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2023_AmazonCloudWatch_0330_v1.pdf
+https://youtu.be/fzVkJne3OMI
+
+AWS CloudTrail  
+https://pages.awscloud.com/rs/112-TZM-766/images/20210119_AWSBlackbelt_CloudTrail.pdf
+https://youtu.be/_mmZa1Blxc4
