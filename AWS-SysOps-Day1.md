@@ -28,12 +28,6 @@ AWS Config を利用する。
 
 ## AWS Config
 
-構成管理  
-1. ConfigのリソースでVPCを表示する。  
-
-1. リソースのタイムラインを表示し、イベントに設定変更が表示されることを確認する。
-
-
 構成評価  
 1. Configのルールで VPCフローログが有効になっていることを評価する vpc-flow-logs-enabled を追加する。  
 
@@ -52,6 +46,12 @@ AWS Config を利用する。
 参考 https://dev.classmethod.jp/articles/config-rule-automation-enable-s3-bucket-encryption/  
 
 1. Configで修復アクションを実行し、VPC01の Elastic IPアドレス が削除されることを確認する。  
+
+構成管理  
+1. ConfigのリソースでVPCを表示する。  
+
+1. リソースのタイムラインを表示し、イベントに設定変更の履歴が表示されることを確認する。
+
 
 ## 参考
 AWS Config  
