@@ -28,13 +28,13 @@ AWS Config を利用する。
 
 ## AWS Config
 
-###構成管理  
+構成管理  
 1. ConfigのリソースでVPCを表示する。  
 
 1. リソースのタイムラインを表示し、イベントに設定変更が表示されることを確認する。
 
 
-### 構成評価  
+構成評価  
 1. Configのルールで VPCフローログが有効になっていることを評価する vpc-flow-logs-enabled を追加する。  
 
 1. Configのでダッシュボードで VPC01が 非準拠リソース として評価されることを確認する。  
@@ -43,7 +43,7 @@ AWS Config を利用する。
 
 1. ConfigでVPC01が 準拠リソース として評価されることを確認する。  
 
-### 構成修復
+構成修復
 1. Configのルールで eip-attached を追加する。  
 
 1. eip-attached に、関連付けされていない Elastic IPアドレス を削除する修復アクション  AWS-ReleaseElasticIP を追加する。  
