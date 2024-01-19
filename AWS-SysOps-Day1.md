@@ -48,7 +48,8 @@ AWS Config を利用する。
 
 1. eip-attached に、関連付けされていない Elastic IPアドレス を削除する修復アクション  AWS-ReleaseElasticIP を追加する。  
 
-1. パラメータ AutomationAssumeRole を作成して指定する。 参考 https://dev.classmethod.jp/articles/config-rule-automation-enable-s3-bucket-encryption/  
+1. パラメータ AutomationAssumeRole を作成して指定する。  
+参考 https://dev.classmethod.jp/articles/config-rule-automation-enable-s3-bucket-encryption/  
 
 1. Configで修復アクションを実行し、VPC01の Elastic IPアドレス が削除されることを確認する。  
 
