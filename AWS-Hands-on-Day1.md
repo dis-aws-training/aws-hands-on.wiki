@@ -82,7 +82,7 @@
 
 + 確認コマンド  
   + CPUコア数  
-    $grep cpu.cores /proc/cpuinfo | sort -u  
+    $grep cpu.cores /proc/cpuinfo | wc -l  
   + メモリ  
     $free -h  
   + OSバージョン  
