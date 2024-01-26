@@ -200,8 +200,7 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
   マカレルで監視を設定する。  
 1. マカレルにログインし、ホストを登録する。  
     https://ja.mackerel.io/  
-    ID:別途連絡  
-    PW:別途連絡  
+    サインアップする。5台まで無料のフリープランで利用する。  
 1. 監視項目を登録する。  
     + CPU  
     + メモリ  
