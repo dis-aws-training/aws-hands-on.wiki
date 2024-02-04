@@ -2,7 +2,7 @@
 AWS Auto Scaling キャッシュ実装 Amazon RDS レプリカと Amazon Aurora レプリカ　疎結合アーキテクチャ  
 
 ## AWS Auto Scaling  Amazon RDS  Amazon Aurora  
-中級編、習得編の復習をする。 
+中級編、習得編の復習をする。 　
 //復習する内容を記載//  
 
 ## キャッシュ実装
