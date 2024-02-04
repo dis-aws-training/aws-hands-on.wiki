@@ -6,9 +6,9 @@ AWS Auto Scaling キャッシュ実装 Amazon RDS レプリカと Amazon Aurora 
 //復習する内容を記載//  
 
 ## キャッシュ実装
-AWSブラックベルトオンラインセミナーを視聴する  
+AWSブラックベルトオンラインセミナーを視聴する。  
 https://www.youtube.com/watch?v=RqWbJz9BDAY  
 
 ## 疎結合アーキテクチャ  
-サービス連携ハンズオンを実施する。  　
+サービス連携ハンズオンを実施する。  
 https://dcj71ciaiav4i.cloudfront.net/49D0D220-8D0F-11EB-8F39-FD9A62BABEEC/
