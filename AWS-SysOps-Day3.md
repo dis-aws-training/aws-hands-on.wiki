@@ -3,7 +3,7 @@ AWS Auto Scaling キャッシュ実装 Amazon RDS レプリカと Amazon Aurora 
 
 ## AWS Auto Scaling  Amazon RDS  Amazon Aurora  
 中級編、習得編の復習をする。  
-//復習する内容を記載、最新のテキストはどこに保存されているか。//  
+https://dis-aws-training.s3.ap-northeast-1.amazonaws.com/2023/%E3%83%8F%E3%83%B3%E3%82%BA%E3%82%AA%E3%83%B3%E6%89%8B%E9%A0%86_06_ELB_2023.pdf  
 
 ## キャッシュ実装
 AWSブラックベルトオンラインセミナーを視聴する。  
