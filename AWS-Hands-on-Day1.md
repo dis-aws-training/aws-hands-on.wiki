@@ -151,7 +151,7 @@
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/session-manager.html  
 
 ### Systems Manager パッチマネージャー
-  パッチマネージャーを開き、「今すぐパッチ適用」を選択してスキャンする。  
+  パッチマネージャーを開き、「概要から開始」「今すぐパッチ適用」を選択してスキャンする。  
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/systems-manager-patch.html  
   開発機と本番機をグループ分けして適用する方法を確認する。
 
