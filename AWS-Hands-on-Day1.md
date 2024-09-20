@@ -179,7 +179,7 @@ EFSをマウントする。
 
 ## FSx for Windows File Server(座学のみ)
   FSx for Windowsを利用してWindows /data を置き換える。  
-  https://aws.amazon.com/jp/blogs/news/webinar-fsx-title-2019/  
+  https://www.youtube.com/watch?v=_86Iych7GwU  
 
 ## AWS Backup
 AWS Backupを利用してバックアップ、リストアを統合管理する。  
