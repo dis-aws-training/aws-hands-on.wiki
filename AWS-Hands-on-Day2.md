@@ -16,7 +16,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
 1. 前提知識の確認、前回のハンズオンの振り返り、本ハンズオンで構築する構成の紹介 10分  
 2. Amazon VPC間を接続する背景/目的及び接続方法の紹介、VPCピアリング接続ハンズオンの概要 10分   
 3. Amazon VPCとVPCピアリング接続の作成 15分  
-   作成するリソース：VPCなど
+   作成するリソース：VPCなど  
    アベイラビリティゾーン (AZ) の数： 1  
 4. VPCピアリング接続の疎通確認 15分  
 5. Amazon VPCとオンプレミスを接続する背景/目的及び接続方法の紹介、AWS Site-to-Site VPNハンズオンの概要 10分  
