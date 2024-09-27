@@ -31,6 +31,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
 8. ルート伝搬の設定とAWS Site-to-Site VPNの疎通確認 15分  
 9. AWS Site-to-Site VPNの疎通確認 10分  
 10. 本コースのまとめ、リソースの削除 10分  
+※削除は実施せず、次の手順に進む  
 
 ### VPCピアリングとVPN接続をAWS Transit Gateway 経由の接続に変更する。  
 　以下の資料を参考にして変更する。  
