@@ -25,6 +25,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
 5. Amazon VPCとオンプレミスを接続する背景/目的及び接続方法の紹介、AWS Site-to-Site VPNハンズオンの概要 10分  
 6. Amazon VPCと仮想ルータの作成 15分  
   キーペアは、ED25519 pem形式で作成する  
+  [VyOS Universal Router for AWS (Standard Support) - Legacy Listing]を選択する  
   サブスクリプションの設定は不要。「今すぐ購読」ボタンをクリックする。  
 7. AWS Site-to-Site VPNの作成と仮想ルータの設定 20分   
 8. ルート伝搬の設定とAWS Site-to-Site VPNの疎通確認 15分  
