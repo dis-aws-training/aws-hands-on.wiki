@@ -19,7 +19,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
    作成するリソース：VPCなど  
    名前タグの自動生成:Main または Peering  
    アベイラビリティゾーン (AZ) の数： 1  
-   ブネット CIDR ブロックをカスタマイズ  
+   サブネット CIDR ブロックをカスタマイズ  
 4. VPCピアリング接続の疎通確認 15分  
   Cloud9が起動できない場合は、MainVPCにパブリックIPを持つEC2を起動して接続確認する。  
 5. Amazon VPCとオンプレミスを接続する背景/目的及び接続方法の紹介、AWS Site-to-Site VPNハンズオンの概要 10分  
