@@ -56,3 +56,37 @@ AWS Config
 https://pages.awscloud.com/rs/112-TZM-766/images/20190618_AWS-Blackbelt_Config.pdf  
 https://youtu.be/vnqX0gMj6jw  
 
+# モニタリング、ロギング、および修復
+Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用する。
+
+## Amazon CloudWatch
+
+CloudWatchハンズオンを実施する  
+https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022-confirmation_223.html
+
+## AWS CloudTrail
+1. 証跡を有効化する  
+
+1. イベント履歴からユーザー名をフィルタし、自分の操作履歴を確認する。  
+
+1. 証跡で Insights イベント を有効化する。  
+
+1. Insights を確認する。  
+  最初の Insights イベントを受信するまでに最大 36 時間かかるため空白でOK
+
+## AWS Health Dashboard
+1. AWS Health Dashboard を確認する。  
+
+1. 以下のサイトを参考に通知を作成する。  
+https://dev.classmethod.jp/articles/notification-from-health/
+
+
+## 参考
+Amazon CloudWatch  
+https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2023_AmazonCloudWatch_0330_v1.pdf  
+https://youtu.be/fzVkJne3OMI  
+
+AWS CloudTrail  
+https://pages.awscloud.com/rs/112-TZM-766/images/20210119_AWSBlackbelt_CloudTrail.pdf  
+https://youtu.be/_mmZa1Blxc4  
+
