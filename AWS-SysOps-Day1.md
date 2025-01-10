@@ -1,5 +1,6 @@
 # モニタリング、ロギング、および修復
-AWS Config を利用する。
+AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用する。
+
 
 ## VPC
 
@@ -50,14 +51,10 @@ AWS Config を利用する。
 
 1. リソースのタイムラインを表示し、イベントに設定変更の履歴が表示されることを確認する。
 
-
 ## 参考
 AWS Config  
 https://pages.awscloud.com/rs/112-TZM-766/images/20190618_AWS-Blackbelt_Config.pdf  
 https://youtu.be/vnqX0gMj6jw  
-
-# モニタリング、ロギング、および修復
-Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用する。
 
 ## Amazon CloudWatch
 
