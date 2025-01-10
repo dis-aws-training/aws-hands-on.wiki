@@ -51,10 +51,11 @@ AWS Config , Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用
 
 1. リソースのタイムラインを表示し、イベントに設定変更の履歴が表示されることを確認する。
 
-## 参考
+### 参考
 AWS Config  
 https://pages.awscloud.com/rs/112-TZM-766/images/20190618_AWS-Blackbelt_Config.pdf  
 https://youtu.be/vnqX0gMj6jw  
+ 
 
 ## Amazon CloudWatch
 
