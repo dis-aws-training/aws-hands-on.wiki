@@ -12,6 +12,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
 
 ※開始前に、作成済みのVPCが2つ以内であることを確認する。本ハンズオンで3つのVPCを作成するため。  
 ※ハンズオン内のリージョンは研修で割り当てられたリージョンに読み替えて実施する。  
+※ VyOSは [VyOS Universal Router for AWS (Standard Support) - Legacy Listing]を選択する。  
 
 1. 前提知識の確認、前回のハンズオンの振り返り、本ハンズオンで構築する構成の紹介 10分  
 2. Amazon VPC間を接続する背景/目的及び接続方法の紹介、VPCピアリング接続ハンズオンの概要 10分   
