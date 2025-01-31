@@ -1,7 +1,7 @@
 # ネットワークとコンテンツ配信、コストと最適化
 ## Cloud Front
 Cloud Frontハンズオンを実施する。  
-https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-CF_WAF-2022-confirmation_129.html　　
+https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-CF_WAF-2022-confirmation_129.html
 
 ## コスト配分タグ
 https://www.youtube.com/watch?v=E--0Mg9VaZY  
