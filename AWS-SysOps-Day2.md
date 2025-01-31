@@ -4,7 +4,8 @@ Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用する。
 ## Amazon CloudWatch
 
 CloudWatchハンズオンを実施する  
-https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022-confirmation_223.html
+https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022-confirmation_223.html  
+※09 CloudWatch Eventsは、EventBridgeに統合されました。  
 
 ## AWS CloudTrail
 1. 証跡を有効化する  
