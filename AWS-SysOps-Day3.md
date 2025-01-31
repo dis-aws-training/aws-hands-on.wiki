@@ -12,5 +12,3 @@ https://www.youtube.com/watch?v=-NU1U8_fxo4
 ## 疎結合アーキテクチャ  
 サービス連携ハンズオンを実施する。  
 https://dcj71ciaiav4i.cloudfront.net/49D0D220-8D0F-11EB-8F39-FD9A62BABEEC/  
-
-## CloudFront Origin Shield
