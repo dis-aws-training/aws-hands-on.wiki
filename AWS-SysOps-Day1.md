@@ -55,3 +55,4 @@ AWS Config を利用する。
 AWS Config  
 https://pages.awscloud.com/rs/112-TZM-766/images/20190618_AWS-Blackbelt_Config.pdf  
 https://youtu.be/vnqX0gMj6jw  
+https://www.youtube.com/watch?v=E8GY09aEwnE  
