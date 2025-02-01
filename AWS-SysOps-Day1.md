@@ -1,5 +1,5 @@
 # モニタリング、ロギング、および修復
-AWS Config を利用する。
+VPCを作成して、AWS Config を利用する。
 
 
 ## VPC
