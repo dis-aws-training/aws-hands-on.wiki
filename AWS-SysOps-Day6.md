@@ -4,6 +4,7 @@ Cloud Frontハンズオンを実施する。
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-CF_WAF-2022-confirmation_129.html
 
 ## コスト配分タグ
+コスト分配タグのセミナーを視聴する。  
 https://www.youtube.com/watch?v=E--0Mg9VaZY  
 
 ## スポットインスタンス
