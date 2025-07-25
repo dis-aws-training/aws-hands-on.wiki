@@ -16,7 +16,9 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022
 1. 証跡で Insights イベント を有効化する。  
 
 1. Insights を確認する。  
-  最初の Insights イベントを受信するまでに最大 36 時間かかるため空白でOK
+  最初の Insights イベントを受信するまでに最大 36 時間かかるため空白でOK  
+  以下のサイトを参考にする  
+https://qiita.com/soraa24926/items/95179f5d64aca354b206
 
 ## AWS Health Dashboard
 1. AWS Health Dashboard を確認する。  
