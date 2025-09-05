@@ -2,7 +2,10 @@
 
 ## KMS  
 AWSブラックベルトオンラインセミナーを視聴する。  
+### 基礎編  
 https://www.youtube.com/watch?v=jdX_NcNrco4  
+### 発展編  
+https://www.youtube.com/watch?v=zByiDjJ5Km0
 
 ## AWS Organizations 
 セミナーを視聴する。  
