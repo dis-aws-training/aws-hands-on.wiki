@@ -15,6 +15,8 @@ https://www.youtube.com/watch?v=PYuuzbtT9tw
 https://d1.awsstatic.com/ja_JP/training-and-certification/docs-sysops-associate/AWS-Certified-SysOps-Administrator-Associate_Sample-Questions.pdf
 
 ## Skill Builderに登録し、模試を解く  
-Official Practice Question Set: AWS Certified SysOps Administrator Associate (SOA-C02 - 日本語)
+Official Practice Question Set: AWS Certified SysOps Administrator Associate (SOA-C02 - 日本語)  
+試験範囲が重なるため参考  
+Official Practice Question Set: AWS Certified Solutions Architect - Associate (SAA-C03 - 日本語)
 
 ## グループワーク
