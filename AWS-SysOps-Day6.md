@@ -1,6 +1,8 @@
 # ネットワークとコンテンツ配信、コストと最適化
 ## Cloud Front
 Cloud Frontハンズオンを実施する。  
+このハンズオンは バージニア北部リージョンで実施する  
+リソースには社員番号を付ける。  
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-CF_WAF-2022-confirmation_129.html
 
 ## コスト配分タグ
