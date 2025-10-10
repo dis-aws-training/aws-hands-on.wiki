@@ -114,8 +114,7 @@
 ### ディスクサイズを拡張する
   + ディスク２のサイズ(EBSのボリュームサイズ）を10GBから20GBに変更し、OSに認識させる。  
     +  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/UserGuide/modify-volume-requirements.html
-    +  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html
-    +  https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/recognize-expanded-volume-windows.html
+    +  https://docs.aws.amazon.com/ja_jp/ebs/latest/userguide/recognize-expanded-volume-linux.html
 
 ## Systems Manager
   Systems Managerを利用して、セッション管理とパッチ管理を行う。  
