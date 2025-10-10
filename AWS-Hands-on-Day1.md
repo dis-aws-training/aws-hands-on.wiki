@@ -27,9 +27,7 @@
     + VPCフローログを設定する。保存先のCloudWatchLogsとS3は新規作成する。
       + CloudWatchLogs に２週間保存する。  
       + S3 に 180日間保存する。  
-        + ライフサイクルルール で、「オブジェクトの現行バージョンを有効期限切れにする」を設定する。 
-      + ロールは以下を参考にする。 
-        https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/flow-logs-cwl.html 
+        + ライフサイクルルール で、「オブジェクトの現行バージョンを有効期限切れにする」を設定する。  
     + デフォルトセキュリティグループのルールを変更する。  
       https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/securityhub-cis-controls.html#securityhub-cis-controls-4.3  
         `4.3 — すべての VPC のデフォルトセキュリティグループがすべてのトラフィックを制限するようにします。  `  
@@ -153,7 +151,6 @@
 ### Systems Manager パッチマネージャー
   パッチマネージャーを開き、「概要から開始」「今すぐパッチ適用」を選択してスキャンする。  
   https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/systems-manager-patch.html  
-  開発機と本番機をグループ分けして適用する方法を確認する。
 
 ## EFS
    EFSを利用してRHELの /data を置き換える。  
