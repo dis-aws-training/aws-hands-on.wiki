@@ -37,7 +37,8 @@
         `+ デフォルトのセキュリティグループごとに、[アウトバウンド] タブを選択し、すべてのアウトバウンドルールを削除します。  `  
     + キーペアを作成する。キーペアタイプ ED25519 キーファイル形式 .pem   　
     + 踏台サーバ(AmazonLinux2023)を PublicSubnetA に構築する。  
-    + 接続確認サーバ(AmazonLinux2023)を PrivateSubnetA に作成し、インターネットへ接続できることを確認する。  
+    + 接続確認サーバ(AmazonLinux2023)を PrivateSubnetA に作成する。  
+    + 踏み台サーバを経由して、接続確認サーバに接続しインターネットへ接続できることを確認する。  
   
       + Macから接続確認サーバへ接続する手順  
         $cd /Users/[UserName]/Download  
@@ -46,7 +47,7 @@
         $ssh -i [KeyPariName] ec2-user@[踏台サーバのPublicIPaddress]  
         $chmod 600 ./[KeyPairName]  
         $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-        $curl https://www.google.co.jp  
+        $curl https://www.google.com  
 
       + WindowsPCから接続確認サーバへ接続する手順  
         テラターム で [踏台サーバのPublicIPaddress]に接続する。  
@@ -54,7 +55,7 @@
         テラタームで [踏台サーバのPublicIPaddress]に ssh 接続する。  
         $chmod 600 ./[KeyPairName]  
         $ssh -i [KeyPariName] ec2-user@[接続確認サーバのPrivateIPaddress]  
-        $curl https://www.google.co.jp  
+        $curl https://www.google.com  
 
     + 接続確認サーバを削除する。踏台サーバは残す。
 
