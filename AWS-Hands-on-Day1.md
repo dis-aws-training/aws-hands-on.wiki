@@ -204,23 +204,3 @@ https://docs.aws.amazon.com/ja_jp/aws-backup/latest/devguide/getting-started.htm
     + プロセス監視　httpd  
     + ログ監視  
 
-## IaC
-  former2を利用して、既存の環境から CloudFormation と Terraform のコードを Generate する。  
-  VPCとEC2の構築をコード化する。  
-  + EC2とVPCに読み取り権限をもつIAMユーザーを作成し、アクセスキーを取得する。  
-  + former2にアクセスキーを登録する。  
-    https://former2.com/  
-    Setup > Credentials  
-  + 関連リソースのスキャンを有効にする。  
-    Setup > Setings > Related Resources > Enable Related Resources  
-  + EC2とVPCのリソースを追加して、Generateを選択する。
-
-### CloudFormation
-  構築手順をCloudFormation用のコードに変換する。  
-1. Generate したコードと CloudFormation入門 を参考にする。  
-  https://dev.classmethod.jp/articles/cloudformation-beginner01/  
-
-### Terraform
-  構築手順を Terraform用のコードに変換する。  
-1. Generate したコードと 完全初心者向けTerraform入門 を参考にする。Cloud9の構築は不要。  
-  https://blog.dcs.co.jp/aws/20210401-terraformaws.html  
