@@ -12,7 +12,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
 
 ※開始前に、作成済みのVPCが2つ以内であることを確認する。本ハンズオンで3つのVPCを作成するため。  
 ※ハンズオン内のリージョンは研修で割り当てられたリージョンに読み替えて実施する。  
-※VyOSは [VyOS Universal Router for AWS (Standard Support) - Legacy Listing]を選択する。 
+※VyOSは [VyOS Universal Router for AWS (Standard Support) - Legacy Listing]を選択する。  
 ※Cloud9が利用できないリージョンでは、CloudshellをVPC内部に作成して利用する。    
 
 1. 前提知識の確認、前回のハンズオンの振り返り、本ハンズオンで構築する構成の紹介 10分  
