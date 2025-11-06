@@ -10,6 +10,7 @@ https://d1.awsstatic.com/webinars/jp/pdf/services/202110_AWS_Black_Belt_Site-to-
 ### VPC間およびAmazon VPCとオンプレミスのプライベートネットワーク接続 を実施する。   
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-confirmation_426.html  
 
+※VyOSのサブスクリプションを契約、変更しない。  
 ※開始前に、作成済みのVPCが2つ以内であることを確認する。本ハンズオンで3つのVPCを作成するため。  
 ※ハンズオン内のリージョンは研修で割り当てられたリージョンに読み替えて実施する。  
 ※VyOSは [VyOS Universal Router for AWS (Standard Support) - Legacy Listing]を選択する。  
