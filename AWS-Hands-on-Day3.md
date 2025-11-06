@@ -6,8 +6,8 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
 
 0. 準備  
   + デフォルトVPCを作成する。  
-  + 本番環境を選択する。  
-  + 最小のインスタンスタイプを選択する。 
+  + テンプレートは 開発/テスト を選択する。  
+  + インスタンスの設定 dbt3.medium を選択する。 
 
 1. Aurora DB クラスターの設定  
    + Amazon Aurora DB クラスターの作成   
@@ -31,6 +31,8 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
 1. Aurora DB クラスターのモニタリング  
    + モニタリングの概要  
    + 主要なモニタリング情報の表示  
+1. Aurora Serverlessを構築する  
+   + インスタンスの設定で Serverless v2 を選択する   
 
 ## Redshift  
   AWS Hands-on for Beginners を実施する。  
