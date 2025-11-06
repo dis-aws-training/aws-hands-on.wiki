@@ -15,7 +15,7 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
 1. Aurora DB クラスターの管理  
    + クラスターの一時停止と開始  
    + Aurora DB クラスターの変更
-   + Aurora レプリカの追加  
+   + Aurora レプリカ(リーダー)の追加  
    + パフォーマンスとスケーリングの管理
 1. Aurora DB クラスターのバックアップと復元  
 バックアップと復元の概要
