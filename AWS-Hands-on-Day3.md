@@ -5,6 +5,7 @@ Amazon Aurora ユーザーガイドを参照して、以下の項目を実施す
 https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html
 
 0. 準備  
+  + デフォルトVPCを作成する。  
   + 本番環境を選択する。  
   + 最小のインスタンスタイプを選択する。 
 
