@@ -14,6 +14,7 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
     https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/Aurora.CreateInstance.html  
 1. Aurora DB クラスターの管理  
    + クラスターの一時停止と開始  
+   + フェイルオーバー  
    + Aurora DB クラスターの変更
    + Aurora レプリカ(リーダー)の追加  
    + パフォーマンスとスケーリングの管理
