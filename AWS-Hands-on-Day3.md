@@ -61,6 +61,9 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
 
 
 ## DynamoDB  
+  動画を視聴する。  
+  https://www.youtube.com/watch?v=ndtg5Gx0rKE  
+
   チュートリアルを実施する。  
   https://docs.aws.amazon.com/ja_jp/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html  
 
