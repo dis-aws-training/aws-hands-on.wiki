@@ -62,10 +62,7 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
 
 ## DynamoDB  
   チュートリアルを実施する。  
-  https://aws.amazon.com/jp/getting-started/hands-on/create-manage-nonrelational-database-dynamodb/  
-
-  > このチュートリアルでは、DynamoDB テーブルを作成し、そのテーブルを使用してデータの保存と取り出しを行います。Python と AWS SDK for Python (Boto 3) を使用して DynamoDB API とやりとりします。
-
+  https://docs.aws.amazon.com/ja_jp/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html  
 
 ## OpenSearch Service  
   amazon-elasticsearch-intro-workshop を実施する。  
