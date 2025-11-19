@@ -29,7 +29,7 @@
   https://blog.serverworks.co.jp/iam/architecture/points  
 - インスタンスプロファイルを理解するついでにポリシーとロールを整理する。  
   https://qiita.com/sakai00kou/items/a4b96dcfa6bb3e656cd9  
-- スイッチロール
+- スイッチロール  
   https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/
 
 ***
