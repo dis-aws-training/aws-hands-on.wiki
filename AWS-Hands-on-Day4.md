@@ -1,10 +1,10 @@
 # セキュリティ・サポート・料金
-## セキュリティ・ユーザー管理の応用
+## セキュリティ・ユーザー管理
 ### AWS Identity and Access Management #1(視聴)  
-  - PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190129_AWS-BlackBelt_IAM_Part1.pdf  
   - Youtube https://www.youtube.com/watch?v=K7F5yTThynw&feature=youtu.be  
+  - PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190129_AWS-BlackBelt_IAM_Part1.pdf  
 
-    - Microsoft Authenticator を利用して、MFAを設定する  
+    - Microsoft Authenticator を利用して、MFAを設定する（ハンズオン）  
       - Microsoft Authenticator をインストールする。  
         https://www.microsoft.com/ja-jp/security/mobile-authenticator-app  
       - AWSコンソールから　IAM > ユーザ > 自分のユーザ名 > セキュリティ認証情報 > MFA デバイスの割り当て  
@@ -12,17 +12,17 @@
       - ログアウトし、再ログインする。    
 
 ### AWS Identity and Access Management #2(視聴)  
-  - PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
   - Youtube https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be  
+  - PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
 
-    - スイッチロールする。  
+    - スイッチロール(ハンズオン)  
        - ロール <社員番号>-switch-roll　を作成する  
        - ポリシーは AmazonS3FullAccess をアタッチする  
        - AWSコンソールの右上、アカウントIDから ロールの切り替え を選択する  
        - Account ID、IAM role name を入力してスイッチロールする  
        - S3は操作できるが、EC2は操作できないことを確認する         
   
-補足資料
+[参考資料]
 - アイデンティティベースとリソースベースポリシーの違い  
   https://qiita.com/Shoma0210/items/17193f254180396fb8e1     
 - 【入門編】IAMポリシー設計のポイントを整理してみる。  
@@ -33,16 +33,23 @@
   https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/
 
 ***
+## セキュリティ
+### GuardDuty(視聴) 
+  - Youtube  https://www.youtube.com/watch?v=xl4fJzj4wNI  
+  - PDF資料  https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2025_Amazon-GuardDuty-Basic_0131_v1.pdf
+    - 南米(サンパウロ)リージョンで有効化されているので、どのような脅威を検知ができるか確認する。  
 
-## SecurityHub  
-  SecurityHubを有効化して、CISAWS、AWS基礎セキュリティのベストプラクティスを確認する。  
-  https://d1.awsstatic.com/webinars/jp/pdf/services/20201013_AWS-BlackBelt-AWSSecurityHub.pdf
-  https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/what-is-securityhub.html
+### SecurityHub(視聴)
+  - 従来のSecurity Hub は [Security Hub CSPM]に変わっている。  
+    https://dev.classmethod.jp/articles/aws-security-hub-unified-solution/  
+  - Youtube  https://www.youtube.com/watch?v=1JJw9efXIlw
+  - PDF資料  https://d1.awsstatic.com/webinars/jp/pdf/services/20201013_AWS-BlackBelt-AWSSecurityHub.pdf
+    - 南米(サンパウロ)リージョンで有効化されているので、どのような検知ができるか確認する。  
 
 ***
 
 ## AWSサポート  
-  AWSサポートのチケット起票方法を確認する。  ``
+  AWSサポートのチケット起票方法を確認する。  
   https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf  
   https://console.aws.amazon.com/support/plans/home#/  
 
