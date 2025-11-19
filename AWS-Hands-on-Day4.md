@@ -16,15 +16,17 @@
   - Youtube https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be  
 
     - スイッチロールする。  
-        
+       -         
   
 補足資料
-- アイデンティティベースとリソースベースポリシーの違い(座学)  
+- アイデンティティベースとリソースベースポリシーの違い  
   https://qiita.com/Shoma0210/items/17193f254180396fb8e1     
-+ 【入門編】IAMポリシー設計のポイントを整理してみる。  
+- 【入門編】IAMポリシー設計のポイントを整理してみる。  
   https://blog.serverworks.co.jp/iam/architecture/points  
-+ インスタンスプロファイルを理解するついでにポリシーとロールを整理する。  
+- インスタンスプロファイルを理解するついでにポリシーとロールを整理する。  
   https://qiita.com/sakai00kou/items/a4b96dcfa6bb3e656cd9  
+- スイッチロール
+  https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/
 
 ## SecurityHub  
   SecurityHubを有効化して、CISAWS、AWS基礎セキュリティのベストプラクティスを確認する。  
