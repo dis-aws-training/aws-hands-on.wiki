@@ -49,7 +49,7 @@
 ***
 
 ## AWSサポート   
-  - Youtube  https://www.youtube.com/watch?v=KA7yyVQs1EY  
+  - Youtube  https://www.youtube.com/watch?v=k_AuiR-93_M  
   - PDF資料  https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf  
   - 技術的なお問い合わせに関するガイドライン  
     https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/
