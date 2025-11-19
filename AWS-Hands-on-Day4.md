@@ -39,8 +39,8 @@
   - PDF資料  https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2025_Amazon-GuardDuty-Basic_0131_v1.pdf
     - 南米(サンパウロ)リージョンで有効化されているので、どのような脅威を検知ができるか確認する。  
 
-### SecurityHub(視聴)
-  - 従来のSecurity Hub は [Security Hub CSPM]に変わっている。  
+### SecurityHubCSPM(視聴)
+  - 従来の Security Hub は Security Hub CSPM になっている。  
     https://dev.classmethod.jp/articles/aws-security-hub-unified-solution/  
   - Youtube  https://www.youtube.com/watch?v=1JJw9efXIlw
   - PDF資料  https://d1.awsstatic.com/webinars/jp/pdf/services/20201013_AWS-BlackBelt-AWSSecurityHub.pdf
