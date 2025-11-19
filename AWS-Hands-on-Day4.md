@@ -48,11 +48,11 @@
 
 ***
 
-## AWSサポート  
-  AWSサポートのチケット起票方法を確認する。  
-  https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf  
-  https://console.aws.amazon.com/support/plans/home#/  
-
+## AWSサポート   
+  - Youtube  https://www.youtube.com/watch?v=KA7yyVQs1EY  
+  - PDF資料  https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf  
+  - 技術的なお問い合わせに関するガイドライン  
+    https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/
 ***
 
 ## AWS料金の見積  
