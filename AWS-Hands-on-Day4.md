@@ -4,7 +4,7 @@
   - PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190129_AWS-BlackBelt_IAM_Part1.pdf  
   - Youtube https://www.youtube.com/watch?v=K7F5yTThynw&feature=youtu.be  
 
-    - Microsoft Authenticator を利用して、MFAを設定する(ハンズオン)  
+    - Microsoft Authenticator を利用して、MFAを設定する  
       - Microsoft Authenticator をインストールする。  
         https://www.microsoft.com/ja-jp/security/mobile-authenticator-app  
       - AWSコンソールから　IAM > ユーザ > 自分のユーザ名 > セキュリティ認証情報 > MFA デバイスの割り当て  
