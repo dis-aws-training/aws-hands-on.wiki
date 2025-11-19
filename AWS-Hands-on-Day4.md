@@ -1,28 +1,26 @@
 # セキュリティ・サポート・料金
-
 ## セキュリティ・ユーザー管理の応用
-+ AWS Identity and Access Management #1  
-  PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190129_AWS-BlackBelt_IAM_Part1.pdf  
-  Youtube https://www.youtube.com/watch?v=K7F5yTThynw&feature=youtu.be  
+### AWS Identity and Access Management #1(視聴)  
+  - PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190129_AWS-BlackBelt_IAM_Part1.pdf  
+  - Youtube https://www.youtube.com/watch?v=K7F5yTThynw&feature=youtu.be  
 
- + Authy2Factorを利用して、MFAを設定する  
-  + Authy2Factorをインストールし登録する。　https://authy.com/  
-  + AWSコンソールから　IAM > ユーザ > 自分のユーザ名 > 認証情報 > MFA デバイスの割り当て > 管理 
-  + 仮想MFAデバイス を選択して次へ  シークレットキーの表示 して、コピーする。  
-  + Authy の Tokens　＋ を選択し、Enter Code given by the website　に入力する。  
-　　　
-+ アイデンティティベースとリソースベースポリシーの違い  
-  https://qiita.com/Shoma0210/items/17193f254180396fb8e1     
+    - Microsoft Authenticator を利用して、MFAを設定する(ハンズオン)  
+      - Microsoft Authenticator をインストールする。  
+        https://www.microsoft.com/ja-jp/security/mobile-authenticator-app  
+      - AWSコンソールから　IAM > ユーザ > 自分のユーザ名 > セキュリティ認証情報 > MFA デバイスの割り当て  
+      - 画面の指示に従って登録する。  
+      - ログアウトし、再ログインする。    
 
-+ AWS Identity and Access Management #2  
-  PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
-  Youtube https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be  
+### AWS Identity and Access Management #2(視聴)  
+  - PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
+  - Youtube https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be  
 
-+ スイッチロールを実施する。  
-  https://dev.classmethod.jp/articles/iam-switchrole-for-beginner/  
-  スイッチ先を個人のAWSアカウント、スイッチ元を会社のAWSアカウントにする。  
-
+    - スイッチロールする。  
+        
+  
 補足資料
+- アイデンティティベースとリソースベースポリシーの違い(座学)  
+  https://qiita.com/Shoma0210/items/17193f254180396fb8e1     
 + 【入門編】IAMポリシー設計のポイントを整理してみる。  
   https://blog.serverworks.co.jp/iam/architecture/points  
 + インスタンスプロファイルを理解するついでにポリシーとロールを整理する。  
@@ -34,7 +32,7 @@
   https://docs.aws.amazon.com/ja_jp/securityhub/latest/userguide/what-is-securityhub.html
 
 ## AWSサポート  
-  AWSサポートのチケット起票方法を確認する。  
+  AWSサポートのチケット起票方法を確認する。  ``
   https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf  
   https://console.aws.amazon.com/support/plans/home#/  
 
