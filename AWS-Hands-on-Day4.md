@@ -16,7 +16,11 @@
   - Youtube https://www.youtube.com/watch?v=qrZKKF6V6Dc&feature=youtu.be  
 
     - スイッチロールする。  
-       -         
+       - ロール <社員番号>-switch-roll　を作成する  
+       - ポリシーは AmazonS3FullAccess をアタッチする  
+       - AWSコンソールの右上、アカウントIDから ロールの切り替え を選択する  
+       - Account ID、IAM role name を入力してスイッチロールする  
+       - S3は操作できるが、EC2は操作できないことを確認する         
   
 補足資料
 - アイデンティティベースとリソースベースポリシーの違い  
