@@ -48,15 +48,15 @@
 
 ***
 
-## AWSサポート   
+## AWSサポート(視聴)   
   - Youtube  https://www.youtube.com/watch?v=k_AuiR-93_M  
   - PDF資料  https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf  
   - 技術的なお問い合わせに関するガイドライン  
     https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/
 ***
 
-## AWS料金の見積  
-  AWS見積ツールを利用して、見積を作成する。  
-  https://calculator.aws/#/  
-  + Day1の構成で見積りを作成する。  
-  + 東京リージョンで見積る。 
+## AWS料金の見積(ハンズオン)  
+  - Day1の構成で見積りを作成する。  
+  - 東京リージョンで見積る。 
+    - AWS見積ツールを利用して、見積を作成する。https://calculator.aws/#/  
+    - Excelに分かりやすくまとめる  
