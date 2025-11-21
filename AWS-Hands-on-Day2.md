@@ -40,136 +40,131 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
 
 # 事前確認  
 ### VPC  
- onpremises-vpc 192.168.0.0/16  
- main-vpc       10.0.0.0/16  
-  
+ * onpremises-vpc 192.168.0.0/16  
+ * main-vpc       10.0.0.0/16    
 ### ルートテーブル  
- main-rtb-public  
+ * main-rtb-public  
   0.0.0.0/0   igw-xxxxx  
   10.0.0.0/16 local  
-  
- onpremises-rtb-public  
+ * onpremises-rtb-public  
   0.0.0.0/0      igw-xxxxx  
   192.168.0.0/16 local  
   
 # VPN接続  
 1. onpremises-vpc(オンプレミス)の public subnet に EC2(ルータ)を構築する  
-  OS：Ubuntu  
-  インスタンスタイプ: t3.micro  
-  ネットワーク：onpremises-vpc , public subnet  
-  パブリックIPアドレス自動割り当て：有効化  
-  セキュリティグループ：インバウンド　すべてのトラフィックを許可  
-  構築後に、アクション > ネットワーキング > ソース宛先チェックを変更 > 送信元/送信先チェックを変更 を停止する  
+   * OS：Ubuntu  
+   * インスタンスタイプ: t3.micro  
+   * ネットワーク：onpremises-vpc , public subnet  
+   * パブリックIPアドレス自動割り当て：有効化  
+   * セキュリティグループ：インバウンド　すべてのトラフィックを許可  
+   * 構築後に、アクション > ネットワーキング > ソース宛先チェックを変更 > 送信元/送信先チェックを変更 を停止する  
   
 1. main-vpc(AWS) に仮想プライベートゲートウェイを構築する  
-　デフォルトのまま作成する  
-　VPC main-vpc(AWS)にアタッチする  
+   * デフォルトのまま作成する  
+   * VPC main-vpc(AWS)にアタッチする  
   
 1. カスタマーゲートウェイを登録する  
-　IPアドレス：手順1で作成したEC2のパブリックIPアドレス  
+   * IPアドレス：手順1で作成したEC2のパブリックIPアドレス  
   
 1. VPN接続を作成する  
-　仮想プライベートウェイ　手順2で作成したものを指定  
-　カスタマーゲートウェイ　手順3で作成したものを指定  
-　ルーティングオプション　静的  
-　静的IPプレフィクス　　　10.0.0.0/16  
-　ローカルIPv4　　　　　　192.168.0.0/16  
-　リモートIPv4　　　　　　10.0.0.0/16  
+  * 仮想プライベートウェイ　手順2で作成したものを指定  
+  * カスタマーゲートウェイ　手順3で作成したものを指定  
+  * ルーティングオプション　静的  
+  * 静的IPプレフィクス　　　10.0.0.0/16  
+  * ローカルIPv4　　　　　　192.168.0.0/16  
+  * リモートIPv4　　　　　　10.0.0.0/16  
   
 1. VPNの設定をダウンロードする  
 　VPN接続の状態が利用可能になったら、設定をダウンロードする  
-　ベンダー：Generic  
+  * ベンダー：Generic  
   
 1. EC2(ルータ)にログインして設定する  
-ユーザー名：ubuntu     
-パラメータを変更  
-#vi /etc/sysctl.con  
-> net.ipv4.ip_forward = 1  
-> net.ipv6.conf.all.forwarding = 1  
-> net.ipv4.conf.all.accept_redirects = 0  
-> net.ipv4.conf.all.send_redirects = 0  
-  
-パラメータを反映  
-#sysctl -p  
-  
-StrongSwanをインストール  
-#apt install strongswan  
-  
-設定ファイルを変更  
-#vi /etc/ipsec.conf  
-  
-> config setup  
->     charondebug="ike 2, knl 2, cfg 2"  
->     uniqueids=no  
->   
-> conn aws-tunnel-1  
->     auto=start  
->     left=%defaultroute  
->     leftid=<IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス>  
->     leftsubnet=192.168.0.0/16  
->     right=< IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス>  
->     rightsubnet=10.0.0.0/16  
->     ike=aes128-sha1-modp1024!  
->     esp=aes128-sha1-modp1024!  
->     keyexchange=ikev1  
->     ikelifetime=28800s  
->     lifetime=3600s  
->     type=tunnel  
->     authby=secret  
->     keyingtries=%forever  
->     dpddelay=10s  
->     dpdtimeout=30s  
->     dpdaction=restart  
->     mark=%unique  
->  conn aws-tunnel-2  
->     auto=start  
->     left=%defaultroute  
->     leftid=<IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス>  
->     leftsubnet=192.168.0.0/16  
->     right=< IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス>  
->     rightsubnet=10.0.0.0/16  
->     ike=aes128-sha1-modp1024!  
->     esp=aes128-sha1-modp1024!  
->     keyexchange=ikev1  
->     ikelifetime=28800s  
->     lifetime=3600s  
->     type=tunnel  
->     authby=secret  
->     keyingtries=%forever  
->     dpddelay=10s  
->     dpdtimeout=30s  
->     dpdaction=restart  
->     mark=%unique  
- 
-設定ファイルを変更  
-vi /etc/ipsec.secrets  
-> <IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス> < IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス> : PSK "<IPSec Tunnel #1の- Pre-Shared Key>"  
-> <IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス> < IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス> : PSK "<IPSec Tunnel #2の- Pre-Shared Key>"   
-例  
-56.114.17.255 18.228.237.255 : PSK "xxxxxxxxxxxLOdiUAzzdjGvnI4BTQFUL"  
-56.114.17.255 177.71.176.255 : PSK "xxxxxxxxxxx3yc41lIvrKeZLhSbpMe5A"  
-再起動  
-#ipsec restart  
-ステータス確認  
-#ipsec status  
+   * ユーザー名：ubuntu     
+   * 設定を変更  
+     #vi /etc/sysctl.con  
+     > net.ipv4.ip_forward = 1  
+     > net.ipv6.conf.all.forwarding = 1  
+     > net.ipv4.conf.all.accept_redirects = 0  
+     > net.ipv4.conf.all.send_redirects = 0  
+   * 設定を反映  
+     #sysctl -p  
+   * StrongSwanをインストール  
+     #apt install strongswan  
+   * 設定ファイルを変更  
+     #vi /etc/ipsec.conf  
+     > config setup  
+     >     charondebug="ike 2, knl 2, cfg 2"  
+     >     uniqueids=no  
+     >   
+     > conn aws-tunnel-1  
+     >     auto=start  
+     >     left=%defaultroute  
+     >     leftid=<IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス>  
+     >     leftsubnet=192.168.0.0/16  
+     >     right=< IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス>  
+     >     rightsubnet=10.0.0.0/16  
+     >     ike=aes128-sha1-modp1024!  
+     >     esp=aes128-sha1-modp1024!  
+     >     keyexchange=ikev1  
+     >     ikelifetime=28800s  
+     >     lifetime=3600s  
+     >     type=tunnel  
+     >     authby=secret  
+     >     keyingtries=%forever  
+     >     dpddelay=10s  
+     >     dpdtimeout=30s  
+     >     dpdaction=restart  
+     >     mark=%unique  
+     >  conn aws-tunnel-2  
+     >     auto=start  
+     >     left=%defaultroute  
+     >     leftid=<IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス>  
+     >     leftsubnet=192.168.0.0/16  
+     >     right=< IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス>  
+     >     rightsubnet=10.0.0.0/16  
+     >     ike=aes128-sha1-modp1024!  
+     >     esp=aes128-sha1-modp1024!  
+     >     keyexchange=ikev1  
+     >     ikelifetime=28800s  
+     >     lifetime=3600s  
+     >     type=tunnel  
+     >     authby=secret  
+     >     keyingtries=%forever  
+     >     dpddelay=10s  
+     >     dpdtimeout=30s  
+     >     dpdaction=restart  
+     >     mark=%unique  
+   * 設定ファイルを変更  
+     vi /etc/ipsec.secrets  
+     > <IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス> < IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス> : PSK "<IPSec Tunnel #1の- Pre-Shared Key>"  
+     > <IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス> < IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス> : PSK "<IPSec Tunnel #2の- Pre-Shared Key>"   
+     例  
+     > 56.114.17.255 18.228.237.255 : PSK "xxxxxxxxxxxLOdiUAzzdjGvnI4BTQFUL"  
+     > 56.114.17.255 177.71.176.255 : PSK "xxxxxxxxxxx3yc41lIvrKeZLhSbpMe5A"  
+   * 再起動  
+     #ipsec restart  
+   * ステータス確認  
+     #ipsec status  
   
 1. AWSコンソールでVPN接続のトンネルステータスがアップになることを確認する。  
   
 1. ルートテーブルを編集する  
-ルートテーブル  
- main-rtb-public  
-  0.0.0.0/0   igw-xxxxx  
-  10.0.0.0/16 local  
-  192.168.0.0/16 <カスタマーゲートウェイ>追加    
+   ルートテーブル  
+   * main-rtb-public  
+     0.0.0.0/0   igw-xxxxx  
+     10.0.0.0/16 local  
+     192.168.0.0/16 <カスタマーゲートウェイ>追加    
   
- onpremises-rtb-public  
-  0.0.0.0/0      igw-xxxxx  
-  192.168.0.0/16 local  
-  10.0.0.0/16    <EC2のNIC>追加    
+   * onpremises-rtb-public  
+     0.0.0.0/0      igw-xxxxx  
+     192.168.0.0/16 local  
+     10.0.0.0/16    <EC2のNIC>追加    
   
-8.オンプレミスVPCとメインVPCで相互に通信できることを確認する  
+1.オンプレミスVPCとメインVPCで相互に通信できることを確認する  
  onpremises-vpc 192.168.0.0/16 のパブリックサブネットにEC2を構築する  
  main-vpc       10.0.0.0/16    のパブリックサブネットにEC2を構築する  
+
+***
 
 ### VPCピアリングとVPN接続をAWS Transit Gateway 経由の接続に変更する。  
 　以下の資料を参考にして変更する。  
