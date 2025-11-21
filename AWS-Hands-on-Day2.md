@@ -151,7 +151,14 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
      #ipsec restart  
    * ステータス確認  
      #ipsec status  
-  
+```
+aws-tunnel-2[2]: ESTABLISHED 5 seconds ago, 192.168.10.78
+aws-tunnel-2{2}:  INSTALLED, TUNNEL, reqid 2, ESP in UDP SPIs: 
+aws-tunnel-2{2}:   192.168.0.0/16 === 10.0.0.0/16
+aws-tunnel-1[1]: ESTABLISHED 5 seconds ago, 192.168.10.78
+aws-tunnel-1{1}:  INSTALLED, TUNNEL, reqid 1, ESP in UDP SPIs: 
+aws-tunnel-1{1}:   192.168.0.0/16 === 10.0.0.0/16
+```  
 1. AWSコンソールでVPN接続のトンネルステータスがアップになることを確認する。  
   
 1. ルートテーブルを編集する  
