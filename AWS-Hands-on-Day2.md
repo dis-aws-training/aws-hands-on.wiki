@@ -160,10 +160,10 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
      192.168.0.0/16 local  
      10.0.0.0/16    <EC2のNIC>追加    
   
-1.オンプレミスVPCとメインVPCで相互に通信できることを確認する  
- onpremises-vpc 192.168.0.0/16 のパブリックサブネットにEC2を構築する  
- main-vpc       10.0.0.0/16    のパブリックサブネットにEC2を構築する  
-
+1. オンプレミスVPCとメインVPCで相互に通信できることを確認する  
+    onpremises-vpc 192.168.0.0/16 のパブリックサブネットにEC2を構築する  
+    main-vpc       10.0.0.0/16    のパブリックサブネットにEC2を構築する    
+    相互に通信できることを確認する。  
 ***
 
 ### VPCピアリングとVPN接続をAWS Transit Gateway 経由の接続に変更する。  
