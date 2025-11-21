@@ -95,11 +95,11 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
    * 設定ファイルを変更  
      #vi /etc/ipsec.conf  
 ```
- config setup
+config setup
      charondebug="ike 2, knl 2, cfg 2"
      uniqueids=no
  
- conn aws-tunnel-1
+conn aws-tunnel-1
      auto=start
      left=%defaultroute
      leftid=<IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス>
@@ -118,7 +118,8 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
      dpdtimeout=30s
      dpdaction=restart
      mark=%unique
- conn aws-tunnel-2
+
+conn aws-tunnel-2
      auto=start
      left=%defaultroute
      leftid=<IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス>
