@@ -82,10 +82,12 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
    * SSHで接続するときのOSユーザー名：ubuntu     
    * 設定を変更  
      #vi /etc/sysctl.con  
-     > net.ipv4.ip_forward = 1  
-     > net.ipv6.conf.all.forwarding = 1  
-     > net.ipv4.conf.all.accept_redirects = 0  
-     > net.ipv4.conf.all.send_redirects = 0  
+```
+ net.ipv4.ip_forward = 1  
+ net.ipv6.conf.all.forwarding = 1  
+ net.ipv4.conf.all.accept_redirects = 0  
+ net.ipv4.conf.all.send_redirects = 0  
+```
    * 設定を反映  
      #sysctl -p  
    * StrongSwanをインストール  
