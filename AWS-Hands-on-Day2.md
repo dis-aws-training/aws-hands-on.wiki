@@ -120,7 +120,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
      >     left=%defaultroute  
      >     leftid=**<IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス>**  
      >     leftsubnet=192.168.0.0/16  
-     >     right=**< IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス> ** 
+     >     right=**< IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス>**  
      >     rightsubnet=10.0.0.0/16  
      >     ike=aes128-sha1-modp1024!  
      >     esp=aes128-sha1-modp1024!  
