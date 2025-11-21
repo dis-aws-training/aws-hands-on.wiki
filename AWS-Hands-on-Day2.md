@@ -66,7 +66,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
 1. カスタマーゲートウェイを登録する  
    * IPアドレス：手順1で作成したEC2のパブリックIPアドレス  
   
-1. VPN接続を作成する  
+1. Site-to-site VPN接続を作成する  
    * 仮想プライベートウェイ　手順2で作成したものを指定  
    * カスタマーゲートウェイ　手順3で作成したものを指定  
    * ルーティングオプション　静的  
