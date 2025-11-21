@@ -92,6 +92,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
      #apt install strongswan  
    * 設定ファイルを変更  
      #vi /etc/ipsec.conf  
+```
  config setup  
      charondebug="ike 2, knl 2, cfg 2"  
      uniqueids=no  
@@ -134,6 +135,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
      dpdtimeout=30s  
      dpdaction=restart  
      mark=%unique  
+```
    * 設定ファイルを変更  
      vi /etc/ipsec.secrets  
      > <IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス> < IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス> : PSK "<IPSec Tunnel #1の- Pre-Shared Key>"  
