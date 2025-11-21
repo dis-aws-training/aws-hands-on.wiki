@@ -79,7 +79,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
    * ベンダー：Generic  
   
 1. EC2(ルータ)にログインして設定する  
-   * OSユーザー名：ubuntu     
+   * SSHで接続するときのOSユーザー名：ubuntu     
    * 設定を変更  
      #vi /etc/sysctl.con  
      > net.ipv4.ip_forward = 1  
