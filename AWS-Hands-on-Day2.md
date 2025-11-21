@@ -167,7 +167,7 @@ aws-tunnel-1{1}:   192.168.0.0/16 === 10.0.0.0/16
    * main-rtb-public  
      0.0.0.0/0   igw-xxxxx  
      10.0.0.0/16 local  
-     192.168.0.0/16 <カスタマーゲートウェイ>追加    
+     192.168.0.0/16 <VPNゲートウェイ>追加    
   
    * onpremises-rtb-public  
      0.0.0.0/0      igw-xxxxx  
