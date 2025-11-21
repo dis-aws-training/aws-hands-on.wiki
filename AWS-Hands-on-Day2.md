@@ -140,11 +140,13 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
 ```
    * 設定ファイルを変更  
      vi /etc/ipsec.secrets  
-     > <IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス> < IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス> : PSK "<IPSec Tunnel #1の- Pre-Shared Key>"  
-     > <IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス> < IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス> : PSK "<IPSec Tunnel #2の- Pre-Shared Key>"   
-     例  
-     > 56.114.17.255 18.228.237.255 : PSK "xxxxxxxxxxxLOdiUAzzdjGvnI4BTQFUL"  
-     > 56.114.17.255 177.71.176.255 : PSK "xxxxxxxxxxx3yc41lIvrKeZLhSbpMe5A"  
+```
+ <IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス> < IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス> : PSK "<IPSec Tunnel #1の- Pre-Shared Key>"  
+ <IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス> < IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス> : PSK "<IPSec Tunnel #2の- Pre-Shared Key>"   
+ 例  
+ 56.114.17.255 18.228.237.255 : PSK "xxxxxxxxxxxLOdiUAzzdjGvnI4BTQFUL"  
+ 56.114.17.255 177.71.176.255 : PSK "xxxxxxxxxxx3yc41lIvrKeZLhSbpMe5A"  
+``
    * 再起動  
      #ipsec restart  
    * ステータス確認  
