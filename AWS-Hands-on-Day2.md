@@ -146,7 +146,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
  例  
  56.114.17.255 18.228.237.255 : PSK "xxxxxxxxxxxLOdiUAzzdjGvnI4BTQFUL"  
  56.114.17.255 177.71.176.255 : PSK "xxxxxxxxxxx3yc41lIvrKeZLhSbpMe5A"  
-``
+```
    * 再起動  
      #ipsec restart  
    * ステータス確認  
