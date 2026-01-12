@@ -106,7 +106,7 @@ conn aws-tunnel-1
     authby=psk
     leftid=<IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス>
     leftsubnet=192.168.0.0/16
-    right=<IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス>
+    right=<IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewayのIPアドレス>
     rightsubnet=10.0.0.0/16
     aggressive=no
     ikelifetime=28800s
