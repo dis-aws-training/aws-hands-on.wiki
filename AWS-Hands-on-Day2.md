@@ -55,9 +55,9 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
    * OS：Ubuntu  
    * インスタンスタイプ: t3.micro  
    * ネットワーク：onpremises-vpc , public subnet  
-   * パブリックIPアドレス自動割り当て：有効化  
    * セキュリティグループ：インバウンド　すべてのトラフィックを許可  
    * 構築後に、アクション > ネットワーキング > ソース宛先チェックを変更 > 送信元/送信先チェックを変更 を停止する  
+   * 構築後に、Elastic IP アドレスを関連付ける   
   
 1. main-vpc(AWS) に仮想プライベートゲートウェイを構築する  
    * デフォルトのまま作成する  
