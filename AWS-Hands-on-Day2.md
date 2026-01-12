@@ -60,7 +60,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
    * 構築後に、Elastic IP アドレスを関連付ける   
   
 1. main-vpc(AWS) に仮想プライベートゲートウェイを構築する  
-   * デフォルトのまま作成する  
+   * デフォルト設定で作成する  
    * VPC main-vpc(AWS)にアタッチする  
   
 1. カスタマーゲートウェイを登録する  
