@@ -81,12 +81,12 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
 1. EC2(ルータ)にログインして設定する  
    * SSHで接続するときのOSユーザー名：ubuntu     
    * 設定を変更  
-     #vi /etc/sysctl.con  
+     #vi /etc/sysctl.conf  
 ```
- net.ipv4.ip_forward = 1  
- net.ipv6.conf.all.forwarding = 1  
- net.ipv4.conf.all.accept_redirects = 0  
- net.ipv4.conf.all.send_redirects = 0  
+net.ipv4.ip_forward = 1  
+net.ipv6.conf.all.forwarding = 1  
+net.ipv4.conf.all.accept_redirects = 0  
+net.ipv4.conf.all.send_redirects = 0  
 ```
    * 設定を反映  
      #sysctl -p  
@@ -100,44 +100,54 @@ config setup
      uniqueids=no
  
 conn aws-tunnel-1
-     auto=start
-     left=%defaultroute
-     leftid=<IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス>
-     leftsubnet=192.168.0.0/16
-     right=< IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス>
-     rightsubnet=10.0.0.0/16
-     ike=aes128-sha1-modp1024!
-     esp=aes128-sha1-modp1024!
-     keyexchange=ikev1
-     ikelifetime=28800s
-     lifetime=3600s
-     type=tunnel
-     authby=secret
-     keyingtries=%forever
-     dpddelay=10s
-     dpdtimeout=30s
-     dpdaction=restart
-     mark=%unique
+    type=tunnel
+    auto=start
+    keyexchange=ikev2
+    authby=psk
+    leftid=<IPSec Tunnel #1 Outside IP Addresses: Customer GatewayのIPアドレス>
+    leftsubnet=192.168.0.0/16
+    right=<IPSec Tunnel #1 Outside IP Addresses: Virtual Private GatewaのIPアドレス>
+    rightsubnet=10.0.0.0/16
+    aggressive=no
+    ikelifetime=28800s
+    lifetime=3600s
+    margintime=270s
+    rekey=yes
+    rekeyfuzz=100%
+    fragmentation=yes
+    replay_window=1024
+    dpddelay=30s
+    dpdtimeout=120s
+    dpdaction=restart
+    ike=aes128-sha1-modp1024
+    esp=aes128-sha1-modp1024
+    keyingtries=%forever
+
 
 conn aws-tunnel-2
-     auto=start
-     left=%defaultroute
-     leftid=<IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス>
-     leftsubnet=192.168.0.0/16
-     right=< IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス>
-     rightsubnet=10.0.0.0/16
-     ike=aes128-sha1-modp1024!
-     esp=aes128-sha1-modp1024!
-     keyexchange=ikev1
-     ikelifetime=28800s
-     lifetime=3600s
-     type=tunnel
-     authby=secret
-     keyingtries=%forever
-     dpddelay=10s
-     dpdtimeout=30s
-     dpdaction=restart
-     mark=%unique
+    type=tunnel
+    auto=start
+    keyexchange=ikev2
+    authby=psk
+    leftid=<IPSec Tunnel #2 Outside IP Addresses: Customer GatewayのIPアドレス>
+    leftsubnet=192.168.0.0/16
+    right=<IPSec Tunnel #2 Outside IP Addresses: Virtual Private GatewaのIPアドレス>
+    rightsubnet=10.0.0.0/16
+    aggressive=no
+    ikelifetime=28800s
+    lifetime=3600s
+    margintime=270s
+    rekey=yes
+    rekeyfuzz=100%
+    fragmentation=yes
+    replay_window=1024
+    dpddelay=30s
+    dpdtimeout=120s
+    dpdaction=restart
+    ike=aes128-sha1-modp1024
+    esp=aes128-sha1-modp1024
+    keyingtries=%forever
+
 ```
    * 設定ファイルを変更  
      vi /etc/ipsec.secrets  
