@@ -58,13 +58,13 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Network2-2022-c
    * セキュリティグループ：インバウンド　すべてのトラフィックを許可  
    * 構築後に、アクション > ネットワーキング > ソース宛先チェックを変更 > 送信元/送信先チェックを変更 を停止する  
    * 構築後に、Elastic IP アドレスを関連付ける   
-  
+
+1. カスタマーゲートウェイを登録する  
+   * IPアドレス：手順1で作成したEC2のパブリックIPアドレス  
+    
 1. main-vpc(AWS) に仮想プライベートゲートウェイを構築する  
    * デフォルト設定で作成する  
    * VPC main-vpc(AWS)にアタッチする  
-  
-1. カスタマーゲートウェイを登録する  
-   * IPアドレス：手順1で作成したEC2のパブリックIPアドレス  
   
 1. Site-to-site VPN接続を作成する  
    * 仮想プライベートウェイ　手順2で作成したものを指定  
@@ -91,7 +91,7 @@ net.ipv4.conf.all.send_redirects = 0
    * 設定を反映  
      #sysctl -p  
    * StrongSwanをインストール  
-     #apt install strongswan  
+     #apt install strongswan　-y  
    * 設定ファイルを変更  
      #vi /etc/ipsec.conf  
 ```
