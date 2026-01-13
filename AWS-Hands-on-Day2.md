@@ -91,7 +91,7 @@ net.ipv4.conf.all.send_redirects = 0
    * 設定を反映  
      #sysctl -p  
    * StrongSwanをインストール  
-     #apt install strongswan　-y  
+     #apt install strongswan -y  
    * 設定ファイルを変更  
      #vi /etc/ipsec.conf  
 ```
