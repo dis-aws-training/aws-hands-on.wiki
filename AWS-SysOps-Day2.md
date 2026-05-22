@@ -9,6 +9,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022
 > * t2.micro を t3.micro
 > * php7.2 を php7.4 
 > * Monitoring1EC2RoleforSSM を Monitoring1EC2RoleforSSM<社員番号>  
+
 ※08 ダッシュボードの作成では、ダッシュボード名に社員番号を追加してください。  
 ※09 CloudWatch Eventsは、EventBridgeに統合されました。  
 
