@@ -5,6 +5,7 @@ Amazon CloudWatch , AWS CloudTrail , AWS Health Dashboard を利用する。
 
 CloudWatchハンズオンを実施する  
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022-confirmation_223.html  
+※monitoring-1.yamlのうち、t2.micro を t3.microに、php7.2 を php7.4 に修正する。   
 ※09 CloudWatch Eventsは、EventBridgeに統合されました。  
 ※ダッシュボードの作成では、ダッシュボード名に社員番号を追加してください。  
 
