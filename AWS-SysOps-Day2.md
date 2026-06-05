@@ -15,6 +15,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022
 
 
 ## AWS CloudTrail
+### 証跡はアカウント内で5個まで作成できる 
 1. 証跡を有効化する  
 
 1. イベント履歴からユーザー名をフィルタし、自分の操作履歴を確認する。  
