@@ -19,7 +19,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-monitoring-2022
 
 1. イベント履歴からユーザー名をフィルタし、自分の操作履歴を確認する。  
 
-1. 証跡で Insights イベント を有効化する。  
+1. Insights を有効化する。  
 
 1. Insights を確認する。  
   最初の Insights イベントを受信するまでに最大 36 時間かかるため空白でOK  
