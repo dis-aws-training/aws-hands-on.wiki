@@ -6,6 +6,8 @@ CloudFormation を利用する
 
 CloudFormationハンズオンを実施する  
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-cfn-2022-confirmation_810.html  
+* Cloud9が利用できないリージョンでは CloudShellで操作する 
+$aws configure コマンドを実行し、resionのみ設定する  
 
 CloudFormationワークショップを実施する  
 [初級編]まで  
