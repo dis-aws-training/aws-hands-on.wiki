@@ -9,7 +9,7 @@ https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-cfn-2022-confir
 * デフォルトVPCを作成する   
 * Cloud9が利用できないリージョンでは CloudShellで操作する  
 * CloudShell では $aws configure コマンドを実行し、Default region name のみ設定する  
-* #4 InstanceType: t2.micro を t3.micro に変更する  
+* #5 InstanceType: t2.micro を t3.micro に変更する  
 
 CloudFormationワークショップを実施する  
 [初級編]まで  
