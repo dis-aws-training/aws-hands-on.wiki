@@ -2,8 +2,6 @@
 CloudFormation を利用する  
 
 ## CloudFormation  
-デフォルトVPCを作成する  
-
 CloudFormationハンズオンを実施する  
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-cfn-2022-confirmation_810.html 
 * デフォルトVPCを作成する   
