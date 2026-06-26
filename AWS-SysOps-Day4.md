@@ -5,7 +5,8 @@ CloudFormation を利用する
 デフォルトVPCを作成する  
 
 CloudFormationハンズオンを実施する  
-https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-cfn-2022-confirmation_810.html  
+https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-cfn-2022-confirmation_810.html 
+* デフォルトVPCを作成する   
 * Cloud9が利用できないリージョンでは CloudShellで操作する  
 * CloudShell では $aws configure コマンドを実行し、Default region name のみ設定する  
 * #4 InstanceType: t2.micro を t3.micro に変更する  
