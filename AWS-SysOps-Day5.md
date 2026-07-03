@@ -33,30 +33,37 @@ Lambdaを作成する
 * ランタイム： Node.js
 * コード
 ```
-import { S3Client, GetObjectCommand } from "@aws-sdk/client-s3";
-const s3 = new S3Client({ region: '<リージョン>' });
-export const handler = async (event) => {
-    try {
-        const command = new GetObjectCommand({
-            Bucket: '<バケット名>',
-            Key: '<ファイル名>'
-        });
+import json
+import boto3
+from botocore.exceptions import ClientError
+
+# S3クライアントの初期化（ハンドラーの外で定義することで使い回せます）
+s3_client = boto3.client('s3', region_name='sa-east-1')
+
+def lambda_handler(event, context):
+    try:
+        # S3からオブジェクトを取得
+        response = s3_client.get_object(
+            Bucket='0041-kms-0703',
+            Key='test.txt'
+        )
         
-        const response = await s3.send(command);
-        const bodyContents = await response.Body.transformToString();
+        # Body（StreamingBody）からデータを読み込み、文字列にデコード
+        body_contents = response['Body'].read().decode('utf-8')
         
         return {
-            statusCode: 200,
-            body: bodyContents
-        };
-    } catch (error) {
-        console.error(error);
+            'statusCode': 200,
+            'body': body_contents
+        }
+        
+    except ClientError as e:
+        # 詳細なエラーログをCloudWatchに出力
+        print(f"Error: {e}")
+        
         return {
-            statusCode: 500,
-            body: JSON.stringify({ message: "Error fetching object" })
-        };
-    }
-};
+            'statusCode': 500,
+            'body': json.dumps({'message': 'Error fetching object'})
+        }
 
 ```
 
