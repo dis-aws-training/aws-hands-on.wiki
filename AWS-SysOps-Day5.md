@@ -60,20 +60,20 @@ export const handler = async (event) => {
 
 ```
 
-* Lambdaをテスト実行しログを確認する。not authorized to perform: s3:GetObject on resource:  
+* Lambdaをテスト実行しS3にアクセスできないログが出力されていることを確認する。not authorized to perform: s3:GetObject on resource:  
 * LambdaのロールにAmazonS3FullAccessロールを追加する  
-* Lambdaをテスト実行しログを確認する。no identity-based policy allows the kms:Decrypt action  
+* Lambdaをテスト実行しKMSにアクセスできないログが出力されていることを確認する。no identity-based policy allows the kms:Decrypt action  
 * Lambdaのロールにインラインポリシーを追加する  
 > サービス：KMS  
 > 手動アクション：すべての KMS アクション  
 > リソース：すべて  
 
-* テスト実行しログを確認する。以下のログが記録されていることを確認する。
+* テスト実行し正常にアクセスできたログが出力されていることを確認する。
 　"statusCode": 200,
 　"body": "<ファイルの内容>"
 
 * インラインポリシーの設定をはずす  
-* Lambdaをテスト実行しログを確認する。no identity-based policy allows the kms:Decrypt action  
+* Lambdaをテスト実行しKMSにアクセスできないログが出力されていることを確認する。no identity-based policy allows the kms:Decrypt action  
 
 ### KMS  
 　キーポリシーを編集してLambdaに設定されているロールからのアクセスを許可する
