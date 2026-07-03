@@ -36,14 +36,13 @@ Lamdabを作成する
 ```
 import { S3Client, GetObjectCommand } from "@aws-sdk/client-s3";
 
-const s3 = new S3Client({ region: 'sa-east-1' });
+const s3 = new S3Client({ region: '<リージョン>' });
 
-// exports.handler ではなく export const handler に変更
 export const handler = async (event) => {
     try {
         const command = new GetObjectCommand({
-            Bucket: '0041-kms-0703',
-            Key: 'test.txt'
+            Bucket: '<バケット名>',
+            Key: '<ファイル名>'
         });
         
         const response = await s3.send(command);
