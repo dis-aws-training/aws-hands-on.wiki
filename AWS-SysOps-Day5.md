@@ -30,35 +30,35 @@ S3バケットにファイルをアップロードする。
 Lamdabを作成する
 * 関数名:<社員番号>-kms-lambda
 * ランタイム： Node.js
+* コード
 コード
-`import { S3Client, GetObjectCommand } from "@aws-sdk/client-s3";`
+`import { S3Client, GetObjectCommand } from "@aws-sdk/client-s3";
 
-`const s3 = new S3Client({ region: 'sa-east-1' });`
+const s3 = new S3Client({ region: 'sa-east-1' });
 
-`// exports.handler ではなく export const handler に変更`
-`export const handler = async (event) => {`
-    `try {`
-        `const command = new GetObjectCommand({`
-            `Bucket: '0041-kms-0703',`
-            `Key: 'test.txt'`
-        `});`
+// exports.handler ではなく export const handler に変更
+export const handler = async (event) => {
+    try {
+        const command = new GetObjectCommand({
+            Bucket: '0041-kms-0703',
+            Key: 'test.txt'
+        });
         
-        `const response = await s3.send(command);`
-        `const bodyContents = await response.Body.transformToString();`
+        const response = await s3.send(command);
+        const bodyContents = await response.Body.transformToString();
         
-        `return {`
-            `statusCode: 200,`
-            `body: bodyContents`
-        `};`
-    `} catch (error) {`
-        `console.error(error);`
-        `return {`
-            `statusCode: 500,`
-            `body: JSON.stringify({ message: "Error fetching object" })`
-        `};`
-    `}`
-`};`
-
+        return {
+            statusCode: 200,
+            body: bodyContents
+        };
+    } catch (error) {
+        console.error(error);
+        return {
+            statusCode: 500,
+            body: JSON.stringify({ message: "Error fetching object" })
+        };
+    }
+};`
 ## AWS Organizations 
 セミナーを視聴する。  
 https://www.youtube.com/watch?v=PYuuzbtT9tw
