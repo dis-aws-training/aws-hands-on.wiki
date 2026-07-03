@@ -60,14 +60,9 @@ export const handler = async (event) => {
 
 ```
 
-* Lambdaをテスト実行しログを確認する。以下のエラーが記録されていることを確認する。  
-not authorized to perform: s3:GetObject on resource:  
-
-* LamdaのロールにAmazonS3FullAccessロールを追加する  
-
-* Lambdaをテスト実行しログを確認する。以下のエラーが記録されていることを確認する。  
-no identity-based policy allows the kms:Decrypt action  
-
+* Lambdaをテスト実行しログを確認する。not authorized to perform: s3:GetObject on resource:  
+* LambdaのロールにAmazonS3FullAccessロールを追加する  
+* Lambdaをテスト実行しログを確認する。no identity-based policy allows the kms:Decrypt action  
 * Lambdaのロールにインラインポリシーを追加する  
 > サービス：KMS  
 > 手動アクション：すべての KMS アクション  
@@ -78,8 +73,7 @@ no identity-based policy allows the kms:Decrypt action
 　"body": "<ファイルの内容>"
 
 * インラインポリシーの設定をはずす  
-* テスト実行しログを確認する。以下のエラーが記録されていることを確認する。  
-　no identity-based policy allows the kms:Decrypt action  
+* Lambdaをテスト実行しログを確認する。no identity-based policy allows the kms:Decrypt action  
 
 ### KMS  
 　キーポリシーを編集してLambdaに設定されているロールからのアクセスを許可する
