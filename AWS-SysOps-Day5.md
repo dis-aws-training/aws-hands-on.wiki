@@ -65,8 +65,8 @@ not authorized to perform: s3:GetObject on resource:
 
 * LamdaのロールにAmazonS3FullAccessロールを追加する  
 
-* Lambdaをテスト実行しログを確認する。以下のエラーが記録されていることを確認する。
-　no identity-based policy allows the kms:Decrypt action  
+* Lambdaをテスト実行しログを確認する。以下のエラーが記録されていることを確認する。  
+no identity-based policy allows the kms:Decrypt action  
 
 * Lambdaのロールにインラインポリシーを追加する  
 > サービス：KMS  
@@ -79,9 +79,9 @@ not authorized to perform: s3:GetObject on resource:
 
 * インラインポリシーの設定をはずす  
 * テスト実行しログを確認する。以下のエラーが記録されていることを確認する。  
-　no identity-based policy allows the kms:Decrypt action
+　no identity-based policy allows the kms:Decrypt action  
 
-#### KMS  
+### KMS  
 　キーポリシーを編集してLambdaに設定されているロールからのアクセスを許可する
 * テスト実行しログを確認する。以下のログが記録されていることを確認する。
 　"statusCode": 200,
