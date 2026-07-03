@@ -71,10 +71,11 @@ def lambda_handler(event, context):
 * LambdaのロールにAmazonS3FullAccessロールを追加する  
 * Lambdaをテスト実行し、KMSにアクセスできないログが出力されていることを確認する。　　
 > no identity-based policy allows the kms:Decrypt action  
-* Lambdaのロールにインラインポリシーを追加する  
+* Lambdaのロールにインラインポリシーを追加する。  
 > サービス：KMS  
 > 手動アクション：すべての KMS アクション  
 > リソース：すべて  
+> ポリシー名：<社員番号>-kms-policy
 
 * Lambdaをテスト実行し、正常にアクセスできたログが出力されていることを確認する。
 > "statusCode": 200,  
