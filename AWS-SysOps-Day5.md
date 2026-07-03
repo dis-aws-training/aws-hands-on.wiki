@@ -77,7 +77,7 @@ def lambda_handler(event, context):
 > リソース：すべて  
 
 * Lambdaをテスト実行し、正常にアクセスできたログが出力されていることを確認する。
-> "statusCode": 200,
+> "statusCode": 200,  
 > "body": "<ファイルの内容>"
 
 * インラインポリシーの設定をはずす  
@@ -87,8 +87,8 @@ def lambda_handler(event, context):
 #### KMS  
 　キーポリシーを編集してLambdaに設定されているロールからのアクセスを許可する
 * Lambdaをテスト実行しログを確認する。以下のログが記録されていることを確認する。
-　"statusCode": 200,
-　"body": "<ファイルの内容>"
+> "statusCode": 200,  
+> "body": "<ファイルの内容>"
 
 ## AWS Organizations 
 セミナーを視聴する。  
