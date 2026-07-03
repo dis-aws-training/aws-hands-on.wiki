@@ -37,7 +37,6 @@ import json
 import boto3
 from botocore.exceptions import ClientError
 
-# S3クライアントの初期化（ハンドラーの外で定義することで使い回せます）
 s3_client = boto3.client('s3', region_name='sa-east-1')
 
 def lambda_handler(event, context):
@@ -67,21 +66,23 @@ def lambda_handler(event, context):
 
 ```
 
-* Lambdaをテスト実行しS3にアクセスできないログが出力されていることを確認する。  
+* Lambdaをテスト実行し、S3にアクセスできないログが出力されていることを確認する。  
 not authorized to perform: s3:GetObject on resource:  
 * LambdaのロールにAmazonS3FullAccessロールを追加する  
-* Lambdaをテスト実行しKMSにアクセスできないログが出力されていることを確認する。no identity-based policy allows the kms:Decrypt action  
+* Lambdaをテスト実行し、KMSにアクセスできないログが出力されていることを確認する。　　
+no identity-based policy allows the kms:Decrypt action  
 * Lambdaのロールにインラインポリシーを追加する  
 > サービス：KMS  
 > 手動アクション：すべての KMS アクション  
 > リソース：すべて  
 
-* テスト実行し正常にアクセスできたログが出力されていることを確認する。
+* Lambdaをテスト実行し、正常にアクセスできたログが出力されていることを確認する。
 　"statusCode": 200,
 　"body": "<ファイルの内容>"
 
 * インラインポリシーの設定をはずす  
-* Lambdaをテスト実行しKMSにアクセスできないログが出力されていることを確認する。no identity-based policy allows the kms:Decrypt action  
+* Lambdaをテスト実行し、KMSにアクセスできないログが出力されていることを確認する。　　
+no identity-based policy allows the kms:Decrypt action  
 
 #### KMS  
 　キーポリシーを編集してLambdaに設定されているロールからのアクセスを許可する
@@ -89,17 +90,12 @@ not authorized to perform: s3:GetObject on resource:
 　"statusCode": 200,
 　"body": "<ファイルの内容>"
 
-
 ## AWS Organizations 
 セミナーを視聴する。  
 https://www.youtube.com/watch?v=PYuuzbtT9tw
 
-## 試験問題サンプルを解く  
+## SOA-C02の試験問題サンプルを解く  
 https://d1.awsstatic.com/ja_JP/training-and-certification/docs-sysops-associate/AWS-Certified-SysOps-Administrator-Associate_Sample-Questions.pdf
 
-## Skill Builderに登録し、模試を解く  
-Official Practice Question Set: AWS Certified SysOps Administrator Associate (SOA-C02 - 日本語)  
-試験範囲が重なるため参考  
-Official Practice Question Set: AWS Certified Solutions Architect - Associate (SAA-C03 - 日本語)
-
-## グループワーク
+## Skill Builderに登録し、SOA-C03の模試を解く  
+Official Practice Question Set: AWS Certified CloudOps Engineer - Associate  
