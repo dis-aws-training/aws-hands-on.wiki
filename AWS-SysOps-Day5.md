@@ -17,7 +17,7 @@ KMSでカスタマー管理型のキーを作成する。
 * キーの使用法アクセス許可：デフォルトのまま
 * キーポリシー：デフォルトのまま
 
-#### S3  
+### S3  
 S3バケットを作成する
 * バケット名：<社員番号>-kms-0703
 * 暗号化タイプ：AWS Key Management Service キーを使用したサーバー側の暗号化 
@@ -27,17 +27,14 @@ S3バケットを作成する
 S3バケットにファイルをアップロードする。  
 ファイルのプロパティでサーバー側の暗号化設定を表示し、作成したKMSキーで暗号化されていることを確認する。  
 
-Lamdabを作成する
+### Lambda  
+Lambdaを作成する
 * 関数名:<社員番号>-kms-lambda
 * ランタイム： Node.js
 * コード
-コード
-
 ```
 import { S3Client, GetObjectCommand } from "@aws-sdk/client-s3";
-
 const s3 = new S3Client({ region: '<リージョン>' });
-
 export const handler = async (event) => {
     try {
         const command = new GetObjectCommand({
