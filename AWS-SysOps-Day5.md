@@ -8,7 +8,7 @@ https://www.youtube.com/watch?v=jdX_NcNrco4
 https://www.youtube.com/watch?v=zByiDjJ5Km0  
 
 ### KMSハンズオン  
-#### KMS
+#### KMS  
 KMSでカスタマー管理型のキーを作成する。
 * キーのタイプ：対象
 * キーの使用法：暗号化および復号化
