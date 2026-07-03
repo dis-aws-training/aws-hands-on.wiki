@@ -30,21 +30,21 @@ S3バケットにファイルをアップロードする。
 #### Lambda  
 Lambdaを作成する
 * 関数名:<社員番号>-kms-lambda
-* ランタイム： Node.js
+* ランタイム： Python
 * コード
 ```
 import json
 import boto3
 from botocore.exceptions import ClientError
 
-s3_client = boto3.client('s3', region_name='sa-east-1')
+s3_client = boto3.client('s3', region_name='<リージョン>')
 
 def lambda_handler(event, context):
     try:
         # S3からオブジェクトを取得
         response = s3_client.get_object(
-            Bucket='0041-kms-0703',
-            Key='test.txt'
+            Bucket='<バケット名>',
+            Key='<ファイル名>'
         )
         
         # Body（StreamingBody）からデータを読み込み、文字列にデコード
