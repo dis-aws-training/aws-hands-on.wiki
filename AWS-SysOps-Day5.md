@@ -27,7 +27,37 @@ S3バケットを作成する
 S3バケットにファイルをアップロードする。  
 ファイルのプロパティでサーバー側の暗号化設定を表示し、作成したKMSキーで暗号化されていることを確認する。  
 
+Lamdabを作成する
+* 関数名:<社員番号>-kms-lambda
+* ランタイム： Node.js
+コード
+`import { S3Client, GetObjectCommand } from "@aws-sdk/client-s3";`
 
+`const s3 = new S3Client({ region: 'sa-east-1' });`
+
+`// exports.handler ではなく export const handler に変更`
+`export const handler = async (event) => {`
+    `try {`
+        `const command = new GetObjectCommand({`
+            `Bucket: '0041-kms-0703',`
+            `Key: 'test.txt'`
+        `});`
+        
+        `const response = await s3.send(command);`
+        `const bodyContents = await response.Body.transformToString();`
+        
+        `return {`
+            `statusCode: 200,`
+            `body: bodyContents`
+        `};`
+    `} catch (error) {`
+        `console.error(error);`
+        `return {`
+            `statusCode: 500,`
+            `body: JSON.stringify({ message: "Error fetching object" })`
+        `};`
+    `}`
+`};`
 
 ## AWS Organizations 
 セミナーを視聴する。  
