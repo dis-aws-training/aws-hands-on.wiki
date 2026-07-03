@@ -32,6 +32,7 @@ Lamdabを作成する
 * ランタイム： Node.js
 * コード
 コード
+
 `import { S3Client, GetObjectCommand } from "@aws-sdk/client-s3";
 
 const s3 = new S3Client({ region: 'sa-east-1' });
@@ -59,6 +60,7 @@ export const handler = async (event) => {
         };
     }
 };`
+
 ## AWS Organizations 
 セミナーを視聴する。  
 https://www.youtube.com/watch?v=PYuuzbtT9tw
