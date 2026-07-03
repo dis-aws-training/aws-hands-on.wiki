@@ -67,10 +67,10 @@ def lambda_handler(event, context):
 ```
 
 * Lambdaをテスト実行し、S3にアクセスできないログが出力されていることを確認する。  
-not authorized to perform: s3:GetObject on resource:  
+> not authorized to perform: s3:GetObject on resource:  
 * LambdaのロールにAmazonS3FullAccessロールを追加する  
 * Lambdaをテスト実行し、KMSにアクセスできないログが出力されていることを確認する。　　
-no identity-based policy allows the kms:Decrypt action  
+> no identity-based policy allows the kms:Decrypt action  
 * Lambdaのロールにインラインポリシーを追加する  
 > サービス：KMS  
 > 手動アクション：すべての KMS アクション  
@@ -82,7 +82,7 @@ no identity-based policy allows the kms:Decrypt action
 
 * インラインポリシーの設定をはずす  
 * Lambdaをテスト実行し、KMSにアクセスできないログが出力されていることを確認する。　　
-no identity-based policy allows the kms:Decrypt action  
+> no identity-based policy allows the kms:Decrypt action  
 
 #### KMS  
 　キーポリシーを編集してLambdaに設定されているロールからのアクセスを許可する
