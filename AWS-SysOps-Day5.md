@@ -7,7 +7,7 @@ https://www.youtube.com/watch?v=jdX_NcNrco4
 * 発展編  
 https://www.youtube.com/watch?v=zByiDjJ5Km0  
 
-### KMSハンズオン  
+# KMSハンズオン  
 #### KMS  
 KMSでカスタマー管理型のキーを作成する。
 * キーのタイプ：対象
