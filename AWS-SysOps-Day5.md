@@ -67,7 +67,8 @@ def lambda_handler(event, context):
 
 ```
 
-* Lambdaをテスト実行しS3にアクセスできないログが出力されていることを確認する。not authorized to perform: s3:GetObject on resource:  
+* Lambdaをテスト実行しS3にアクセスできないログが出力されていることを確認する。  
+not authorized to perform: s3:GetObject on resource:  
 * LambdaのロールにAmazonS3FullAccessロールを追加する  
 * Lambdaをテスト実行しKMSにアクセスできないログが出力されていることを確認する。no identity-based policy allows the kms:Decrypt action  
 * Lambdaのロールにインラインポリシーを追加する  
