@@ -8,7 +8,7 @@ https://www.youtube.com/watch?v=jdX_NcNrco4
 https://www.youtube.com/watch?v=zByiDjJ5Km0  
 
 ## KMSハンズオン  
-### KMS  
+#### KMS  
 KMSでカスタマー管理型のキーを作成する。
 * キーのタイプ：対象
 * キーの使用法：暗号化および復号化
@@ -17,7 +17,7 @@ KMSでカスタマー管理型のキーを作成する。
 * キーの使用法アクセス許可：デフォルトのまま
 * キーポリシー：デフォルトのまま
 
-### S3  
+#### S3  
 S3バケットを作成する
 * バケット名：<社員番号>-kms-0703
 * 暗号化タイプ：AWS Key Management Service キーを使用したサーバー側の暗号化 
@@ -27,7 +27,7 @@ S3バケットを作成する
 S3バケットにファイルをアップロードする。  
 ファイルのプロパティでサーバー側の暗号化設定を表示し、作成したKMSキーで暗号化されていることを確認する。  
 
-### Lambda  
+#### Lambda  
 Lambdaを作成する
 * 関数名:<社員番号>-kms-lambda
 * ランタイム： Node.js
@@ -75,9 +75,9 @@ export const handler = async (event) => {
 * インラインポリシーの設定をはずす  
 * Lambdaをテスト実行しKMSにアクセスできないログが出力されていることを確認する。no identity-based policy allows the kms:Decrypt action  
 
-### KMS  
+#### KMS  
 　キーポリシーを編集してLambdaに設定されているロールからのアクセスを許可する
-* テスト実行しログを確認する。以下のログが記録されていることを確認する。
+* Lambdaをテスト実行しログを確認する。以下のログが記録されていることを確認する。
 　"statusCode": 200,
 　"body": "<ファイルの内容>"
 
