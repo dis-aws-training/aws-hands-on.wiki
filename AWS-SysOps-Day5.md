@@ -5,7 +5,19 @@ AWSブラックベルトオンラインセミナーを視聴する。
 * 基礎編  
 https://www.youtube.com/watch?v=jdX_NcNrco4  
 * 発展編  
-https://www.youtube.com/watch?v=zByiDjJ5Km0
+https://www.youtube.com/watch?v=zByiDjJ5Km0  
+
+### KMSハンズオン  
+####KMS
+KMSでカスタマー管理型のキーを作成する。
+* キーのタイプ：対象
+* キーの使用法：暗号化および復号化
+* エイリアス　：<社員番号>-kms-key
+* キーの管理アクセス許可　：デフォルトのまま
+* キーの使用法アクセス許可：デフォルトのまま
+* キーポリシー：デフォルトのまま
+
+
 
 ## AWS Organizations 
 セミナーを視聴する。  
