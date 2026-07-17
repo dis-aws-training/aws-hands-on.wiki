@@ -3,6 +3,8 @@
 Cloud Frontハンズオンを実施する。  
 このハンズオンは バージニア北部リージョンで実施する  
 リソースには社員番号を付ける。  
+CloudFrontのプランは無料か、Pay as you goを選択する  
+
 https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-CF_WAF-2022-confirmation_129.html
 
 ## コスト配分タグ
