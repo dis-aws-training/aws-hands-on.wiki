@@ -40,7 +40,7 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
   https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-Analytics-2022-confirmation_790.html  
 
   0. 準備
-     + QuickSightはハンズオンを実施しない。視聴も不要。    
+     + QuickSightはハンズオンを実施しない。視聴のみ行う。    
      + デフォルトVPCを作成する。  
      + 必要なファイルをダウンロードする。  
        https://pages.awscloud.com/rs/112-TZM-766/images/JAPAN_FIELD_WEBINAR_Hands-on-for-Beginners-Analytics_2021.zip  
@@ -54,9 +54,9 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
 3.Amazon Redshift クラスターのセットアップ  
 4.Amazon Redshift クラスターへのデータロード  
 5.Amazon Redshift に対してクエリ実行  
-6.Amazon QuickSight の概要(実施しない、視聴も不要)  
-7.Amazon QuickSight のセットアップ(実施しない、視聴も不要)  
-8.Amazon QuickSight を用いた可視化(実施しない、視聴も不要)  
+6.Amazon QuickSight の概要(視聴のみ)  
+7.Amazon QuickSight のセットアップ(視聴のみ)  
+8.Amazon QuickSight を用いた可視化(視聴のみ)  
 9.本シリーズのまとめと次のステップ  
 10.ハンズオン環境削除方法  
 
