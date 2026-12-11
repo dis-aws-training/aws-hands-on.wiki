@@ -8,6 +8,7 @@ https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOv
   + デフォルトVPCを作成する。  
   + テンプレートは 開発/テスト を選択する。  
   + インスタンスの設定 dbt3.medium を選択する。 
+  + プロビジョニング済みを選択する。  
 
 1. Aurora DB クラスターの設定  
    + Amazon Aurora DB クラスターの作成   
