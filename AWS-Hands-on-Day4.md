@@ -16,7 +16,7 @@
   - PDF資料 https://d1.awsstatic.com/webinars/jp/pdf/services/20190130_AWS-BlackBelt_IAM_Part2.pdf  
 
     - スイッチロール(ハンズオン)  
-       - ロール <社員番号>-switch-roll　を作成する  
+       - ロール <社員番号>-switch-role　を作成する  
        - ポリシーは AmazonS3FullAccess をアタッチする  
        - AWSコンソールの右上、アカウントIDから ロールの切り替え を選択する  
        - Account ID、IAM role name を入力してスイッチロールする  
