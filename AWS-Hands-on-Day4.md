@@ -17,7 +17,8 @@
 
     - スイッチロール(ハンズオン)  
        - ロール <社員番号>-switch-role　を作成する  
-       - ポリシーは AmazonS3FullAccess をアタッチする  
+       - ロールのポリシーに AmazonS3FullAccess をアタッチする  
+       - 信頼ポリシーを編集する  
        - AWSコンソールの右上、アカウントIDから ロールの切り替え を選択する  
        - Account ID、IAM role name を入力してスイッチロールする  
        - S3は操作できるが、EC2は操作できないことを確認する    
