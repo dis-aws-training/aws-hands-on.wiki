@@ -68,6 +68,10 @@
   - Youtube  https://www.youtube.com/watch?v=k_AuiR-93_M  
   - PDF資料  https://d1.awsstatic.com/webinars/jp/pdf/services/20200616-AWS-BlackBelt-AWS-Support_fixed.pdf  
   - 技術的なお問い合わせに関するガイドライン  
-    https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/
+    https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/  
+  - サポートプラン比較  
+    https://aws.amazon.com/jp/premiumsupport/plans/
+  - サポートプラン別料金  
+    https://aws.amazon.com/jp/premiumsupport/pricing/?nc=sn&loc=3  
 ***
 
