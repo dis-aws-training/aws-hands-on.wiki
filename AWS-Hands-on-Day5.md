@@ -3,6 +3,8 @@
 ## Lambda
  Lambdaを利用して、EC2の起動、停止を実行する。  
  https://aws.amazon.com/jp/premiumsupport/knowledge-center/start-stop-lambda-cloudwatch/  
+  - EventBridge スケジューラを使用して Amazon EC2 API の StartInstances と StopInstances を直接呼び出す  
+  - スケジューラを使用して AWS Lambda 関数を呼び出し、インスタンスを停止および起動する  
 
 ## Serverlessハンズオン  
   図解で、ハンズオン（AWS API gateway, Lambda, dynamoDB）  
