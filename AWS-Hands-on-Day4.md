@@ -27,7 +27,7 @@
   - Youtube https://youtu.be/sj1wmyYwSAs  
   - PDF資料 https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2026_AWS%20IAM%20Identity%20Center-Design-Build_0401_v1.pdf  
 
-### AWS IAM Identity Center 設計構築 デモンストレーション編
+### AWS IAM Identity Center 設計構築 デモンストレーション編(視聴)
   - https://www.youtube.com/watch?v=dUVIxWoaPEI  
   
 [参考資料]
