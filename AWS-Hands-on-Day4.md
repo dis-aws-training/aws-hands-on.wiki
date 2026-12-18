@@ -28,8 +28,9 @@
   - PDF資料 https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2026_AWS%20IAM%20Identity%20Center-Design-Build_0401_v1.pdf  
 
 ### AWS IAM Identity Center 設計構築 デモンストレーション編(視聴)
-  - https://www.youtube.com/watch?v=dUVIxWoaPEI  
-  
+  - Youtube https://www.youtube.com/watch?v=dUVIxWoaPEI  
+  - PDF資料 https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2026_AWS%20IAM%20Identity%20Center-Design-Demo_0430_v1.pdf  
+
 [参考資料]
 - アイデンティティベースとリソースベースポリシーの違い  
   https://qiita.com/Shoma0210/items/17193f254180396fb8e1     
