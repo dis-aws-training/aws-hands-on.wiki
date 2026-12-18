@@ -57,7 +57,7 @@
   - 東京リージョンで見積る。 
     - AWS見積ツールを利用して、見積を作成する。https://calculator.aws/#/  
     - ログインなしで利用できる Use public pricing calculator without signing in. を使う  
-    - Excelに分かりやすくまとめる  
+    - EC2料金も参考にしながらExcelに分かりやすくまとめる　https://aws.amazon.com/jp/ec2/pricing/on-demand/  
 
 ***
 ## AWSサポート(視聴)   
