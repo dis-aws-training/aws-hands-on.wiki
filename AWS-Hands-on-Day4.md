@@ -56,6 +56,7 @@
   - Day1の構成で見積りを作成する。  
   - 東京リージョンで見積る。 
     - AWS見積ツールを利用して、見積を作成する。https://calculator.aws/#/  
+    - ログインなしで利用できる Use public pricing calculator without signing in. を使う  
     - Excelに分かりやすくまとめる  
 
 ***
